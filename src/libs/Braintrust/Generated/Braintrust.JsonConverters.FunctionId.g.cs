@@ -53,6 +53,7 @@ namespace Braintrust.JsonConverters
             if (__jsonProps.Contains("function_type")) __score4++;
             if (__jsonProps.Contains("inline_context")) __score4++;
             if (__jsonProps.Contains("inline_context.runtime")) __score4++;
+            if (__jsonProps.Contains("inline_context.sdk_major_version")) __score4++;
             if (__jsonProps.Contains("inline_context.version")) __score4++;
             if (__jsonProps.Contains("name")) __score4++;
             var __score5 = 0;

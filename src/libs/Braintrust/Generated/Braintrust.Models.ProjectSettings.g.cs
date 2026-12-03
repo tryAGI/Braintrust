@@ -94,7 +94,7 @@ namespace Braintrust
         public bool? PatternAlertInformational { get; set; }
 
         /// <summary>
-        /// Sources outside Braintrust that Patterns reads alongside this project's logs, each through a project MCP server.
+        /// Sources outside Braintrust that Patterns reads alongside this project's logs, each through a project MCP server. Up to 10 sources can be enabled.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("pattern_sources")]
         public global::System.Collections.Generic.IList<global::Braintrust.ProjectSettingsPatternSource>? PatternSources { get; set; }
@@ -168,7 +168,7 @@ namespace Braintrust
         /// Whether new and reactivated informational Patterns send alerts, independent of `pattern_alert_min_severity`. Unset or null sends alerts for informational Patterns.
         /// </param>
         /// <param name="patternSources">
-        /// Sources outside Braintrust that Patterns reads alongside this project's logs, each through a project MCP server.
+        /// Sources outside Braintrust that Patterns reads alongside this project's logs, each through a project MCP server. Up to 10 sources can be enabled.
         /// </param>
         /// <param name="patternExcludedCategories">
         /// Patterns rubric categories that are turned off for this project. Patterns doesn't look for or assign them.
