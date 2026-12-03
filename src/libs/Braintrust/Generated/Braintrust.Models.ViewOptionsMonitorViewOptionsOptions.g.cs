@@ -43,6 +43,13 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("targetInterval")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Braintrust.JsonConverters.AnyOfJsonConverter<global::Braintrust.ViewOptionsMonitorViewOptionsOptionsTargetInterval?, int?>))]
+        public global::Braintrust.AnyOf<global::Braintrust.ViewOptionsMonitorViewOptionsOptionsTargetInterval?, int?>? TargetInterval { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("tzUTC")]
         public bool? TzUTC { get; set; }
 
@@ -85,6 +92,7 @@ namespace Braintrust
         /// <param name="rangeValue"></param>
         /// <param name="frameStart"></param>
         /// <param name="frameEnd"></param>
+        /// <param name="targetInterval"></param>
         /// <param name="tzUTC"></param>
         /// <param name="chartVisibility"></param>
         /// <param name="projectId"></param>
@@ -99,6 +107,7 @@ namespace Braintrust
             string? rangeValue,
             string? frameStart,
             string? frameEnd,
+            global::Braintrust.AnyOf<global::Braintrust.ViewOptionsMonitorViewOptionsOptionsTargetInterval?, int?>? targetInterval,
             bool? tzUTC,
             global::System.Collections.Generic.Dictionary<string, bool>? chartVisibility,
             string? projectId,
@@ -110,6 +119,7 @@ namespace Braintrust
             this.RangeValue = rangeValue;
             this.FrameStart = frameStart;
             this.FrameEnd = frameEnd;
+            this.TargetInterval = targetInterval;
             this.TzUTC = tzUTC;
             this.ChartVisibility = chartVisibility;
             this.ProjectId = projectId;

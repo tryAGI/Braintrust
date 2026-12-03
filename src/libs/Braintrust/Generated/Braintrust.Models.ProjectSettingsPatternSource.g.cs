@@ -23,6 +23,12 @@ namespace Braintrust
         public required global::System.Guid McpServerId { get; set; }
 
         /// <summary>
+        /// Whether Patterns skips this source. Unset means enabled.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("disabled")]
+        public bool? Disabled { get; set; }
+
+        /// <summary>
         /// What the user wants Patterns to look for in this source, in their own words.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("instructions")]
@@ -41,6 +47,9 @@ namespace Braintrust
         /// <param name="mcpServerId">
         /// The project MCP server that reads this source.
         /// </param>
+        /// <param name="disabled">
+        /// Whether Patterns skips this source. Unset means enabled.
+        /// </param>
         /// <param name="instructions">
         /// What the user wants Patterns to look for in this source, in their own words.
         /// </param>
@@ -50,10 +59,12 @@ namespace Braintrust
         public ProjectSettingsPatternSource(
             string type,
             global::System.Guid mcpServerId,
+            bool? disabled,
             string? instructions)
         {
             this.Type = type ?? throw new global::System.ArgumentNullException(nameof(type));
             this.McpServerId = mcpServerId;
+            this.Disabled = disabled;
             this.Instructions = instructions;
         }
 

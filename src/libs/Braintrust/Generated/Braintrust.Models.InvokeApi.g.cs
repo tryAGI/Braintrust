@@ -21,6 +21,12 @@ namespace Braintrust
         public object? Input { get; set; }
 
         /// <summary>
+        /// Whether classifier input is a scorer row with input, output, expected, and metadata fields, rather than an arbitrary JSON value.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("input_is_row")]
+        public bool? InputIsRow { get; set; }
+
+        /// <summary>
         /// The expected output of the function
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("expected")]
@@ -109,6 +115,9 @@ namespace Braintrust
         /// <param name="input">
         /// Argument to the function, which can be any JSON serializable value
         /// </param>
+        /// <param name="inputIsRow">
+        /// Whether classifier input is a scorer row with input, output, expected, and metadata fields, rather than an arbitrary JSON value.
+        /// </param>
         /// <param name="expected">
         /// The expected output of the function
         /// </param>
@@ -151,6 +160,7 @@ namespace Braintrust
         public InvokeApi(
             string? requestSource,
             object? input,
+            bool? inputIsRow,
             object? expected,
             object? metadata,
             global::System.Collections.Generic.IList<string>? tags,
@@ -166,6 +176,7 @@ namespace Braintrust
         {
             this.RequestSource = requestSource;
             this.Input = input;
+            this.InputIsRow = inputIsRow;
             this.Expected = expected;
             this.Metadata = metadata;
             this.Tags = tags;

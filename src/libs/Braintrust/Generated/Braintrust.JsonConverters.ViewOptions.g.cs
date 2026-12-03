@@ -45,6 +45,7 @@ namespace Braintrust.JsonConverters
             if (__jsonProps.Contains("options.projectId")) __score0++;
             if (__jsonProps.Contains("options.rangeValue")) __score0++;
             if (__jsonProps.Contains("options.spanType")) __score0++;
+            if (__jsonProps.Contains("options.targetInterval")) __score0++;
             if (__jsonProps.Contains("options.type")) __score0++;
             if (__jsonProps.Contains("options.tzUTC")) __score0++;
             if (__jsonProps.Contains("viewType")) __score0++;

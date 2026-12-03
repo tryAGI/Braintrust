@@ -34,6 +34,9 @@ namespace Braintrust
         /// <param name="input">
         /// Argument to the function, which can be any JSON serializable value
         /// </param>
+        /// <param name="inputIsRow">
+        /// Whether classifier input is a scorer row with input, output, expected, and metadata fields, rather than an arbitrary JSON value.
+        /// </param>
         /// <param name="expected">
         /// The expected output of the function
         /// </param>
@@ -74,6 +77,7 @@ namespace Braintrust
             global::System.Guid functionId,
             string? requestSource = default,
             object? input = default,
+            bool? inputIsRow = default,
             object? expected = default,
             object? metadata = default,
             global::System.Collections.Generic.IList<string>? tags = default,

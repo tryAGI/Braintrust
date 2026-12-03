@@ -16,6 +16,12 @@ namespace Braintrust
         public global::Braintrust.SavedPreprocessorId? Preprocessor { get; set; }
 
         /// <summary>
+        /// Answer pattern questions on new traces as they are logged. Off when unset.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("classification")]
+        public global::Braintrust.WindowedAutomationConfigPatternsClassification? Classification { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -27,13 +33,18 @@ namespace Braintrust
         /// <param name="preprocessor">
         /// Saved preprocessor that renders traces for the project's pattern questions. The project default when unset.
         /// </param>
+        /// <param name="classification">
+        /// Answer pattern questions on new traces as they are logged. Off when unset.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public WindowedAutomationConfigPatterns(
-            global::Braintrust.SavedPreprocessorId? preprocessor)
+            global::Braintrust.SavedPreprocessorId? preprocessor,
+            global::Braintrust.WindowedAutomationConfigPatternsClassification? classification)
         {
             this.Preprocessor = preprocessor;
+            this.Classification = classification;
         }
 
         /// <summary>
