@@ -34,7 +34,8 @@ namespace Braintrust
         /// The value of the environment variable. Will be encrypted at rest.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("value")]
-        public string? Value { get; set; }
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string Value { get; set; }
 
         /// <summary>
         /// Optional metadata associated with the environment variable when managed via the function secrets API
@@ -47,6 +48,14 @@ namespace Braintrust
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("secret_type")]
         public string? SecretType { get; set; }
+
+        /// <summary>
+        /// The category of the secret: env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials<br/>
+        /// Default Value: env_var
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("secret_category")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Braintrust.JsonConverters.PostEnvVarRequestSecretCategoryJsonConverter))]
+        public global::Braintrust.PostEnvVarRequestSecretCategory? SecretCategory { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -75,6 +84,10 @@ namespace Braintrust
         /// <param name="secretType">
         /// Optional classification for the secret (for example, the AI provider name)
         /// </param>
+        /// <param name="secretCategory">
+        /// The category of the secret: env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials<br/>
+        /// Default Value: env_var
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -82,16 +95,18 @@ namespace Braintrust
             global::Braintrust.PostEnvVarRequestObjectType objectType,
             global::System.Guid objectId,
             string name,
-            string? value,
+            string value,
             object? metadata,
-            string? secretType)
+            string? secretType,
+            global::Braintrust.PostEnvVarRequestSecretCategory? secretCategory)
         {
             this.ObjectType = objectType;
             this.ObjectId = objectId;
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
-            this.Value = value;
+            this.Value = value ?? throw new global::System.ArgumentNullException(nameof(value));
             this.Metadata = metadata;
             this.SecretType = secretType;
+            this.SecretCategory = secretCategory;
         }
 
         /// <summary>

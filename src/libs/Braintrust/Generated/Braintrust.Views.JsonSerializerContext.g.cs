@@ -29,7 +29,13 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<object>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, double>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewDataSearch))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.QuickFilterRef))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.QuickFilterRefType), TypeInfoPropertyName = "QuickFilterRefType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewControl), TypeInfoPropertyName = "ViewControl2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewControlDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewControlDiscriminatorType), TypeInfoPropertyName = "ViewControlDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewData))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.ViewControl>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewOptions), TypeInfoPropertyName = "ViewOptions2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewOptionsMonitorViewOptions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewOptionsMonitorViewOptionsViewType), TypeInfoPropertyName = "ViewOptionsMonitorViewOptionsViewType2")]
@@ -74,6 +80,9 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewType?), TypeInfoPropertyName = "NullableViewType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AclObjectType?), TypeInfoPropertyName = "NullableAclObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.QuickFilterRefType?), TypeInfoPropertyName = "NullableQuickFilterRefType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewControl?), TypeInfoPropertyName = "NullableViewControl2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewControlDiscriminatorType?), TypeInfoPropertyName = "NullableViewControlDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewOptions?), TypeInfoPropertyName = "NullableViewOptions2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewOptionsMonitorViewOptionsViewType?), TypeInfoPropertyName = "NullableViewOptionsMonitorViewOptionsViewType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewOptionsMonitorViewOptionsOptionsFilterScope?), TypeInfoPropertyName = "NullableViewOptionsMonitorViewOptionsOptionsFilterScope2")]
@@ -93,6 +102,7 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchViewViewType?), TypeInfoPropertyName = "NullablePatchViewViewType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::System.Guid>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.ViewControl>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.ViewOptionsTableViewOptionsExcludedMeasure>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.ViewOptionsTableViewOptionsChartAnnotation>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.View>))]
@@ -144,6 +154,7 @@ namespace Braintrust
         public static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
             options.Converters.Add(new global::Braintrust.JsonConverters.IdsJsonConverter());
+            options.Converters.Add(new global::Braintrust.JsonConverters.ViewControlJsonConverter());
             options.Converters.Add(new global::Braintrust.JsonConverters.ViewOptionsJsonConverter());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<double?, bool?>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<double?, bool?>());
@@ -186,6 +197,14 @@ namespace Braintrust
                     || typeToConvert == typeof(global::Braintrust.AclObjectType)
 
                     || typeToConvert == typeof(global::Braintrust.AclObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.QuickFilterRefType)
+
+                    || typeToConvert == typeof(global::Braintrust.QuickFilterRefType?)
+
+                    || typeToConvert == typeof(global::Braintrust.ViewControlDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Braintrust.ViewControlDiscriminatorType?)
 
                     || typeToConvert == typeof(global::Braintrust.ViewOptionsMonitorViewOptionsViewType)
 
@@ -266,6 +285,26 @@ namespace Braintrust
                 if (typeToConvert == typeof(global::Braintrust.AclObjectType?))
                 {
                     return new global::Braintrust.JsonConverters.AclObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.QuickFilterRefType))
+                {
+                    return new global::Braintrust.JsonConverters.QuickFilterRefTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.QuickFilterRefType?))
+                {
+                    return new global::Braintrust.JsonConverters.QuickFilterRefTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.ViewControlDiscriminatorType))
+                {
+                    return new global::Braintrust.JsonConverters.ViewControlDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.ViewControlDiscriminatorType?))
+                {
+                    return new global::Braintrust.JsonConverters.ViewControlDiscriminatorTypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Braintrust.ViewOptionsMonitorViewOptionsViewType))

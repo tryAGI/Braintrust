@@ -142,3731 +142,3783 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionTypeEnum? Type26 { get; set; }
+        public global::Braintrust.EnvVarSecretCategory? Type26 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.NullableSavedFunctionIdFunction? Type27 { get; set; }
+        public global::Braintrust.FunctionTypeEnum? Type27 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.NullableSavedFunctionIdGlobal? Type28 { get; set; }
+        public global::Braintrust.NullableSavedFunctionIdFunction? Type28 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettings? Type29 { get; set; }
+        public global::Braintrust.NullableSavedFunctionIdGlobal? Type29 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ProjectSettingsSpanFieldOrderItem>? Type30 { get; set; }
+        public global::Braintrust.ProjectSettings? Type30 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsSpanFieldOrderItem? Type31 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ProjectSettingsSpanFieldOrderItem>? Type31 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant1?, global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant2?>? Type32 { get; set; }
+        public global::Braintrust.ProjectSettingsSpanFieldOrderItem? Type32 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant1? Type33 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant1?, global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant2?>? Type33 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant2? Type34 { get; set; }
+        public global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant1? Type34 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ProjectSettingsRemoteEvalSource>? Type35 { get; set; }
+        public global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant2? Type35 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsRemoteEvalSource? Type36 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ProjectSettingsRemoteEvalSource>? Type36 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<string>>? Type37 { get; set; }
+        public global::Braintrust.ProjectSettingsRemoteEvalSource? Type37 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsPatternAlertMention? Type38 { get; set; }
+        public global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<string>>? Type38 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1? Type39 { get; set; }
+        public global::Braintrust.ProjectSettingsPatternAlertMention? Type39 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1Type? Type40 { get; set; }
+        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1? Type40 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1? Type41 { get; set; }
+        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1Type? Type41 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2? Type42 { get; set; }
+        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1? Type42 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2? Type43 { get; set; }
+        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2? Type43 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2Type? Type44 { get; set; }
+        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2? Type44 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3? Type45 { get; set; }
+        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2Type? Type45 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3Type? Type46 { get; set; }
+        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3? Type46 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3Severity? Type47 { get; set; }
+        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3Type? Type47 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsPatternAlertMinSeverity? Type48 { get; set; }
+        public global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3Severity? Type48 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ProjectSettingsPatternSource>? Type49 { get; set; }
+        public global::Braintrust.ProjectSettingsPatternAlertMinSeverity? Type49 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectSettingsPatternSource? Type50 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ProjectSettingsPatternSource>? Type50 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.Project? Type51 { get; set; }
+        public global::Braintrust.ProjectSettingsPatternSource? Type51 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProject? Type52 { get; set; }
+        public global::Braintrust.Project? Type52 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProject? Type53 { get; set; }
+        public global::Braintrust.CreateProject? Type53 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AllOf<global::Braintrust.ProjectSettings, global::Braintrust.PatchProjectSettings>? Type54 { get; set; }
+        public global::Braintrust.PatchProject? Type54 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectSettings? Type55 { get; set; }
+        public global::Braintrust.AllOf<global::Braintrust.ProjectSettings, global::Braintrust.PatchProjectSettings>? Type55 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<string>>>? Type56 { get; set; }
+        public global::Braintrust.PatchProjectSettings? Type56 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<string>>? Type57 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<string>>>? Type57 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertEventsResponse? Type58 { get; set; }
+        public global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<string>>? Type58 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SpanType? Type59 { get; set; }
+        public global::Braintrust.InsertEventsResponse? Type59 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SpanAttributes? Type60 { get; set; }
+        public global::Braintrust.SpanType? Type60 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SpanAttributesPurpose? Type61 { get; set; }
+        public global::Braintrust.SpanAttributes? Type61 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SpanAttributesLogLevel? Type62 { get; set; }
+        public global::Braintrust.SpanAttributesPurpose? Type62 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ObjectReferenceNullish? Type63 { get; set; }
+        public global::Braintrust.SpanAttributesLogLevel? Type63 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ObjectReferenceNullishObjectType? Type64 { get; set; }
+        public global::Braintrust.ObjectReferenceNullish? Type64 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertProjectLogsEvent? Type65 { get; set; }
+        public global::Braintrust.ObjectReferenceNullishObjectType? Type65 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertProjectLogsEventMetadata? Type66 { get; set; }
+        public global::Braintrust.InsertProjectLogsEvent? Type66 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertProjectLogsEventMetrics? Type67 { get; set; }
+        public global::Braintrust.InsertProjectLogsEventMetadata? Type67 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertProjectLogsEventContext? Type68 { get; set; }
+        public global::Braintrust.InsertProjectLogsEventMetrics? Type68 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.InsertProjectLogsEventArrayDeleteItem>? Type69 { get; set; }
+        public global::Braintrust.InsertProjectLogsEventContext? Type69 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertProjectLogsEventArrayDeleteItem? Type70 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.InsertProjectLogsEventArrayDeleteItem>? Type70 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<object>? Type71 { get; set; }
+        public global::Braintrust.InsertProjectLogsEventArrayDeleteItem? Type71 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertProjectLogsEventRequest? Type72 { get; set; }
+        public global::System.Collections.Generic.IList<object>? Type72 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.InsertProjectLogsEvent>? Type73 { get; set; }
+        public global::Braintrust.InsertProjectLogsEventRequest? Type73 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SavedFunctionIdFunction? Type74 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.InsertProjectLogsEvent>? Type74 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SavedFunctionIdGlobal? Type75 { get; set; }
+        public global::Braintrust.SavedFunctionIdFunction? Type75 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectLogsEvent? Type76 { get; set; }
+        public global::Braintrust.SavedFunctionIdGlobal? Type76 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectLogsEventLogId? Type77 { get; set; }
+        public global::Braintrust.ProjectLogsEvent? Type77 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectLogsEventMetadata? Type78 { get; set; }
+        public global::Braintrust.ProjectLogsEventLogId? Type78 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectLogsEventMetrics? Type79 { get; set; }
+        public global::Braintrust.ProjectLogsEventMetadata? Type79 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectLogsEventContext? Type80 { get; set; }
+        public global::Braintrust.ProjectLogsEventMetrics? Type80 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<global::Braintrust.ProjectLogsEventClassification>>? Type81 { get; set; }
+        public global::Braintrust.ProjectLogsEventContext? Type81 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ProjectLogsEventClassification>? Type82 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<global::Braintrust.ProjectLogsEventClassification>>? Type82 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectLogsEventClassification? Type83 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ProjectLogsEventClassification>? Type83 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FetchProjectLogsEventsResponse? Type84 { get; set; }
+        public global::Braintrust.ProjectLogsEventClassification? Type84 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ProjectLogsEvent>? Type85 { get; set; }
+        public global::Braintrust.FetchProjectLogsEventsResponse? Type85 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FetchEventsRequest? Type86 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ProjectLogsEvent>? Type86 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FeedbackResponseSchema? Type87 { get; set; }
+        public global::Braintrust.FetchEventsRequest? Type87 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FeedbackResponseSchemaStatus? Type88 { get; set; }
+        public global::Braintrust.FeedbackResponseSchema? Type88 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FeedbackProjectLogsItem? Type89 { get; set; }
+        public global::Braintrust.FeedbackResponseSchemaStatus? Type89 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FeedbackProjectLogsItemSource? Type90 { get; set; }
+        public global::Braintrust.FeedbackProjectLogsItem? Type90 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FeedbackProjectLogsEventRequest? Type91 { get; set; }
+        public global::Braintrust.FeedbackProjectLogsItemSource? Type91 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.FeedbackProjectLogsItem>? Type92 { get; set; }
+        public global::Braintrust.FeedbackProjectLogsEventRequest? Type92 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.RepoInfo? Type93 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.FeedbackProjectLogsItem>? Type93 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.Experiment? Type94 { get; set; }
+        public global::Braintrust.RepoInfo? Type94 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ExperimentInternalMetadata? Type95 { get; set; }
+        public global::Braintrust.Experiment? Type95 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateExperiment? Type96 { get; set; }
+        public global::Braintrust.ExperimentInternalMetadata? Type96 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateExperimentInternalMetadata? Type97 { get; set; }
+        public global::Braintrust.CreateExperiment? Type97 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchExperiment? Type98 { get; set; }
+        public global::Braintrust.CreateExperimentInternalMetadata? Type98 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchExperimentInternalMetadata? Type99 { get; set; }
+        public global::Braintrust.PatchExperiment? Type99 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertExperimentEvent? Type100 { get; set; }
+        public global::Braintrust.PatchExperimentInternalMetadata? Type100 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertExperimentEventMetadata? Type101 { get; set; }
+        public global::Braintrust.InsertExperimentEvent? Type101 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertExperimentEventMetrics? Type102 { get; set; }
+        public global::Braintrust.InsertExperimentEventMetadata? Type102 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertExperimentEventContext? Type103 { get; set; }
+        public global::Braintrust.InsertExperimentEventMetrics? Type103 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.InsertExperimentEventArrayDeleteItem>? Type104 { get; set; }
+        public global::Braintrust.InsertExperimentEventContext? Type104 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertExperimentEventArrayDeleteItem? Type105 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.InsertExperimentEventArrayDeleteItem>? Type105 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertExperimentEventRequest? Type106 { get; set; }
+        public global::Braintrust.InsertExperimentEventArrayDeleteItem? Type106 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.InsertExperimentEvent>? Type107 { get; set; }
+        public global::Braintrust.InsertExperimentEventRequest? Type107 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ExperimentEvent? Type108 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.InsertExperimentEvent>? Type108 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ExperimentEventMetadata? Type109 { get; set; }
+        public global::Braintrust.ExperimentEvent? Type109 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ExperimentEventMetrics? Type110 { get; set; }
+        public global::Braintrust.ExperimentEventMetadata? Type110 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ExperimentEventContext? Type111 { get; set; }
+        public global::Braintrust.ExperimentEventMetrics? Type111 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<global::Braintrust.ExperimentEventClassification>>? Type112 { get; set; }
+        public global::Braintrust.ExperimentEventContext? Type112 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ExperimentEventClassification>? Type113 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<global::Braintrust.ExperimentEventClassification>>? Type113 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ExperimentEventClassification? Type114 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ExperimentEventClassification>? Type114 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FetchExperimentEventsResponse? Type115 { get; set; }
+        public global::Braintrust.ExperimentEventClassification? Type115 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ExperimentEvent>? Type116 { get; set; }
+        public global::Braintrust.FetchExperimentEventsResponse? Type116 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FeedbackExperimentItem? Type117 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ExperimentEvent>? Type117 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FeedbackExperimentItemSource? Type118 { get; set; }
+        public global::Braintrust.FeedbackExperimentItem? Type118 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FeedbackExperimentEventRequest? Type119 { get; set; }
+        public global::Braintrust.FeedbackExperimentItemSource? Type119 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.FeedbackExperimentItem>? Type120 { get; set; }
+        public global::Braintrust.FeedbackExperimentEventRequest? Type120 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ScoreSummary? Type121 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.FeedbackExperimentItem>? Type121 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.MetricSummary? Type122 { get; set; }
+        public global::Braintrust.ScoreSummary? Type122 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SummarizeExperimentResponse? Type123 { get; set; }
+        public global::Braintrust.MetricSummary? Type123 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.ScoreSummary>? Type124 { get; set; }
+        public global::Braintrust.SummarizeExperimentResponse? Type124 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.MetricSummary>? Type125 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.ScoreSummary>? Type125 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.Dataset? Type126 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.MetricSummary>? Type126 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateDataset? Type127 { get; set; }
+        public global::Braintrust.Dataset? Type127 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchDataset? Type128 { get; set; }
+        public global::Braintrust.CreateDataset? Type128 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertDatasetEvent? Type129 { get; set; }
+        public global::Braintrust.PatchDataset? Type129 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertDatasetEventMetadata? Type130 { get; set; }
+        public global::Braintrust.InsertDatasetEvent? Type130 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.InsertDatasetEventArrayDeleteItem>? Type131 { get; set; }
+        public global::Braintrust.InsertDatasetEventMetadata? Type131 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertDatasetEventArrayDeleteItem? Type132 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.InsertDatasetEventArrayDeleteItem>? Type132 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InsertDatasetEventRequest? Type133 { get; set; }
+        public global::Braintrust.InsertDatasetEventArrayDeleteItem? Type133 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.InsertDatasetEvent>? Type134 { get; set; }
+        public global::Braintrust.InsertDatasetEventRequest? Type134 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.DatasetEvent? Type135 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.InsertDatasetEvent>? Type135 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.DatasetEventMetadata? Type136 { get; set; }
+        public global::Braintrust.DatasetEvent? Type136 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<global::Braintrust.DatasetEventClassification>>? Type137 { get; set; }
+        public global::Braintrust.DatasetEventMetadata? Type137 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.DatasetEventClassification>? Type138 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<global::Braintrust.DatasetEventClassification>>? Type138 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.DatasetEventClassification? Type139 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.DatasetEventClassification>? Type139 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FetchDatasetEventsResponse? Type140 { get; set; }
+        public global::Braintrust.DatasetEventClassification? Type140 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.DatasetEvent>? Type141 { get; set; }
+        public global::Braintrust.FetchDatasetEventsResponse? Type141 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FeedbackDatasetItem? Type142 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.DatasetEvent>? Type142 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FeedbackDatasetItemSource? Type143 { get; set; }
+        public global::Braintrust.FeedbackDatasetItem? Type143 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FeedbackDatasetEventRequest? Type144 { get; set; }
+        public global::Braintrust.FeedbackDatasetItemSource? Type144 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.FeedbackDatasetItem>? Type145 { get; set; }
+        public global::Braintrust.FeedbackDatasetEventRequest? Type145 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.DataSummary? Type146 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.FeedbackDatasetItem>? Type146 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SummarizeDatasetResponse? Type147 { get; set; }
+        public global::Braintrust.DataSummary? Type147 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.DatasetRestorePreviewResponse? Type148 { get; set; }
+        public global::Braintrust.SummarizeDatasetResponse? Type148 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.DatasetRestoreRequest? Type149 { get; set; }
+        public global::Braintrust.DatasetRestorePreviewResponse? Type149 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.DatasetRestoreResponse? Type150 { get; set; }
+        public global::Braintrust.DatasetRestoreRequest? Type150 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartText? Type151 { get; set; }
+        public global::Braintrust.DatasetRestoreResponse? Type151 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartTextType? Type152 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartText? Type152 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartTextCacheControl? Type153 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartTextType? Type153 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartTextCacheControlType? Type154 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartTextCacheControl? Type154 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartTextCacheControlTtl? Type155 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartTextCacheControlType? Type155 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartTextWithTitle? Type156 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartTextCacheControlTtl? Type156 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartTextWithTitleType? Type157 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartTextWithTitle? Type157 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartTextWithTitleCacheControl? Type158 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartTextWithTitleType? Type158 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartTextWithTitleCacheControlType? Type159 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartTextWithTitleCacheControl? Type159 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartTextWithTitleCacheControlTtl? Type160 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartTextWithTitleCacheControlType? Type160 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartImageWithTitle? Type161 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartTextWithTitleCacheControlTtl? Type161 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrl? Type162 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartImageWithTitle? Type162 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailAuto? Type163 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrl? Type163 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailLow? Type164 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailAuto? Type164 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailHigh? Type165 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailLow? Type165 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartImageWithTitleType? Type166 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailHigh? Type166 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartImageWithTitleCacheControl? Type167 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartImageWithTitleType? Type167 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartImageWithTitleCacheControlType? Type168 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartImageWithTitleCacheControl? Type168 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartImageWithTitleCacheControlTtl? Type169 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartImageWithTitleCacheControlType? Type169 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartInputAudioWithTitle? Type170 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartImageWithTitleCacheControlTtl? Type170 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartInputAudioWithTitleInputAudio? Type171 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartInputAudioWithTitle? Type171 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartInputAudioWithTitleInputAudioFormat? Type172 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartInputAudioWithTitleInputAudio? Type172 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartInputAudioWithTitleType? Type173 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartInputAudioWithTitleInputAudioFormat? Type173 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartInputAudioWithTitleCacheControl? Type174 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartInputAudioWithTitleType? Type174 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartInputAudioWithTitleCacheControlType? Type175 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartInputAudioWithTitleCacheControl? Type175 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartInputAudioWithTitleCacheControlTtl? Type176 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartInputAudioWithTitleCacheControlType? Type176 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartFileFile? Type177 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartInputAudioWithTitleCacheControlTtl? Type177 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartFileWithTitle? Type178 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartFileFile? Type178 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartFileWithTitleType? Type179 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartFileWithTitle? Type179 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartFileWithTitleCacheControl? Type180 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartFileWithTitleType? Type180 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartFileWithTitleCacheControlType? Type181 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartFileWithTitleCacheControl? Type181 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPartFileWithTitleCacheControlTtl? Type182 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartFileWithTitleCacheControlType? Type182 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionContentPart? Type183 { get; set; }
+        public global::Braintrust.ChatCompletionContentPartFileWithTitleCacheControlTtl? Type183 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageToolCall? Type184 { get; set; }
+        public global::Braintrust.ChatCompletionContentPart? Type184 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageToolCallFunction? Type185 { get; set; }
+        public global::Braintrust.ChatCompletionMessageToolCall? Type185 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageToolCallType? Type186 { get; set; }
+        public global::Braintrust.ChatCompletionMessageToolCallFunction? Type186 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageReasoning? Type187 { get; set; }
+        public global::Braintrust.ChatCompletionMessageToolCallType? Type187 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParam? Type188 { get; set; }
+        public global::Braintrust.ChatCompletionMessageReasoning? Type188 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParamSystem? Type189 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParam? Type189 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionContentPartText>>? Type190 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParamSystem? Type190 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionContentPartText>? Type191 { get; set; }
+        public global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionContentPartText>>? Type191 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParamSystemRole? Type192 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionContentPartText>? Type192 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParamUser? Type193 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParamSystemRole? Type193 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionContentPart>>? Type194 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParamUser? Type194 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionContentPart>? Type195 { get; set; }
+        public global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionContentPart>>? Type195 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParamUserRole? Type196 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionContentPart>? Type196 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParamAssistant? Type197 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParamUserRole? Type197 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParamAssistantRole? Type198 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParamAssistant? Type198 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParamAssistantFunctionCall? Type199 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParamAssistantRole? Type199 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionMessageToolCall>? Type200 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParamAssistantFunctionCall? Type200 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionMessageReasoning>? Type201 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionMessageToolCall>? Type201 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParamTool? Type202 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionMessageReasoning>? Type202 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParamToolRole? Type203 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParamTool? Type203 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParamFunction? Type204 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParamToolRole? Type204 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParamFunctionRole? Type205 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParamFunction? Type205 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParamDeveloper? Type206 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParamFunctionRole? Type206 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParamDeveloperRole? Type207 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParamDeveloper? Type207 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParamFallback? Type208 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParamDeveloperRole? Type208 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ChatCompletionMessageParamFallbackRole? Type209 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParamFallback? Type209 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullish? Type210 { get; set; }
+        public global::Braintrust.ChatCompletionMessageParamFallbackRole? Type210 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishChat? Type211 { get; set; }
+        public global::Braintrust.PromptBlockDataNullish? Type211 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishChatType? Type212 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishChat? Type212 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionMessageParam>? Type213 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishChatType? Type213 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishCompletion? Type214 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionMessageParam>? Type214 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishCompletionType? Type215 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishCompletion? Type215 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishDecisions? Type216 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishCompletionType? Type216 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishDecisionsType? Type217 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishDecisions? Type217 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataNullishDecisionsInputVariant2Item>>? Type218 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishDecisionsType? Type218 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataNullishDecisionsInputVariant2Item>? Type219 { get; set; }
+        public global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataNullishDecisionsInputVariant2Item>>? Type219 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishDecisionsInputVariant2Item? Type220 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataNullishDecisionsInputVariant2Item>? Type220 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishDecisionsInputVariant2ItemRole? Type221 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishDecisionsInputVariant2Item? Type221 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishDecisionsQuestion? Type222 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishDecisionsInputVariant2ItemRole? Type222 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant1? Type223 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishDecisionsQuestion? Type223 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant1Type? Type224 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant1? Type224 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2? Type225 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant1Type? Type225 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2Type? Type226 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2? Type226 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2Choice>? Type227 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2Type? Type227 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2Choice? Type228 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2Choice>? Type228 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<string, bool?>? Type229 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2Choice? Type229 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3? Type230 { get; set; }
+        public global::Braintrust.AnyOf<string, bool?>? Type230 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3Type? Type231 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3? Type231 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3Level>? Type232 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3Type? Type232 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3Level? Type233 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3Level>? Type233 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ResponseFormatJsonSchema? Type234 { get; set; }
+        public global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3Level? Type234 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<object, string>? Type235 { get; set; }
+        public global::Braintrust.ResponseFormatJsonSchema? Type235 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ResponseFormatNullish? Type236 { get; set; }
+        public global::Braintrust.AnyOf<object, string>? Type236 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ResponseFormatNullishJsonObject? Type237 { get; set; }
+        public global::Braintrust.ResponseFormatNullish? Type237 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ResponseFormatNullishJsonObjectType? Type238 { get; set; }
+        public global::Braintrust.ResponseFormatNullishJsonObject? Type238 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ResponseFormatNullishJsonSchema? Type239 { get; set; }
+        public global::Braintrust.ResponseFormatNullishJsonObjectType? Type239 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ResponseFormatNullishJsonSchemaType? Type240 { get; set; }
+        public global::Braintrust.ResponseFormatNullishJsonSchema? Type240 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ResponseFormatNullishText? Type241 { get; set; }
+        public global::Braintrust.ResponseFormatNullishJsonSchemaType? Type241 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ResponseFormatNullishTextType? Type242 { get; set; }
+        public global::Braintrust.ResponseFormatNullishText? Type242 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParams? Type243 { get; set; }
+        public global::Braintrust.ResponseFormatNullishTextType? Type243 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsOpenAIModelParams? Type244 { get; set; }
+        public global::Braintrust.ModelParams? Type244 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceAuto? Type245 { get; set; }
+        public global::Braintrust.ModelParamsOpenAIModelParams? Type245 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceNone? Type246 { get; set; }
+        public global::Braintrust.ModelParamsOpenAIModelParamsReasoningMode? Type246 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceRequired? Type247 { get; set; }
+        public global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceAuto? Type247 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceFunction? Type248 { get; set; }
+        public global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceNone? Type248 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceFunctionType? Type249 { get; set; }
+        public global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceRequired? Type249 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceFunctionFunction? Type250 { get; set; }
+        public global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceFunction? Type250 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallAuto? Type251 { get; set; }
+        public global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceFunctionType? Type251 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallNone? Type252 { get; set; }
+        public global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceFunctionFunction? Type252 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallFunction? Type253 { get; set; }
+        public global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallAuto? Type253 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsOpenAIModelParamsReasoningEffort? Type254 { get; set; }
+        public global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallNone? Type254 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsOpenAIModelParamsChatTemplateKwargs? Type255 { get; set; }
+        public global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallFunction? Type255 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsOpenAIModelParamsVerbosity? Type256 { get; set; }
+        public global::Braintrust.ModelParamsOpenAIModelParamsReasoningEffort? Type256 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsAnthropicModelParams? Type257 { get; set; }
+        public global::Braintrust.ModelParamsOpenAIModelParamsChatTemplateKwargs? Type257 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsGoogleModelParams? Type258 { get; set; }
+        public global::Braintrust.ModelParamsOpenAIModelParamsVerbosity? Type258 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsWindowAIModelParams? Type259 { get; set; }
+        public global::Braintrust.ModelParamsAnthropicModelParams? Type259 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ModelParamsJsCompletionParams? Type260 { get; set; }
+        public global::Braintrust.ModelParamsAnthropicModelParamsReasoningMode? Type260 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptOptionsNullish? Type261 { get; set; }
+        public global::Braintrust.ModelParamsGoogleModelParams? Type261 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptParserNullish? Type262 { get; set; }
+        public global::Braintrust.ModelParamsGoogleModelParamsReasoningMode? Type262 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptParserNullishType? Type263 { get; set; }
+        public global::Braintrust.ModelParamsWindowAIModelParams? Type263 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PreprocessorId? Type264 { get; set; }
+        public global::Braintrust.ModelParamsWindowAIModelParamsReasoningMode? Type264 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PreprocessorIdFunction? Type265 { get; set; }
+        public global::Braintrust.ModelParamsJsCompletionParams? Type265 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PreprocessorIdFunctionType? Type266 { get; set; }
+        public global::Braintrust.ModelParamsJsCompletionParamsReasoningMode? Type266 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PreprocessorIdPreprocessorGlobal? Type267 { get; set; }
+        public global::Braintrust.PromptOptionsNullish? Type267 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PreprocessorIdPreprocessorGlobalType? Type268 { get; set; }
+        public global::Braintrust.PromptParserNullish? Type268 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PreprocessorIdPreprocessorGlobalFunctionType? Type269 { get; set; }
+        public global::Braintrust.PromptParserNullishType? Type269 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PreprocessorIdPreprocessorInline? Type270 { get; set; }
+        public global::Braintrust.PreprocessorId? Type270 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PreprocessorIdPreprocessorInlineType? Type271 { get; set; }
+        public global::Braintrust.PreprocessorIdFunction? Type271 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataNullish? Type272 { get; set; }
+        public global::Braintrust.PreprocessorIdFunctionType? Type272 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.PromptDataNullishToolFunctionVariant2Function, global::Braintrust.PromptDataNullishToolFunctionVariant2Global>? Type273 { get; set; }
+        public global::Braintrust.PreprocessorIdPreprocessorGlobal? Type273 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataNullishToolFunctionVariant2Function? Type274 { get; set; }
+        public global::Braintrust.PreprocessorIdPreprocessorGlobalType? Type274 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataNullishToolFunctionVariant2FunctionType? Type275 { get; set; }
+        public global::Braintrust.PreprocessorIdPreprocessorGlobalFunctionType? Type275 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataNullishToolFunctionVariant2Global? Type276 { get; set; }
+        public global::Braintrust.PreprocessorIdPreprocessorInline? Type276 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataNullishToolFunctionVariant2GlobalType? Type277 { get; set; }
+        public global::Braintrust.PreprocessorIdPreprocessorInlineType? Type277 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataNullishTemplateFormat? Type278 { get; set; }
+        public global::Braintrust.PromptDataNullish? Type278 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataNullishMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions? Type279 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.PromptDataNullishToolFunctionVariant2Function, global::Braintrust.PromptDataNullishToolFunctionVariant2Global>? Type279 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataNullishMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitionsType? Type280 { get; set; }
+        public global::Braintrust.PromptDataNullishToolFunctionVariant2Function? Type280 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataNullishMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers? Type281 { get; set; }
+        public global::Braintrust.PromptDataNullishToolFunctionVariant2FunctionType? Type281 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataNullishMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServersType? Type282 { get; set; }
+        public global::Braintrust.PromptDataNullishToolFunctionVariant2Global? Type282 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataNullishOrigin? Type283 { get; set; }
+        public global::Braintrust.PromptDataNullishToolFunctionVariant2GlobalType? Type283 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionTypeEnumNullish? Type284 { get; set; }
+        public global::Braintrust.PromptDataNullishTemplateFormat? Type284 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.Prompt? Type285 { get; set; }
+        public global::Braintrust.PromptDataNullishMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions? Type285 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptLogId? Type286 { get; set; }
+        public global::Braintrust.PromptDataNullishMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitionsType? Type286 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreatePrompt? Type287 { get; set; }
+        public global::Braintrust.PromptDataNullishMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers? Type287 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchPrompt? Type288 { get; set; }
+        public global::Braintrust.PromptDataNullishMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServersType? Type288 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.Permission? Type289 { get; set; }
+        public global::Braintrust.PromptDataNullishOrigin? Type289 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.Role? Type290 { get; set; }
+        public global::Braintrust.FunctionTypeEnumNullish? Type290 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.RoleMemberPermission>? Type291 { get; set; }
+        public global::Braintrust.Prompt? Type291 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.RoleMemberPermission? Type292 { get; set; }
+        public global::Braintrust.PromptLogId? Type292 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateRole? Type293 { get; set; }
+        public global::Braintrust.CreatePrompt? Type293 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.CreateRoleMemberPermission>? Type294 { get; set; }
+        public global::Braintrust.PatchPrompt? Type294 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateRoleMemberPermission? Type295 { get; set; }
+        public global::Braintrust.Permission? Type295 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchRole? Type296 { get; set; }
+        public global::Braintrust.Role? Type296 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.PatchRoleAddMemberPermission>? Type297 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.RoleMemberPermission>? Type297 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchRoleAddMemberPermission? Type298 { get; set; }
+        public global::Braintrust.RoleMemberPermission? Type298 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.PatchRoleRemoveMemberPermission>? Type299 { get; set; }
+        public global::Braintrust.CreateRole? Type299 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchRoleRemoveMemberPermission? Type300 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.CreateRoleMemberPermission>? Type300 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.Group? Type301 { get; set; }
+        public global::Braintrust.CreateRoleMemberPermission? Type301 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateGroup? Type302 { get; set; }
+        public global::Braintrust.PatchRole? Type302 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchGroup? Type303 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.PatchRoleAddMemberPermission>? Type303 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectGroup? Type304 { get; set; }
+        public global::Braintrust.PatchRoleAddMemberPermission? Type304 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectGroup? Type305 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.PatchRoleRemoveMemberPermission>? Type305 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectGroup? Type306 { get; set; }
+        public global::Braintrust.PatchRoleRemoveMemberPermission? Type306 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.Acl? Type307 { get; set; }
+        public global::Braintrust.Group? Type307 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AclItem? Type308 { get; set; }
+        public global::Braintrust.CreateGroup? Type308 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AclBatchUpdateResponse? Type309 { get; set; }
+        public global::Braintrust.PatchGroup? Type309 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.Acl>? Type310 { get; set; }
+        public global::Braintrust.ProjectGroup? Type310 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AclBatchUpdateRequest? Type311 { get; set; }
+        public global::Braintrust.CreateProjectGroup? Type311 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.AclItem>? Type312 { get; set; }
+        public global::Braintrust.PatchProjectGroup? Type312 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.User? Type313 { get; set; }
+        public global::Braintrust.Acl? Type313 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AutomationStatus? Type314 { get; set; }
+        public global::Braintrust.AclItem? Type314 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SpanScope? Type315 { get; set; }
+        public global::Braintrust.AclBatchUpdateResponse? Type315 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SpanScopeType? Type316 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.Acl>? Type316 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TraceScope? Type317 { get; set; }
+        public global::Braintrust.AclBatchUpdateRequest? Type317 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TraceScopeType? Type318 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.AclItem>? Type318 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GroupScope? Type319 { get; set; }
+        public global::Braintrust.User? Type319 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GroupScopeType? Type320 { get; set; }
+        public global::Braintrust.AutomationStatus? Type320 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GroupScopePlacement? Type321 { get; set; }
+        public global::Braintrust.SpanScope? Type321 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.RetentionObjectType? Type322 { get; set; }
+        public global::Braintrust.SpanScopeType? Type322 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SavedPreprocessorId? Type323 { get; set; }
+        public global::Braintrust.TraceScope? Type323 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SavedPreprocessorIdFunction? Type324 { get; set; }
+        public global::Braintrust.TraceScopeType? Type324 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SavedPreprocessorIdFunctionType? Type325 { get; set; }
+        public global::Braintrust.GroupScope? Type325 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SavedPreprocessorIdPreprocessorGlobal? Type326 { get; set; }
+        public global::Braintrust.GroupScopeType? Type326 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SavedPreprocessorIdPreprocessorGlobalType? Type327 { get; set; }
+        public global::Braintrust.GroupScopePlacement? Type327 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SavedPreprocessorIdPreprocessorGlobalFunctionType? Type328 { get; set; }
+        public global::Braintrust.RetentionObjectType? Type328 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfig? Type329 { get; set; }
+        public global::Braintrust.SavedPreprocessorId? Type329 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigEventType? Type330 { get; set; }
+        public global::Braintrust.SavedPreprocessorIdFunction? Type330 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigProductOrigin? Type331 { get; set; }
+        public global::Braintrust.SavedPreprocessorIdFunctionType? Type331 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigThreshold? Type332 { get; set; }
+        public global::Braintrust.SavedPreprocessorIdPreprocessorGlobal? Type332 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigThresholdCalculation? Type333 { get; set; }
+        public global::Braintrust.SavedPreprocessorIdPreprocessorGlobalType? Type333 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigThresholdCalculationType? Type334 { get; set; }
+        public global::Braintrust.SavedPreprocessorIdPreprocessorGlobalFunctionType? Type334 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigThresholdCalculationOutput? Type335 { get; set; }
+        public global::Braintrust.WindowedAutomationConfig? Type335 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigThresholdCalculationOutputType? Type336 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigEventType? Type336 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigThresholdPolicy? Type337 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigProductOrigin? Type337 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigThresholdPolicyCondition? Type338 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigThreshold? Type338 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigThresholdPolicyConditionType? Type339 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigThresholdCalculation? Type339 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigThresholdPolicyConditionOperator? Type340 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigThresholdCalculationType? Type340 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigThresholdPolicyNoDataBehavior? Type341 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigThresholdCalculationOutput? Type341 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigWindow? Type342 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigThresholdCalculationOutputType? Type342 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.OneOf<global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1, global::Braintrust.WindowedAutomationConfigWindowScheduleVariant2>? Type343 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigThresholdPolicy? Type343 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1? Type344 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigThresholdPolicyCondition? Type344 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1Type? Type345 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigThresholdPolicyConditionType? Type345 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigWindowScheduleVariant2? Type346 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigThresholdPolicyConditionOperator? Type346 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigWindowScheduleVariant2Type? Type347 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigThresholdPolicyNoDataBehavior? Type347 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigLoop? Type348 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigWindow? Type348 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigLoopDigest? Type349 { get; set; }
+        public global::Braintrust.OneOf<global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1, global::Braintrust.WindowedAutomationConfigWindowScheduleVariant2>? Type349 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigLoopDigestWritingStyle? Type350 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1? Type350 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigLoopHarness? Type351 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1Type? Type351 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigLoopReasoningEffort? Type352 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigWindowScheduleVariant2? Type352 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigLoopTarget? Type353 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigWindowScheduleVariant2Type? Type353 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigLoopTargetType? Type354 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigLoop? Type354 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigLoopTargetId? Type355 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigLoopDigest? Type355 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigPatterns? Type356 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigLoopDigestWritingStyle? Type356 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigPatternsClassification? Type357 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigLoopHarness? Type357 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigActionVariant1? Type358 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigLoopReasoningEffort? Type358 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigActionVariant1Type? Type359 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigLoopTarget? Type359 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.WindowedAutomationConfigActionVariant1HeaderVariant1, global::Braintrust.WindowedAutomationConfigActionVariant1HeaderVariant2>? Type360 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigLoopTargetType? Type360 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigActionVariant1HeaderVariant1? Type361 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigLoopTargetId? Type361 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigActionVariant1HeaderVariant2? Type362 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigPatterns? Type362 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigActionVariant2? Type363 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigPatternsClassification? Type363 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigActionVariant2Type? Type364 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigActionVariant1? Type364 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigActionVariant3? Type365 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigActionVariant1Type? Type365 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigActionVariant3Type? Type366 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.WindowedAutomationConfigActionVariant1HeaderVariant1, global::Braintrust.WindowedAutomationConfigActionVariant1HeaderVariant2>? Type366 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.WindowedAutomationConfigActionVariant3Severity? Type367 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigActionVariant1HeaderVariant1? Type367 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicAutomationFacetModel? Type368 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigActionVariant1HeaderVariant2? Type368 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicMapFunctionAutomation? Type369 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigActionVariant2? Type369 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.TopicMapFunctionAutomationFunctionVariant2Function, global::Braintrust.TopicMapFunctionAutomationFunctionVariant2Global>? Type370 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigActionVariant2Type? Type370 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicMapFunctionAutomationFunctionVariant2Function? Type371 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigActionVariant3? Type371 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicMapFunctionAutomationFunctionVariant2FunctionType? Type372 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigActionVariant3Type? Type372 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicMapFunctionAutomationFunctionVariant2Global? Type373 { get; set; }
+        public global::Braintrust.WindowedAutomationConfigActionVariant3Severity? Type373 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicMapFunctionAutomationFunctionVariant2GlobalType? Type374 { get; set; }
+        public global::Braintrust.TopicAutomationFacetModel? Type374 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicAutomationDataScope? Type375 { get; set; }
+        public global::Braintrust.TopicMapFunctionAutomation? Type375 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicAutomationDataScopeVariant1? Type376 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.TopicMapFunctionAutomationFunctionVariant2Function, global::Braintrust.TopicMapFunctionAutomationFunctionVariant2Global>? Type376 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicAutomationDataScopeVariant1Type? Type377 { get; set; }
+        public global::Braintrust.TopicMapFunctionAutomationFunctionVariant2Function? Type377 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicAutomationDataScopeVariant2? Type378 { get; set; }
+        public global::Braintrust.TopicMapFunctionAutomationFunctionVariant2FunctionType? Type378 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicAutomationDataScopeVariant2Type? Type379 { get; set; }
+        public global::Braintrust.TopicMapFunctionAutomationFunctionVariant2Global? Type379 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicAutomationDataScopeVariant3? Type380 { get; set; }
+        public global::Braintrust.TopicMapFunctionAutomationFunctionVariant2GlobalType? Type380 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicAutomationDataScopeVariant3Type? Type381 { get; set; }
+        public global::Braintrust.TopicAutomationDataScope? Type381 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicAutomationConfig? Type382 { get; set; }
+        public global::Braintrust.TopicAutomationDataScopeVariant1? Type382 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicAutomationConfigEventType? Type383 { get; set; }
+        public global::Braintrust.TopicAutomationDataScopeVariant1Type? Type383 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Function, global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Global>? Type384 { get; set; }
+        public global::Braintrust.TopicAutomationDataScopeVariant2? Type384 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Function? Type385 { get; set; }
+        public global::Braintrust.TopicAutomationDataScopeVariant2Type? Type385 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicAutomationConfigFacetFunctionVariant2FunctionType? Type386 { get; set; }
+        public global::Braintrust.TopicAutomationDataScopeVariant3? Type386 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Global? Type387 { get; set; }
+        public global::Braintrust.TopicAutomationDataScopeVariant3Type? Type387 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicAutomationConfigFacetFunctionVariant2GlobalType? Type388 { get; set; }
+        public global::Braintrust.TopicAutomationConfig? Type388 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.TopicMapFunctionAutomation>? Type389 { get; set; }
+        public global::Braintrust.TopicAutomationConfigEventType? Type389 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.SpanScope, global::Braintrust.TraceScope, global::Braintrust.GroupScope>? Type390 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Function, global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Global>? Type390 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<string, global::Braintrust.TopicAutomationConfigBackfillTimeRange>? Type391 { get; set; }
+        public global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Function? Type391 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicAutomationConfigBackfillTimeRange? Type392 { get; set; }
+        public global::Braintrust.TopicAutomationConfigFacetFunctionVariant2FunctionType? Type392 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicDigestAutomationConfig? Type393 { get; set; }
+        public global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Global? Type393 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicDigestAutomationConfigEventType? Type394 { get; set; }
+        public global::Braintrust.TopicAutomationConfigFacetFunctionVariant2GlobalType? Type394 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicDigestAutomationConfigAction? Type395 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.TopicMapFunctionAutomation>? Type395 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicDigestAutomationConfigActionType? Type396 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.SpanScope, global::Braintrust.TraceScope, global::Braintrust.GroupScope>? Type396 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomation? Type397 { get; set; }
+        public global::Braintrust.AnyOf<string, global::Braintrust.TopicAutomationConfigBackfillTimeRange>? Type397 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant1? Type398 { get; set; }
+        public global::Braintrust.TopicAutomationConfigBackfillTimeRange? Type398 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant1EventType? Type399 { get; set; }
+        public global::Braintrust.TopicDigestAutomationConfig? Type399 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1? Type400 { get; set; }
+        public global::Braintrust.TopicDigestAutomationConfigEventType? Type400 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1Type? Type401 { get; set; }
+        public global::Braintrust.TopicDigestAutomationConfigAction? Type401 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1HeaderVariant1? Type402 { get; set; }
+        public global::Braintrust.TopicDigestAutomationConfigActionType? Type402 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1HeaderVariant2? Type403 { get; set; }
+        public global::Braintrust.ProjectAutomation? Type403 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant2? Type404 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant1? Type404 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant2Type? Type405 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant1EventType? Type405 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant3? Type406 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1? Type406 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant3Type? Type407 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1Type? Type407 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant3Severity? Type408 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1HeaderVariant1? Type408 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant2? Type409 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1HeaderVariant2? Type409 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant2EventType? Type410 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant2? Type410 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant1? Type411 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant2Type? Type411 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant1Type? Type412 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant3? Type412 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant2? Type413 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant3Type? Type413 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant2Type? Type414 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant1ActionVariant3Severity? Type414 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant3? Type415 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant2? Type415 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant3Type? Type416 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant2EventType? Type416 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant2Format? Type417 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant1? Type417 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.OneOf<global::Braintrust.ProjectAutomationConfigVariant2CredentialsVariant1, global::Braintrust.ProjectAutomationConfigVariant2CredentialsVariant2>? Type418 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant1Type? Type418 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant2CredentialsVariant1? Type419 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant2? Type419 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant2CredentialsVariant1Type? Type420 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant2Type? Type420 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant2CredentialsVariant2? Type421 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant3? Type421 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant2CredentialsVariant2Type? Type422 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant3Type? Type422 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant3? Type423 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant2Format? Type423 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant3EventType? Type424 { get; set; }
+        public global::Braintrust.OneOf<global::Braintrust.ProjectAutomationConfigVariant2CredentialsVariant1, global::Braintrust.ProjectAutomationConfigVariant2CredentialsVariant2>? Type424 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant3ObjectType? Type425 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant2CredentialsVariant1? Type425 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant3Format? Type426 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant2CredentialsVariant1Type? Type426 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant4? Type427 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant2CredentialsVariant2? Type427 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant4EventType? Type428 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant2CredentialsVariant2Type? Type428 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant5? Type429 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant3? Type429 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant5EventType? Type430 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant3EventType? Type430 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1? Type431 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant3ObjectType? Type431 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1Type? Type432 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant3Format? Type432 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1HeaderVariant1? Type433 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant4? Type433 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1HeaderVariant2? Type434 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant4EventType? Type434 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant2? Type435 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant5? Type435 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant2Type? Type436 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant5EventType? Type436 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant3? Type437 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1? Type437 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant3Type? Type438 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1Type? Type438 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant3Severity? Type439 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1HeaderVariant1? Type439 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectAutomationRuntimeBlock? Type440 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1HeaderVariant2? Type440 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomation? Type441 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant2? Type441 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant1? Type442 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant2Type? Type442 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant1EventType? Type443 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant3? Type443 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1? Type444 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant3Type? Type444 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1Type? Type445 { get; set; }
+        public global::Braintrust.ProjectAutomationConfigVariant5ActionVariant3Severity? Type445 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant1? Type446 { get; set; }
+        public global::Braintrust.ProjectAutomationRuntimeBlock? Type446 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant2? Type447 { get; set; }
+        public global::Braintrust.CreateProjectAutomation? Type447 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant2? Type448 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant1? Type448 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant2Type? Type449 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant1EventType? Type449 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant3? Type450 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1? Type450 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant3Type? Type451 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1Type? Type451 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant3Severity? Type452 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant1? Type452 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant2? Type453 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant2? Type453 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant2EventType? Type454 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant2? Type454 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant1? Type455 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant2Type? Type455 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant1Type? Type456 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant3? Type456 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant2? Type457 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant3Type? Type457 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant2Type? Type458 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant3Severity? Type458 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant3? Type459 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant2? Type459 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant3Type? Type460 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant2EventType? Type460 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant2Format? Type461 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant1? Type461 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant2CredentialsVariant1? Type462 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant1Type? Type462 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant2CredentialsVariant1Type? Type463 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant2? Type463 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant2CredentialsVariant2? Type464 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant2Type? Type464 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant2CredentialsVariant2Type? Type465 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant3? Type465 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant3? Type466 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant3Type? Type466 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant3EventType? Type467 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant2Format? Type467 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant3ObjectType? Type468 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant2CredentialsVariant1? Type468 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant3Format? Type469 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant2CredentialsVariant1Type? Type469 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant4? Type470 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant2CredentialsVariant2? Type470 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant4EventType? Type471 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant2CredentialsVariant2Type? Type471 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant5? Type472 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant3? Type472 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant5EventType? Type473 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant3EventType? Type473 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1? Type474 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant3ObjectType? Type474 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1Type? Type475 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant3Format? Type475 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant1? Type476 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant4? Type476 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant2? Type477 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant4EventType? Type477 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant2? Type478 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant5? Type478 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant2Type? Type479 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant5EventType? Type479 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant3? Type480 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1? Type480 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant3Type? Type481 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1Type? Type481 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant3Severity? Type482 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant1? Type482 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomation? Type483 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant2? Type483 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant1? Type484 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant2? Type484 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant1EventType? Type485 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant2Type? Type485 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1? Type486 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant3? Type486 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1Type? Type487 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant3Type? Type487 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant1? Type488 { get; set; }
+        public global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant3Severity? Type488 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2? Type489 { get; set; }
+        public global::Braintrust.PatchProjectAutomation? Type489 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant2? Type490 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant1? Type490 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant2Type? Type491 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant1EventType? Type491 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant3? Type492 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1? Type492 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant3Type? Type493 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1Type? Type493 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant3Severity? Type494 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant1? Type494 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant2? Type495 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2? Type495 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant2EventType? Type496 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant2? Type496 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant1? Type497 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant2Type? Type497 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant1Type? Type498 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant3? Type498 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant2? Type499 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant3Type? Type499 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant2Type? Type500 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant3Severity? Type500 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant3? Type501 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant2? Type501 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant3Type? Type502 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant2EventType? Type502 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant2Format? Type503 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant1? Type503 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant2CredentialsVariant1? Type504 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant1Type? Type504 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant2CredentialsVariant1Type? Type505 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant2? Type505 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant2CredentialsVariant2? Type506 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant2Type? Type506 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant2CredentialsVariant2Type? Type507 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant3? Type507 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant3? Type508 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant3Type? Type508 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant3EventType? Type509 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant2Format? Type509 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant3ObjectType? Type510 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant2CredentialsVariant1? Type510 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant3Format? Type511 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant2CredentialsVariant1Type? Type511 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant4? Type512 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant2CredentialsVariant2? Type512 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant4EventType? Type513 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant2CredentialsVariant2Type? Type513 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant5? Type514 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant3? Type514 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant5EventType? Type515 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant3EventType? Type515 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1? Type516 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant3ObjectType? Type516 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1Type? Type517 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant3Format? Type517 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant1? Type518 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant4? Type518 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2? Type519 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant4EventType? Type519 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant2? Type520 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant5? Type520 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant2Type? Type521 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant5EventType? Type521 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant3? Type522 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1? Type522 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant3Type? Type523 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1Type? Type523 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant3Severity? Type524 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant1? Type524 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectScoreCategory? Type525 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2? Type525 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectScoreCategories? Type526 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant2? Type526 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ProjectScoreCategory>? Type527 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant2Type? Type527 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.OnlineScoreConfig? Type528 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant3? Type528 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.OnlineScoreConfigServiceTier? Type529 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant3Type? Type529 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.OnlineScoreConfigScorerVariant2Function, global::Braintrust.OnlineScoreConfigScorerVariant2Global>?>>? Type530 { get; set; }
+        public global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant3Severity? Type530 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.OnlineScoreConfigScorerVariant2Function, global::Braintrust.OnlineScoreConfigScorerVariant2Global>?>? Type531 { get; set; }
+        public global::Braintrust.ProjectScoreCategory? Type531 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.OnlineScoreConfigScorerVariant2Function, global::Braintrust.OnlineScoreConfigScorerVariant2Global>? Type532 { get; set; }
+        public global::Braintrust.ProjectScoreCategories? Type532 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.OnlineScoreConfigScorerVariant2Function? Type533 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ProjectScoreCategory>? Type533 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.OnlineScoreConfigScorerVariant2FunctionType? Type534 { get; set; }
+        public global::Braintrust.OnlineScoreConfig? Type534 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.OnlineScoreConfigScorerVariant2Global? Type535 { get; set; }
+        public global::Braintrust.OnlineScoreConfigServiceTier? Type535 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.OnlineScoreConfigScorerVariant2GlobalType? Type536 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.OnlineScoreConfigScorerVariant2Function, global::Braintrust.OnlineScoreConfigScorerVariant2Global>?>>? Type536 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectScoreCondition? Type537 { get; set; }
+        public global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.OnlineScoreConfigScorerVariant2Function, global::Braintrust.OnlineScoreConfigScorerVariant2Global>?>? Type537 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectScoreConditionWhen? Type538 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.OnlineScoreConfigScorerVariant2Function, global::Braintrust.OnlineScoreConfigScorerVariant2Global>? Type538 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectScoreConditionBehavior? Type539 { get; set; }
+        public global::Braintrust.OnlineScoreConfigScorerVariant2Function? Type539 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectScoreConfig? Type540 { get; set; }
+        public global::Braintrust.OnlineScoreConfigScorerVariant2FunctionType? Type540 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectScoreConfigVisibility? Type541 { get; set; }
+        public global::Braintrust.OnlineScoreConfigScorerVariant2Global? Type541 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ProjectScoreConfigObjectType>? Type542 { get; set; }
+        public global::Braintrust.OnlineScoreConfigScorerVariant2GlobalType? Type542 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectScoreConfigObjectType? Type543 { get; set; }
+        public global::Braintrust.ProjectScoreCondition? Type543 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectScore? Type544 { get; set; }
+        public global::Braintrust.ProjectScoreConditionWhen? Type544 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectScore? Type545 { get; set; }
+        public global::Braintrust.ProjectScoreConditionBehavior? Type545 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectScore? Type546 { get; set; }
+        public global::Braintrust.ProjectScoreConfig? Type546 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProjectTag? Type547 { get; set; }
+        public global::Braintrust.ProjectScoreConfigVisibility? Type547 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateProjectTag? Type548 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ProjectScoreConfigObjectType>? Type548 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchProjectTag? Type549 { get; set; }
+        public global::Braintrust.ProjectScoreConfigObjectType? Type549 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.SpanIFrame? Type550 { get; set; }
+        public global::Braintrust.ProjectScore? Type550 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateSpanIFrame? Type551 { get; set; }
+        public global::Braintrust.CreateProjectScore? Type551 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchSpanIFrame? Type552 { get; set; }
+        public global::Braintrust.PatchProjectScore? Type552 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundle? Type553 { get; set; }
+        public global::Braintrust.ProjectTag? Type553 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleRuntimeContext? Type554 { get; set; }
+        public global::Braintrust.CreateProjectTag? Type554 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleRuntimeContextRuntime? Type555 { get; set; }
+        public global::Braintrust.PatchProjectTag? Type555 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.CodeBundleLocationExperiment, global::Braintrust.CodeBundleLocationFunction, global::Braintrust.CodeBundleLocationVariant3>? Type556 { get; set; }
+        public global::Braintrust.SpanIFrame? Type556 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationExperiment? Type557 { get; set; }
+        public global::Braintrust.CreateSpanIFrame? Type557 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationExperimentType? Type558 { get; set; }
+        public global::Braintrust.PatchSpanIFrame? Type558 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationExperimentPositionVariant1? Type559 { get; set; }
+        public global::Braintrust.CodeBundle? Type559 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationExperimentPositionVariant1Type? Type560 { get; set; }
+        public global::Braintrust.CodeBundleRuntimeContext? Type560 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationExperimentPositionScorer? Type561 { get; set; }
+        public global::Braintrust.CodeBundleRuntimeContextRuntime? Type561 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationExperimentPositionScorerType? Type562 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.CodeBundleLocationExperiment, global::Braintrust.CodeBundleLocationFunction, global::Braintrust.CodeBundleLocationVariant3>? Type562 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationExperimentPositionClassifier? Type563 { get; set; }
+        public global::Braintrust.CodeBundleLocationExperiment? Type563 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationExperimentPositionClassifierType? Type564 { get; set; }
+        public global::Braintrust.CodeBundleLocationExperimentType? Type564 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationFunction? Type565 { get; set; }
+        public global::Braintrust.CodeBundleLocationExperimentPositionVariant1? Type565 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationFunctionType? Type566 { get; set; }
+        public global::Braintrust.CodeBundleLocationExperimentPositionVariant1Type? Type566 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationVariant3? Type567 { get; set; }
+        public global::Braintrust.CodeBundleLocationExperimentPositionScorer? Type567 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationVariant3Type? Type568 { get; set; }
+        public global::Braintrust.CodeBundleLocationExperimentPositionScorerType? Type568 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.OneOf<global::Braintrust.CodeBundleLocationVariant3SandboxSpecVariant1, global::Braintrust.CodeBundleLocationVariant3SandboxSpecVariant2>? Type569 { get; set; }
+        public global::Braintrust.CodeBundleLocationExperimentPositionClassifier? Type569 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationVariant3SandboxSpecVariant1? Type570 { get; set; }
+        public global::Braintrust.CodeBundleLocationExperimentPositionClassifierType? Type570 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationVariant3SandboxSpecVariant1Provider? Type571 { get; set; }
+        public global::Braintrust.CodeBundleLocationFunction? Type571 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationVariant3SandboxSpecVariant2? Type572 { get; set; }
+        public global::Braintrust.CodeBundleLocationFunctionType? Type572 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CodeBundleLocationVariant3SandboxSpecVariant2Provider? Type573 { get; set; }
+        public global::Braintrust.CodeBundleLocationVariant3? Type573 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionIdRef? Type574 { get; set; }
+        public global::Braintrust.CodeBundleLocationVariant3Type? Type574 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockData? Type575 { get; set; }
+        public global::Braintrust.OneOf<global::Braintrust.CodeBundleLocationVariant3SandboxSpecVariant1, global::Braintrust.CodeBundleLocationVariant3SandboxSpecVariant2>? Type575 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataChat? Type576 { get; set; }
+        public global::Braintrust.CodeBundleLocationVariant3SandboxSpecVariant1? Type576 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataChatType? Type577 { get; set; }
+        public global::Braintrust.CodeBundleLocationVariant3SandboxSpecVariant1Provider? Type577 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataCompletion? Type578 { get; set; }
+        public global::Braintrust.CodeBundleLocationVariant3SandboxSpecVariant2? Type578 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataCompletionType? Type579 { get; set; }
+        public global::Braintrust.CodeBundleLocationVariant3SandboxSpecVariant2Provider? Type579 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataDecisions? Type580 { get; set; }
+        public global::Braintrust.FunctionIdRef? Type580 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataDecisionsType? Type581 { get; set; }
+        public global::Braintrust.PromptBlockData? Type581 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataDecisionsInputVariant2Item>>? Type582 { get; set; }
+        public global::Braintrust.PromptBlockDataChat? Type582 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataDecisionsInputVariant2Item>? Type583 { get; set; }
+        public global::Braintrust.PromptBlockDataChatType? Type583 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataDecisionsInputVariant2Item? Type584 { get; set; }
+        public global::Braintrust.PromptBlockDataCompletion? Type584 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataDecisionsInputVariant2ItemRole? Type585 { get; set; }
+        public global::Braintrust.PromptBlockDataCompletionType? Type585 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataDecisionsQuestion? Type586 { get; set; }
+        public global::Braintrust.PromptBlockDataDecisions? Type586 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant1? Type587 { get; set; }
+        public global::Braintrust.PromptBlockDataDecisionsType? Type587 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant1Type? Type588 { get; set; }
+        public global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataDecisionsInputVariant2Item>>? Type588 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant2? Type589 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataDecisionsInputVariant2Item>? Type589 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant2Type? Type590 { get; set; }
+        public global::Braintrust.PromptBlockDataDecisionsInputVariant2Item? Type590 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataDecisionsQuestionVariant2Choice>? Type591 { get; set; }
+        public global::Braintrust.PromptBlockDataDecisionsInputVariant2ItemRole? Type591 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant2Choice? Type592 { get; set; }
+        public global::Braintrust.PromptBlockDataDecisionsQuestion? Type592 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant3? Type593 { get; set; }
+        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant1? Type593 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant3Type? Type594 { get; set; }
+        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant1Type? Type594 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataDecisionsQuestionVariant3Level>? Type595 { get; set; }
+        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant2? Type595 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant3Level? Type596 { get; set; }
+        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant2Type? Type596 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNode? Type597 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataDecisionsQuestionVariant2Choice>? Type597 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant1? Type598 { get; set; }
+        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant2Choice? Type598 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant1Position? Type599 { get; set; }
+        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant3? Type599 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant1Type? Type600 { get; set; }
+        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant3Type? Type600 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant2? Type601 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataDecisionsQuestionVariant3Level>? Type601 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant2Position? Type602 { get; set; }
+        public global::Braintrust.PromptBlockDataDecisionsQuestionVariant3Level? Type602 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant2Type? Type603 { get; set; }
+        public global::Braintrust.GraphNode? Type603 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant3? Type604 { get; set; }
+        public global::Braintrust.GraphNodeVariant1? Type604 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant3Position? Type605 { get; set; }
+        public global::Braintrust.GraphNodeVariant1Position? Type605 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant3Type? Type606 { get; set; }
+        public global::Braintrust.GraphNodeVariant1Type? Type606 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant4? Type607 { get; set; }
+        public global::Braintrust.GraphNodeVariant2? Type607 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant4Position? Type608 { get; set; }
+        public global::Braintrust.GraphNodeVariant2Position? Type608 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant4Type? Type609 { get; set; }
+        public global::Braintrust.GraphNodeVariant2Type? Type609 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant5? Type610 { get; set; }
+        public global::Braintrust.GraphNodeVariant3? Type610 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant5Position? Type611 { get; set; }
+        public global::Braintrust.GraphNodeVariant3Position? Type611 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant5Type? Type612 { get; set; }
+        public global::Braintrust.GraphNodeVariant3Type? Type612 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant6? Type613 { get; set; }
+        public global::Braintrust.GraphNodeVariant4? Type613 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant6Position? Type614 { get; set; }
+        public global::Braintrust.GraphNodeVariant4Position? Type614 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant6Type? Type615 { get; set; }
+        public global::Braintrust.GraphNodeVariant4Type? Type615 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant7? Type616 { get; set; }
+        public global::Braintrust.GraphNodeVariant5? Type616 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant7Position? Type617 { get; set; }
+        public global::Braintrust.GraphNodeVariant5Position? Type617 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant7Type? Type618 { get; set; }
+        public global::Braintrust.GraphNodeVariant5Type? Type618 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant8? Type619 { get; set; }
+        public global::Braintrust.GraphNodeVariant6? Type619 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant8Position? Type620 { get; set; }
+        public global::Braintrust.GraphNodeVariant6Position? Type620 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphNodeVariant8Type? Type621 { get; set; }
+        public global::Braintrust.GraphNodeVariant6Type? Type621 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphEdge? Type622 { get; set; }
+        public global::Braintrust.GraphNodeVariant7? Type622 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphEdgeSource? Type623 { get; set; }
+        public global::Braintrust.GraphNodeVariant7Position? Type623 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphEdgeTarget? Type624 { get; set; }
+        public global::Braintrust.GraphNodeVariant7Type? Type624 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphEdgePurpose? Type625 { get; set; }
+        public global::Braintrust.GraphNodeVariant8? Type625 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphData? Type626 { get; set; }
+        public global::Braintrust.GraphNodeVariant8Position? Type626 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GraphDataType? Type627 { get; set; }
+        public global::Braintrust.GraphNodeVariant8Type? Type627 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.GraphNode>? Type628 { get; set; }
+        public global::Braintrust.GraphEdge? Type628 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.GraphEdge>? Type629 { get; set; }
+        public global::Braintrust.GraphEdgeSource? Type629 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FacetPreprocessorId? Type630 { get; set; }
+        public global::Braintrust.GraphEdgeTarget? Type630 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FacetPreprocessorIdFunction? Type631 { get; set; }
+        public global::Braintrust.GraphEdgePurpose? Type631 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FacetPreprocessorIdFunctionType? Type632 { get; set; }
+        public global::Braintrust.GraphData? Type632 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FacetPreprocessorIdGlobal? Type633 { get; set; }
+        public global::Braintrust.GraphDataType? Type633 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FacetPreprocessorIdGlobalType? Type634 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.GraphNode>? Type634 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FacetPreprocessorIdPreprocessorInline? Type635 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.GraphEdge>? Type635 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FacetPreprocessorIdPreprocessorInlineType? Type636 { get; set; }
+        public global::Braintrust.FacetPreprocessorId? Type636 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FacetData? Type637 { get; set; }
+        public global::Braintrust.FacetPreprocessorIdFunction? Type637 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FacetDataType? Type638 { get; set; }
+        public global::Braintrust.FacetPreprocessorIdFunctionType? Type638 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicMapGenerationSettings? Type639 { get; set; }
+        public global::Braintrust.FacetPreprocessorIdGlobal? Type639 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicMapGenerationSettingsAlgorithm? Type640 { get; set; }
+        public global::Braintrust.FacetPreprocessorIdGlobalType? Type640 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicMapGenerationSettingsDimensionReduction? Type641 { get; set; }
+        public global::Braintrust.FacetPreprocessorIdPreprocessorInline? Type641 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicMapData? Type642 { get; set; }
+        public global::Braintrust.FacetPreprocessorIdPreprocessorInlineType? Type642 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicMapDataType? Type643 { get; set; }
+        public global::Braintrust.FacetData? Type643 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.TopicMapDataSourceFacetFunctionVariant2Function, global::Braintrust.TopicMapDataSourceFacetFunctionVariant2Global>? Type644 { get; set; }
+        public global::Braintrust.FacetDataType? Type644 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicMapDataSourceFacetFunctionVariant2Function? Type645 { get; set; }
+        public global::Braintrust.TopicMapGenerationSettings? Type645 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicMapDataSourceFacetFunctionVariant2FunctionType? Type646 { get; set; }
+        public global::Braintrust.TopicMapGenerationSettingsAlgorithm? Type646 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicMapDataSourceFacetFunctionVariant2Global? Type647 { get; set; }
+        public global::Braintrust.TopicMapGenerationSettingsDimensionReduction? Type647 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicMapDataSourceFacetFunctionVariant2GlobalType? Type648 { get; set; }
+        public global::Braintrust.TopicMapData? Type648 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.TopicMapDataReconcileMode? Type649 { get; set; }
+        public global::Braintrust.TopicMapDataType? Type649 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.BatchedFacetData? Type650 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.TopicMapDataSourceFacetFunctionVariant2Function, global::Braintrust.TopicMapDataSourceFacetFunctionVariant2Global>? Type650 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.BatchedFacetDataType? Type651 { get; set; }
+        public global::Braintrust.TopicMapDataSourceFacetFunctionVariant2Function? Type651 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.BatchedFacetDataFacet>? Type652 { get; set; }
+        public global::Braintrust.TopicMapDataSourceFacetFunctionVariant2FunctionType? Type652 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.BatchedFacetDataFacet? Type653 { get; set; }
+        public global::Braintrust.TopicMapDataSourceFacetFunctionVariant2Global? Type653 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<global::Braintrust.BatchedFacetDataTopicMap>>? Type654 { get; set; }
+        public global::Braintrust.TopicMapDataSourceFacetFunctionVariant2GlobalType? Type654 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.BatchedFacetDataTopicMap>? Type655 { get; set; }
+        public global::Braintrust.TopicMapDataReconcileMode? Type655 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.BatchedFacetDataTopicMap? Type656 { get; set; }
+        public global::Braintrust.BatchedFacetData? Type656 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionData? Type657 { get; set; }
+        public global::Braintrust.BatchedFacetDataType? Type657 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataPrompt? Type658 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.BatchedFacetDataFacet>? Type658 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataPromptType? Type659 { get; set; }
+        public global::Braintrust.BatchedFacetDataFacet? Type659 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataCode? Type660 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.IList<global::Braintrust.BatchedFacetDataTopicMap>>? Type660 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataCodeType? Type661 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.BatchedFacetDataTopicMap>? Type661 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.AllOf<global::Braintrust.FunctionDataCodeData, global::Braintrust.CodeBundle>?, global::Braintrust.FunctionDataCodeData2>? Type662 { get; set; }
+        public global::Braintrust.BatchedFacetDataTopicMap? Type662 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AllOf<global::Braintrust.FunctionDataCodeData, global::Braintrust.CodeBundle>? Type663 { get; set; }
+        public global::Braintrust.FunctionData? Type663 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataCodeData? Type664 { get; set; }
+        public global::Braintrust.FunctionDataPrompt? Type664 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataCodeDataType? Type665 { get; set; }
+        public global::Braintrust.FunctionDataPromptType? Type665 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataCodeData2? Type666 { get; set; }
+        public global::Braintrust.FunctionDataCode? Type666 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataCodeDataType2? Type667 { get; set; }
+        public global::Braintrust.FunctionDataCodeType? Type667 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataCodeDataRuntimeContext? Type668 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.AllOf<global::Braintrust.FunctionDataCodeData, global::Braintrust.CodeBundle>?, global::Braintrust.FunctionDataCodeData2>? Type668 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataCodeDataRuntimeContextRuntime? Type669 { get; set; }
+        public global::Braintrust.AllOf<global::Braintrust.FunctionDataCodeData, global::Braintrust.CodeBundle>? Type669 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataRemoteEval? Type670 { get; set; }
+        public global::Braintrust.FunctionDataCodeData? Type670 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataRemoteEvalType? Type671 { get; set; }
+        public global::Braintrust.FunctionDataCodeDataType? Type671 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataGlobal? Type672 { get; set; }
+        public global::Braintrust.FunctionDataCodeData2? Type672 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataGlobalType? Type673 { get; set; }
+        public global::Braintrust.FunctionDataCodeDataType2? Type673 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataParameters? Type674 { get; set; }
+        public global::Braintrust.FunctionDataCodeDataRuntimeContext? Type674 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataParametersType? Type675 { get; set; }
+        public global::Braintrust.FunctionDataCodeDataRuntimeContextRuntime? Type675 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataParametersSchema? Type676 { get; set; }
+        public global::Braintrust.FunctionDataRemoteEval? Type676 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataParametersSchemaType? Type677 { get; set; }
+        public global::Braintrust.FunctionDataRemoteEvalType? Type677 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, object>? Type678 { get; set; }
+        public global::Braintrust.FunctionDataGlobal? Type678 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AllOf<global::Braintrust.TopicMapData, object>? Type679 { get; set; }
+        public global::Braintrust.FunctionDataGlobalType? Type679 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversation? Type680 { get; set; }
+        public global::Braintrust.FunctionDataParameters? Type680 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationType? Type681 { get; set; }
+        public global::Braintrust.FunctionDataParametersType? Type681 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.FunctionDataConversationConfigVariant1, global::Braintrust.FunctionDataConversationConfigVariant2>? Type682 { get; set; }
+        public global::Braintrust.FunctionDataParametersSchema? Type682 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant1? Type683 { get; set; }
+        public global::Braintrust.FunctionDataParametersSchemaType? Type683 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant1Initiator? Type684 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, object>? Type684 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant1Modality? Type685 { get; set; }
+        public global::Braintrust.AllOf<global::Braintrust.TopicMapData, object>? Type685 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant1? Type686 { get; set; }
+        public global::Braintrust.FunctionDataConversation? Type686 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant1Type? Type687 { get; set; }
+        public global::Braintrust.FunctionDataConversationType? Type687 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant2? Type688 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.FunctionDataConversationConfigVariant1, global::Braintrust.FunctionDataConversationConfigVariant2>? Type688 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant2Type? Type689 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant1? Type689 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant3? Type690 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant1Initiator? Type690 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant3Type? Type691 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant1Modality? Type691 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant2? Type692 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant1? Type692 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant2Initiator? Type693 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant1Type? Type693 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant2Modality? Type694 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant2? Type694 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.OneOf<global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant1, global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2>? Type695 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant2Type? Type695 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant1? Type696 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant3? Type696 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant1Type? Type697 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant3Type? Type697 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2? Type698 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant2? Type698 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2Type? Type699 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant2Initiator? Type699 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2Permissions? Type700 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant2Modality? Type700 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.Function? Type701 { get; set; }
+        public global::Braintrust.OneOf<global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant1, global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2>? Type701 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionLogId? Type702 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant1? Type702 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionOrigin? Type703 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant1Type? Type703 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionFunctionSchema? Type704 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2? Type704 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateFunction? Type705 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2Type? Type705 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateFunctionOrigin? Type706 { get; set; }
+        public global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2Permissions? Type706 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateFunctionFunctionSchema? Type707 { get; set; }
+        public global::Braintrust.Function? Type707 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullish? Type708 { get; set; }
+        public global::Braintrust.FunctionLogId? Type708 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishPrompt? Type709 { get; set; }
+        public global::Braintrust.FunctionOrigin? Type709 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishPromptType? Type710 { get; set; }
+        public global::Braintrust.FunctionFunctionSchema? Type710 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishCode? Type711 { get; set; }
+        public global::Braintrust.CreateFunction? Type711 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishCodeType? Type712 { get; set; }
+        public global::Braintrust.CreateFunctionOrigin? Type712 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.AllOf<global::Braintrust.FunctionDataNullishCodeData, global::Braintrust.CodeBundle>?, global::Braintrust.FunctionDataNullishCodeData2>? Type713 { get; set; }
+        public global::Braintrust.CreateFunctionFunctionSchema? Type713 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AllOf<global::Braintrust.FunctionDataNullishCodeData, global::Braintrust.CodeBundle>? Type714 { get; set; }
+        public global::Braintrust.FunctionDataNullish? Type714 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishCodeData? Type715 { get; set; }
+        public global::Braintrust.FunctionDataNullishPrompt? Type715 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishCodeDataType? Type716 { get; set; }
+        public global::Braintrust.FunctionDataNullishPromptType? Type716 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishCodeData2? Type717 { get; set; }
+        public global::Braintrust.FunctionDataNullishCode? Type717 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishCodeDataType2? Type718 { get; set; }
+        public global::Braintrust.FunctionDataNullishCodeType? Type718 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishCodeDataRuntimeContext? Type719 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.AllOf<global::Braintrust.FunctionDataNullishCodeData, global::Braintrust.CodeBundle>?, global::Braintrust.FunctionDataNullishCodeData2>? Type719 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishCodeDataRuntimeContextRuntime? Type720 { get; set; }
+        public global::Braintrust.AllOf<global::Braintrust.FunctionDataNullishCodeData, global::Braintrust.CodeBundle>? Type720 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishRemoteEval? Type721 { get; set; }
+        public global::Braintrust.FunctionDataNullishCodeData? Type721 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishRemoteEvalType? Type722 { get; set; }
+        public global::Braintrust.FunctionDataNullishCodeDataType? Type722 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishGlobal? Type723 { get; set; }
+        public global::Braintrust.FunctionDataNullishCodeData2? Type723 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishGlobalType? Type724 { get; set; }
+        public global::Braintrust.FunctionDataNullishCodeDataType2? Type724 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishParameters? Type725 { get; set; }
+        public global::Braintrust.FunctionDataNullishCodeDataRuntimeContext? Type725 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishParametersType? Type726 { get; set; }
+        public global::Braintrust.FunctionDataNullishCodeDataRuntimeContextRuntime? Type726 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishParametersSchema? Type727 { get; set; }
+        public global::Braintrust.FunctionDataNullishRemoteEval? Type727 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishParametersSchemaType? Type728 { get; set; }
+        public global::Braintrust.FunctionDataNullishRemoteEvalType? Type728 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversation? Type729 { get; set; }
+        public global::Braintrust.FunctionDataNullishGlobal? Type729 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationType? Type730 { get; set; }
+        public global::Braintrust.FunctionDataNullishGlobalType? Type730 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant2>? Type731 { get; set; }
+        public global::Braintrust.FunctionDataNullishParameters? Type731 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant1? Type732 { get; set; }
+        public global::Braintrust.FunctionDataNullishParametersType? Type732 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant1Initiator? Type733 { get; set; }
+        public global::Braintrust.FunctionDataNullishParametersSchema? Type733 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant1Modality? Type734 { get; set; }
+        public global::Braintrust.FunctionDataNullishParametersSchemaType? Type734 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1? Type735 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversation? Type735 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1Type? Type736 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationType? Type736 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2? Type737 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant2>? Type737 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2Type? Type738 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant1? Type738 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3? Type739 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant1Initiator? Type739 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3Type? Type740 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant1Modality? Type740 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant2? Type741 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1? Type741 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant2Initiator? Type742 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1Type? Type742 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant2Modality? Type743 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2? Type743 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant1? Type744 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2Type? Type744 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant1Type? Type745 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3? Type745 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2? Type746 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3Type? Type746 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2Type? Type747 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant2? Type747 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2Permissions? Type748 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant2Initiator? Type748 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchFunction? Type749 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant2Modality? Type749 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InvokeParent? Type750 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant1? Type750 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InvokeParentSpanParentStruct? Type751 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant1Type? Type751 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InvokeParentSpanParentStructObjectType? Type752 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2? Type752 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InvokeParentSpanParentStructRowIds? Type753 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2Type? Type753 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.StreamingMode? Type754 { get; set; }
+        public global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2Permissions? Type754 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InvokeApi? Type755 { get; set; }
+        public global::Braintrust.PatchFunction? Type755 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.InvokeApiMcpAuth2>? Type756 { get; set; }
+        public global::Braintrust.InvokeParent? Type756 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.InvokeApiMcpAuth2? Type757 { get; set; }
+        public global::Braintrust.InvokeParentSpanParentStruct? Type757 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewDataSearch? Type758 { get; set; }
+        public global::Braintrust.InvokeParentSpanParentStructObjectType? Type758 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewData? Type759 { get; set; }
+        public global::Braintrust.InvokeParentSpanParentStructRowIds? Type759 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptions? Type760 { get; set; }
+        public global::Braintrust.StreamingMode? Type760 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsMonitorViewOptions? Type761 { get; set; }
+        public global::Braintrust.InvokeApi? Type761 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsMonitorViewOptionsViewType? Type762 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.InvokeApiMcpAuth2>? Type762 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsMonitorViewOptionsOptions? Type763 { get; set; }
+        public global::Braintrust.InvokeApiMcpAuth2? Type763 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsMonitorViewOptionsOptionsFilterScope? Type764 { get; set; }
+        public global::Braintrust.ViewDataSearch? Type764 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsMonitorViewOptionsOptionsSpanType? Type765 { get; set; }
+        public global::Braintrust.QuickFilterRef? Type765 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.ViewOptionsMonitorViewOptionsOptionsTargetInterval?, int?>? Type766 { get; set; }
+        public global::Braintrust.QuickFilterRefType? Type766 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsMonitorViewOptionsOptionsTargetInterval? Type767 { get; set; }
+        public global::Braintrust.ViewControl? Type767 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, bool>? Type768 { get; set; }
+        public global::Braintrust.ViewControlDiscriminator? Type768 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsMonitorViewOptionsOptionsType? Type769 { get; set; }
+        public global::Braintrust.ViewControlDiscriminatorType? Type769 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsTableViewOptions? Type770 { get; set; }
+        public global::Braintrust.ViewData? Type770 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ViewOptionsTableViewOptionsExcludedMeasure>? Type771 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ViewControl>? Type771 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsTableViewOptionsExcludedMeasure? Type772 { get; set; }
+        public global::Braintrust.ViewOptions? Type772 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsTableViewOptionsExcludedMeasureType? Type773 { get; set; }
+        public global::Braintrust.ViewOptionsMonitorViewOptions? Type773 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsTableViewOptionsYMetric? Type774 { get; set; }
+        public global::Braintrust.ViewOptionsMonitorViewOptionsViewType? Type774 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsTableViewOptionsYMetricType? Type775 { get; set; }
+        public global::Braintrust.ViewOptionsMonitorViewOptionsOptions? Type775 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsTableViewOptionsXAxis? Type776 { get; set; }
+        public global::Braintrust.ViewOptionsMonitorViewOptionsOptionsFilterScope? Type776 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsTableViewOptionsXAxisType? Type777 { get; set; }
+        public global::Braintrust.ViewOptionsMonitorViewOptionsOptionsSpanType? Type777 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsTableViewOptionsSymbolGrouping? Type778 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.ViewOptionsMonitorViewOptionsOptionsTargetInterval?, int?>? Type778 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsTableViewOptionsSymbolGroupingType? Type779 { get; set; }
+        public global::Braintrust.ViewOptionsMonitorViewOptionsOptionsTargetInterval? Type779 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsTableViewOptionsPointSizeMetric? Type780 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, bool>? Type780 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsTableViewOptionsPointSizeMetricType? Type781 { get; set; }
+        public global::Braintrust.ViewOptionsMonitorViewOptionsOptionsType? Type781 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ViewOptionsTableViewOptionsChartAnnotation>? Type782 { get; set; }
+        public global::Braintrust.ViewOptionsTableViewOptions? Type782 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsTableViewOptionsChartAnnotation? Type783 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ViewOptionsTableViewOptionsExcludedMeasure>? Type783 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<string, global::Braintrust.ViewOptionsTableViewOptionsTimeRangeFilter>? Type784 { get; set; }
+        public global::Braintrust.ViewOptionsTableViewOptionsExcludedMeasure? Type784 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsTableViewOptionsTimeRangeFilter? Type785 { get; set; }
+        public global::Braintrust.ViewOptionsTableViewOptionsExcludedMeasureType? Type785 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewOptionsTableViewOptionsQueryShape? Type786 { get; set; }
+        public global::Braintrust.ViewOptionsTableViewOptionsYMetric? Type786 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.View? Type787 { get; set; }
+        public global::Braintrust.ViewOptionsTableViewOptionsYMetricType? Type787 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ViewViewType? Type788 { get; set; }
+        public global::Braintrust.ViewOptionsTableViewOptionsXAxis? Type788 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateView? Type789 { get; set; }
+        public global::Braintrust.ViewOptionsTableViewOptionsXAxisType? Type789 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateViewViewType? Type790 { get; set; }
+        public global::Braintrust.ViewOptionsTableViewOptionsSymbolGrouping? Type790 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchView? Type791 { get; set; }
+        public global::Braintrust.ViewOptionsTableViewOptionsSymbolGroupingType? Type791 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchViewViewType? Type792 { get; set; }
+        public global::Braintrust.ViewOptionsTableViewOptionsPointSizeMetric? Type792 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.DeleteView? Type793 { get; set; }
+        public global::Braintrust.ViewOptionsTableViewOptionsPointSizeMetricType? Type793 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ImageRenderingMode? Type794 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ViewOptionsTableViewOptionsChartAnnotation>? Type794 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.Organization? Type795 { get; set; }
+        public global::Braintrust.ViewOptionsTableViewOptionsChartAnnotation? Type795 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchOrganization? Type796 { get; set; }
+        public global::Braintrust.AnyOf<string, global::Braintrust.ViewOptionsTableViewOptionsTimeRangeFilter>? Type796 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchOrganizationMembersOutput? Type797 { get; set; }
+        public global::Braintrust.ViewOptionsTableViewOptionsTimeRangeFilter? Type797 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchOrganizationMembersOutputStatus? Type798 { get; set; }
+        public global::Braintrust.ViewOptionsTableViewOptionsQueryShape? Type798 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.PatchOrganizationMembersOutputAddedUser>? Type799 { get; set; }
+        public global::Braintrust.View? Type799 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchOrganizationMembersOutputAddedUser? Type800 { get; set; }
+        public global::Braintrust.ViewViewType? Type800 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchOrganizationMembers? Type801 { get; set; }
+        public global::Braintrust.CreateView? Type801 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchOrganizationMembersInviteUsers? Type802 { get; set; }
+        public global::Braintrust.CreateViewViewType? Type802 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.PatchOrganizationMembersInviteUsersServiceAccount>? Type803 { get; set; }
+        public global::Braintrust.PatchView? Type803 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchOrganizationMembersInviteUsersServiceAccount? Type804 { get; set; }
+        public global::Braintrust.PatchViewViewType? Type804 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchOrganizationMembersRemoveUsers? Type805 { get; set; }
+        public global::Braintrust.DeleteView? Type805 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ApiKey? Type806 { get; set; }
+        public global::Braintrust.ImageRenderingMode? Type806 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateServiceTokenOutput? Type807 { get; set; }
+        public global::Braintrust.Organization? Type807 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ServiceToken? Type808 { get; set; }
+        public global::Braintrust.PatchOrganization? Type808 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.DeleteServiceToken? Type809 { get; set; }
+        public global::Braintrust.PatchOrganizationMembersOutput? Type809 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AISecret? Type810 { get; set; }
+        public global::Braintrust.PatchOrganizationMembersOutputStatus? Type810 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateAISecret? Type811 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.PatchOrganizationMembersOutputAddedUser>? Type811 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.DeleteAISecret? Type812 { get; set; }
+        public global::Braintrust.PatchOrganizationMembersOutputAddedUser? Type812 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchAISecret? Type813 { get; set; }
+        public global::Braintrust.PatchOrganizationMembers? Type813 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.EnvVar? Type814 { get; set; }
+        public global::Braintrust.PatchOrganizationMembersInviteUsers? Type814 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.EnvVarSecretCategory? Type815 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.PatchOrganizationMembersInviteUsersServiceAccount>? Type815 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.MCPServer? Type816 { get; set; }
+        public global::Braintrust.PatchOrganizationMembersInviteUsersServiceAccount? Type816 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateMCPServer? Type817 { get; set; }
+        public global::Braintrust.PatchOrganizationMembersRemoveUsers? Type817 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchMCPServer? Type818 { get; set; }
+        public global::Braintrust.ApiKey? Type818 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.DatasetSnapshot? Type819 { get; set; }
+        public global::Braintrust.CreateServiceTokenOutput? Type819 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateDatasetSnapshot? Type820 { get; set; }
+        public global::Braintrust.ServiceToken? Type820 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchDatasetSnapshot? Type821 { get; set; }
+        public global::Braintrust.DeleteServiceToken? Type821 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.IngestKey? Type822 { get; set; }
+        public global::Braintrust.AISecret? Type822 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CustomColumnVariant? Type823 { get; set; }
+        public global::Braintrust.CreateAISecret? Type823 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CustomColumn? Type824 { get; set; }
+        public global::Braintrust.DeleteAISecret? Type824 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.CustomColumnSubtype?>? Type825 { get; set; }
+        public global::Braintrust.PatchAISecret? Type825 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CustomColumnSubtype? Type826 { get; set; }
+        public global::Braintrust.EnvVar? Type826 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateCustomColumn? Type827 { get; set; }
+        public global::Braintrust.MCPServer? Type827 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AllOf<global::Braintrust.AclObjectType?, object>? Type828 { get; set; }
+        public global::Braintrust.CreateMCPServer? Type828 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.CreateCustomColumnSubtype?>? Type829 { get; set; }
+        public global::Braintrust.PatchMCPServer? Type829 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateCustomColumnSubtype? Type830 { get; set; }
+        public global::Braintrust.DatasetSnapshot? Type830 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AllOf<global::Braintrust.CustomColumnVariant?, object>? Type831 { get; set; }
+        public global::Braintrust.CreateDatasetSnapshot? Type831 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchCustomColumn? Type832 { get; set; }
+        public global::Braintrust.PatchDatasetSnapshot? Type832 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.Environment? Type833 { get; set; }
+        public global::Braintrust.IngestKey? Type833 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateEnvironment? Type834 { get; set; }
+        public global::Braintrust.CustomColumnVariant? Type834 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchEnvironment? Type835 { get; set; }
+        public global::Braintrust.CustomColumn? Type835 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CrossObjectInsertResponse? Type836 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.CustomColumnSubtype?>? Type836 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.InsertEventsResponse>? Type837 { get; set; }
+        public global::Braintrust.CustomColumnSubtype? Type837 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CrossObjectInsertRequest? Type838 { get; set; }
+        public global::Braintrust.CreateCustomColumn? Type838 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.CrossObjectInsertRequestExperiment2>? Type839 { get; set; }
+        public global::Braintrust.AllOf<global::Braintrust.AclObjectType?, object>? Type839 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CrossObjectInsertRequestExperiment2? Type840 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.CreateCustomColumnSubtype?>? Type840 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.CrossObjectInsertRequestDataset2>? Type841 { get; set; }
+        public global::Braintrust.CreateCustomColumnSubtype? Type841 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CrossObjectInsertRequestDataset2? Type842 { get; set; }
+        public global::Braintrust.AllOf<global::Braintrust.CustomColumnVariant?, object>? Type842 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.CrossObjectInsertRequestProjectLogs2>? Type843 { get; set; }
+        public global::Braintrust.PatchCustomColumn? Type843 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CrossObjectInsertRequestProjectLogs2? Type844 { get; set; }
+        public global::Braintrust.Environment? Type844 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptData? Type845 { get; set; }
+        public global::Braintrust.CreateEnvironment? Type845 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.PromptDataToolFunctionVariant2Function, global::Braintrust.PromptDataToolFunctionVariant2Global>?>>? Type846 { get; set; }
+        public global::Braintrust.PatchEnvironment? Type846 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.PromptDataToolFunctionVariant2Function, global::Braintrust.PromptDataToolFunctionVariant2Global>?>? Type847 { get; set; }
+        public global::Braintrust.CrossObjectInsertResponse? Type847 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.PromptDataToolFunctionVariant2Function, global::Braintrust.PromptDataToolFunctionVariant2Global>? Type848 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.InsertEventsResponse>? Type848 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataToolFunctionVariant2Function? Type849 { get; set; }
+        public global::Braintrust.CrossObjectInsertRequest? Type849 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataToolFunctionVariant2FunctionType? Type850 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.CrossObjectInsertRequestExperiment2>? Type850 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataToolFunctionVariant2Global? Type851 { get; set; }
+        public global::Braintrust.CrossObjectInsertRequestExperiment2? Type851 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataToolFunctionVariant2GlobalType? Type852 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.CrossObjectInsertRequestDataset2>? Type852 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataTemplateFormat? Type853 { get; set; }
+        public global::Braintrust.CrossObjectInsertRequestDataset2? Type853 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions? Type854 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.CrossObjectInsertRequestProjectLogs2>? Type854 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitionsType? Type855 { get; set; }
+        public global::Braintrust.CrossObjectInsertRequestProjectLogs2? Type855 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers? Type856 { get; set; }
+        public global::Braintrust.PromptData? Type856 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServersType? Type857 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.PromptDataToolFunctionVariant2Function, global::Braintrust.PromptDataToolFunctionVariant2Global>?>>? Type857 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PromptDataOrigin? Type858 { get; set; }
+        public global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.PromptDataToolFunctionVariant2Function, global::Braintrust.PromptDataToolFunctionVariant2Global>?>? Type858 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionId? Type859 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.PromptDataToolFunctionVariant2Function, global::Braintrust.PromptDataToolFunctionVariant2Global>? Type859 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionIdFunctionId1? Type860 { get; set; }
+        public global::Braintrust.PromptDataToolFunctionVariant2Function? Type860 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionIdProjectSlug? Type861 { get; set; }
+        public global::Braintrust.PromptDataToolFunctionVariant2FunctionType? Type861 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionIdGlobalFunction? Type862 { get; set; }
+        public global::Braintrust.PromptDataToolFunctionVariant2Global? Type862 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionIdPromptSessionId? Type863 { get; set; }
+        public global::Braintrust.PromptDataToolFunctionVariant2GlobalType? Type863 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionIdInlineCode? Type864 { get; set; }
+        public global::Braintrust.PromptDataTemplateFormat? Type864 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionIdInlineCodeInlineContext? Type865 { get; set; }
+        public global::Braintrust.PromptDataMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions? Type865 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionIdInlineCodeInlineContextRuntime? Type866 { get; set; }
+        public global::Braintrust.PromptDataMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitionsType? Type866 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AllOf<global::Braintrust.FunctionTypeEnum?, object>? Type867 { get; set; }
+        public global::Braintrust.PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers? Type867 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionIdInlineFunction? Type868 { get; set; }
+        public global::Braintrust.PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServersType? Type868 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.FunctionIdInlinePrompt? Type869 { get; set; }
+        public global::Braintrust.PromptDataOrigin? Type869 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GitMetadataSettings? Type870 { get; set; }
+        public global::Braintrust.FunctionId? Type870 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GitMetadataSettingsCollect? Type871 { get; set; }
+        public global::Braintrust.FunctionIdFunctionId1? Type871 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.GitMetadataSettingsField>? Type872 { get; set; }
+        public global::Braintrust.FunctionIdProjectSlug? Type872 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GitMetadataSettingsField? Type873 { get; set; }
+        public global::Braintrust.FunctionIdGlobalFunction? Type873 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.RunEval? Type874 { get; set; }
+        public global::Braintrust.FunctionIdPromptSessionId? Type874 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.RunEvalDataDatasetId, global::Braintrust.RunEvalDataProjectDatasetName, global::Braintrust.RunEvalDataDatasetRows, global::Braintrust.RunEvalDataExperimentName>? Type875 { get; set; }
+        public global::Braintrust.FunctionIdInlineCode? Type875 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.RunEvalDataDatasetId? Type876 { get; set; }
+        public global::Braintrust.FunctionIdInlineCodeInlineContext? Type876 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.RunEvalDataProjectDatasetName? Type877 { get; set; }
+        public global::Braintrust.FunctionIdInlineCodeInlineContextRuntime? Type877 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.RunEvalDataDatasetRows? Type878 { get; set; }
+        public global::Braintrust.AllOf<global::Braintrust.FunctionTypeEnum?, object>? Type878 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.RunEvalDataExperimentName? Type879 { get; set; }
+        public global::Braintrust.FunctionIdInlineFunction? Type879 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.FunctionId?, object>>? Type880 { get; set; }
+        public global::Braintrust.FunctionIdInlinePrompt? Type880 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AllOf<global::Braintrust.FunctionId?, object>? Type881 { get; set; }
+        public global::Braintrust.GitMetadataSettings? Type881 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AllOf<global::Braintrust.InvokeParent?, object>? Type882 { get; set; }
+        public global::Braintrust.GitMetadataSettingsCollect? Type882 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AllOf<global::Braintrust.RepoInfo, object>? Type883 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.GitMetadataSettingsField>? Type883 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.RunEvalMcpAuth2>? Type884 { get; set; }
+        public global::Braintrust.GitMetadataSettingsField? Type884 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.RunEvalMcpAuth2? Type885 { get; set; }
+        public global::Braintrust.RunEval? Type885 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PostServiceTokenRequest? Type886 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.RunEvalDataDatasetId, global::Braintrust.RunEvalDataProjectDatasetName, global::Braintrust.RunEvalDataDatasetRows, global::Braintrust.RunEvalDataExperimentName>? Type886 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PutServiceTokenRequest? Type887 { get; set; }
+        public global::Braintrust.RunEvalDataDatasetId? Type887 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PostEnvVarRequest? Type888 { get; set; }
+        public global::Braintrust.RunEvalDataProjectDatasetName? Type888 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PostEnvVarRequestObjectType? Type889 { get; set; }
+        public global::Braintrust.RunEvalDataDatasetRows? Type889 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PutEnvVarRequest? Type890 { get; set; }
+        public global::Braintrust.RunEvalDataExperimentName? Type890 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PutEnvVarRequestObjectType? Type891 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.FunctionId?, object>>? Type891 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.PatchEnvVarIdRequest? Type892 { get; set; }
+        public global::Braintrust.AllOf<global::Braintrust.FunctionId?, object>? Type892 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateIngestKeyRequest? Type893 { get; set; }
+        public global::Braintrust.AllOf<global::Braintrust.InvokeParent?, object>? Type893 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProxycredentialsRequest? Type894 { get; set; }
+        public global::Braintrust.AllOf<global::Braintrust.RepoInfo, object>? Type894 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProxycredentialsRequestLogging? Type895 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Braintrust.RunEvalMcpAuth2>? Type895 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.ProjectScoreType?, global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>>>? Type896 { get; set; }
+        public global::Braintrust.RunEvalMcpAuth2? Type896 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>>? Type897 { get; set; }
+        public global::Braintrust.PostServiceTokenRequest? Type897 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>? Type898 { get; set; }
+        public global::Braintrust.PutServiceTokenRequest? Type898 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetCustomColumnObjectType? Type899 { get; set; }
+        public global::Braintrust.PostEnvVarRequest? Type899 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.GetCustomColumnSubtype2?>? Type900 { get; set; }
+        public global::Braintrust.PostEnvVarRequestObjectType? Type900 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetCustomColumnSubtype2? Type901 { get; set; }
+        public global::Braintrust.PostEnvVarRequestSecretCategory? Type901 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::System.Guid?, global::System.Collections.Generic.IList<global::System.Guid>>? Type902 { get; set; }
+        public global::Braintrust.PutEnvVarRequest? Type902 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetProjectResponse? Type903 { get; set; }
+        public global::Braintrust.PutEnvVarRequestObjectType? Type903 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.Project>? Type904 { get; set; }
+        public global::Braintrust.PutEnvVarRequestSecretCategory? Type904 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetExperimentResponse? Type905 { get; set; }
+        public global::Braintrust.PatchEnvVarIdRequest? Type905 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.Experiment>? Type906 { get; set; }
+        public global::Braintrust.CreateIngestKeyRequest? Type906 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetDatasetResponse? Type907 { get; set; }
+        public global::Braintrust.ProxycredentialsRequest? Type907 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.Dataset>? Type908 { get; set; }
+        public global::Braintrust.ProxycredentialsRequestLogging? Type908 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetPromptResponse? Type909 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.ProjectScoreType?, global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>>>? Type909 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.Prompt>? Type910 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>>? Type910 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetRoleResponse? Type911 { get; set; }
+        public global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>? Type911 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.Role>? Type912 { get; set; }
+        public global::Braintrust.GetCustomColumnObjectType? Type912 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetGroupResponse? Type913 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.GetCustomColumnSubtype2?>? Type913 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.Group>? Type914 { get; set; }
+        public global::Braintrust.GetCustomColumnSubtype2? Type914 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetProjectGroupResponse? Type915 { get; set; }
+        public global::Braintrust.AnyOf<global::System.Guid?, global::System.Collections.Generic.IList<global::System.Guid>>? Type915 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ProjectGroup>? Type916 { get; set; }
+        public global::Braintrust.GetProjectResponse? Type916 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetAclResponse? Type917 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.Project>? Type917 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetUserResponse? Type918 { get; set; }
+        public global::Braintrust.GetExperimentResponse? Type918 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.User>? Type919 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.Experiment>? Type919 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetProjectAutomationResponse? Type920 { get; set; }
+        public global::Braintrust.GetDatasetResponse? Type920 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ProjectAutomation>? Type921 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.Dataset>? Type921 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetProjectScoreResponse? Type922 { get; set; }
+        public global::Braintrust.GetPromptResponse? Type922 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ProjectScore>? Type923 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.Prompt>? Type923 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetProjectTagResponse? Type924 { get; set; }
+        public global::Braintrust.GetRoleResponse? Type924 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ProjectTag>? Type925 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.Role>? Type925 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetSpanIframeResponse? Type926 { get; set; }
+        public global::Braintrust.GetGroupResponse? Type926 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.SpanIFrame>? Type927 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.Group>? Type927 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetFunctionResponse? Type928 { get; set; }
+        public global::Braintrust.GetProjectGroupResponse? Type928 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.Function>? Type929 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ProjectGroup>? Type929 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetViewResponse? Type930 { get; set; }
+        public global::Braintrust.GetAclResponse? Type930 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.View>? Type931 { get; set; }
+        public global::Braintrust.GetUserResponse? Type931 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetOrganizationResponse? Type932 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.User>? Type932 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.Organization>? Type933 { get; set; }
+        public global::Braintrust.GetProjectAutomationResponse? Type933 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetOrganizationApiKeysResponse? Type934 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ProjectAutomation>? Type934 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ApiKey>? Type935 { get; set; }
+        public global::Braintrust.GetProjectScoreResponse? Type935 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetApiKeyResponse? Type936 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ProjectScore>? Type936 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetServiceTokenResponse? Type937 { get; set; }
+        public global::Braintrust.GetProjectTagResponse? Type937 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.ServiceToken>? Type938 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ProjectTag>? Type938 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetAiSecretResponse? Type939 { get; set; }
+        public global::Braintrust.GetSpanIframeResponse? Type939 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.AISecret>? Type940 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.SpanIFrame>? Type940 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetEnvVarResponse? Type941 { get; set; }
+        public global::Braintrust.GetFunctionResponse? Type941 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.EnvVar>? Type942 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.Function>? Type942 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetMcpServerResponse? Type943 { get; set; }
+        public global::Braintrust.GetViewResponse? Type943 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.MCPServer>? Type944 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.View>? Type944 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetDatasetSnapshotResponse? Type945 { get; set; }
+        public global::Braintrust.GetOrganizationResponse? Type945 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.DatasetSnapshot>? Type946 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.Organization>? Type946 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AllOf<global::Braintrust.IngestKey, global::Braintrust.CreateIngestKeyResponse2>? Type947 { get; set; }
+        public global::Braintrust.GetOrganizationApiKeysResponse? Type947 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.CreateIngestKeyResponse2? Type948 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ApiKey>? Type948 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ListIngestKeysResponse? Type949 { get; set; }
+        public global::Braintrust.GetApiKeyResponse? Type949 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.IngestKey, global::Braintrust.ListIngestKeysResponseObject>>? Type950 { get; set; }
+        public global::Braintrust.GetServiceTokenResponse? Type950 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AllOf<global::Braintrust.IngestKey, global::Braintrust.ListIngestKeysResponseObject>? Type951 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.ServiceToken>? Type951 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ListIngestKeysResponseObject? Type952 { get; set; }
+        public global::Braintrust.GetAiSecretResponse? Type952 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.GetCustomColumnResponse? Type953 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.AISecret>? Type953 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.CustomColumn>? Type954 { get; set; }
+        public global::Braintrust.GetEnvVarResponse? Type954 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ListEnvironmentsResponse? Type955 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.EnvVar>? Type955 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Braintrust.Environment>? Type956 { get; set; }
+        public global::Braintrust.GetMcpServerResponse? Type956 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.ProxycredentialsResponse? Type957 { get; set; }
+        public global::System.Collections.Generic.IList<global::Braintrust.MCPServer>? Type957 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Braintrust.GetDatasetSnapshotResponse? Type958 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Braintrust.DatasetSnapshot>? Type959 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Braintrust.AllOf<global::Braintrust.IngestKey, global::Braintrust.CreateIngestKeyResponse2>? Type960 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Braintrust.CreateIngestKeyResponse2? Type961 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Braintrust.ListIngestKeysResponse? Type962 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.IngestKey, global::Braintrust.ListIngestKeysResponseObject>>? Type963 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Braintrust.AllOf<global::Braintrust.IngestKey, global::Braintrust.ListIngestKeysResponseObject>? Type964 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Braintrust.ListIngestKeysResponseObject? Type965 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Braintrust.GetCustomColumnResponse? Type966 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Braintrust.CustomColumn>? Type967 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Braintrust.ListEnvironmentsResponse? Type968 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Braintrust.Environment>? Type969 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Braintrust.ProxycredentialsResponse? Type970 { get; set; }
 
         /// <summary>
         ///
@@ -4095,138 +4147,142 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.ViewOptionsTableViewOptionsExcludedMeasure>? ListType56 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.ViewControl>? ListType56 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.ViewOptionsTableViewOptionsChartAnnotation>? ListType57 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.ViewOptionsTableViewOptionsExcludedMeasure>? ListType57 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.PatchOrganizationMembersOutputAddedUser>? ListType58 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.ViewOptionsTableViewOptionsChartAnnotation>? ListType58 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.PatchOrganizationMembersInviteUsersServiceAccount>? ListType59 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.PatchOrganizationMembersOutputAddedUser>? ListType59 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.PromptDataToolFunctionVariant2Function, global::Braintrust.PromptDataToolFunctionVariant2Global>?>>? ListType60 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.PatchOrganizationMembersInviteUsersServiceAccount>? ListType60 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.GitMetadataSettingsField>? ListType61 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.PromptDataToolFunctionVariant2Function, global::Braintrust.PromptDataToolFunctionVariant2Global>?>>? ListType61 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.FunctionId?, object>>? ListType62 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.GitMetadataSettingsField>? ListType62 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::Braintrust.ProjectScoreType?, global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>>>? ListType63 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.FunctionId?, object>>? ListType63 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>>? ListType64 { get; set; }
+        public global::Braintrust.AnyOf<global::Braintrust.ProjectScoreType?, global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>>>? ListType64 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Braintrust.AnyOf<global::System.Guid?, global::System.Collections.Generic.List<global::System.Guid>>? ListType65 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>>? ListType65 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.Project>? ListType66 { get; set; }
+        public global::Braintrust.AnyOf<global::System.Guid?, global::System.Collections.Generic.List<global::System.Guid>>? ListType66 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.Experiment>? ListType67 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.Project>? ListType67 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.Dataset>? ListType68 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.Experiment>? ListType68 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.Prompt>? ListType69 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.Dataset>? ListType69 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.Role>? ListType70 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.Prompt>? ListType70 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.Group>? ListType71 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.Role>? ListType71 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.ProjectGroup>? ListType72 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.Group>? ListType72 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.User>? ListType73 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.ProjectGroup>? ListType73 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.ProjectAutomation>? ListType74 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.User>? ListType74 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.ProjectScore>? ListType75 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.ProjectAutomation>? ListType75 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.ProjectTag>? ListType76 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.ProjectScore>? ListType76 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.SpanIFrame>? ListType77 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.ProjectTag>? ListType77 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.Function>? ListType78 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.SpanIFrame>? ListType78 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.View>? ListType79 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.Function>? ListType79 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.Organization>? ListType80 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.View>? ListType80 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.ApiKey>? ListType81 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.Organization>? ListType81 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.ServiceToken>? ListType82 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.ApiKey>? ListType82 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.AISecret>? ListType83 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.ServiceToken>? ListType83 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.EnvVar>? ListType84 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.AISecret>? ListType84 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.MCPServer>? ListType85 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.EnvVar>? ListType85 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.DatasetSnapshot>? ListType86 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.MCPServer>? ListType86 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.IngestKey, global::Braintrust.ListIngestKeysResponseObject>>? ListType87 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.DatasetSnapshot>? ListType87 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.CustomColumn>? ListType88 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.IngestKey, global::Braintrust.ListIngestKeysResponseObject>>? ListType88 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Braintrust.Environment>? ListType89 { get; set; }
+        public global::System.Collections.Generic.List<global::Braintrust.CustomColumn>? ListType89 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Braintrust.Environment>? ListType90 { get; set; }
     }
 }

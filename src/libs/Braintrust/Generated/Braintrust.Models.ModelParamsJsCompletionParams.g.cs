@@ -17,6 +17,13 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("reasoning_mode")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Braintrust.JsonConverters.ModelParamsJsCompletionParamsReasoningModeJsonConverter))]
+        public global::Braintrust.ModelParamsJsCompletionParamsReasoningMode? ReasoningMode { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("reasoning_enabled")]
         public bool? ReasoningEnabled { get; set; }
 
@@ -36,6 +43,7 @@ namespace Braintrust
         /// Initializes a new instance of the <see cref="ModelParamsJsCompletionParams" /> class.
         /// </summary>
         /// <param name="useCache"></param>
+        /// <param name="reasoningMode"></param>
         /// <param name="reasoningEnabled"></param>
         /// <param name="reasoningBudget"></param>
 #if NET7_0_OR_GREATER
@@ -43,10 +51,12 @@ namespace Braintrust
 #endif
         public ModelParamsJsCompletionParams(
             bool? useCache,
+            global::Braintrust.ModelParamsJsCompletionParamsReasoningMode? reasoningMode,
             bool? reasoningEnabled,
             double? reasoningBudget)
         {
             this.UseCache = useCache;
+            this.ReasoningMode = reasoningMode;
             this.ReasoningEnabled = reasoningEnabled;
             this.ReasoningBudget = reasoningBudget;
         }

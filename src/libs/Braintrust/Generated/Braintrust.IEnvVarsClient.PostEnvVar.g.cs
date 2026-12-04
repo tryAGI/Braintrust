@@ -52,6 +52,10 @@ namespace Braintrust
         /// <param name="secretType">
         /// Optional classification for the secret (for example, the AI provider name)
         /// </param>
+        /// <param name="secretCategory">
+        /// The category of the secret: env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials<br/>
+        /// Default Value: env_var
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
@@ -59,9 +63,10 @@ namespace Braintrust
             global::Braintrust.PostEnvVarRequestObjectType objectType,
             global::System.Guid objectId,
             string name,
-            string? value = default,
+            string value,
             object? metadata = default,
             string? secretType = default,
+            global::Braintrust.PostEnvVarRequestSecretCategory? secretCategory = default,
             global::Braintrust.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
     }

@@ -46,6 +46,7 @@ namespace Braintrust.JsonConverters
             if (__jsonProps.Contains("reasoning_budget")) __score0++;
             if (__jsonProps.Contains("reasoning_effort")) __score0++;
             if (__jsonProps.Contains("reasoning_enabled")) __score0++;
+            if (__jsonProps.Contains("reasoning_mode")) __score0++;
             if (__jsonProps.Contains("response_format")) __score0++;
             if (__jsonProps.Contains("service_tier")) __score0++;
             if (__jsonProps.Contains("stop")) __score0++;
@@ -59,6 +60,7 @@ namespace Braintrust.JsonConverters
             if (__jsonProps.Contains("max_tokens_to_sample")) __score1++;
             if (__jsonProps.Contains("reasoning_budget")) __score1++;
             if (__jsonProps.Contains("reasoning_enabled")) __score1++;
+            if (__jsonProps.Contains("reasoning_mode")) __score1++;
             if (__jsonProps.Contains("stop_sequences")) __score1++;
             if (__jsonProps.Contains("temperature")) __score1++;
             if (__jsonProps.Contains("top_k")) __score1++;
@@ -68,6 +70,7 @@ namespace Braintrust.JsonConverters
             if (__jsonProps.Contains("maxOutputTokens")) __score2++;
             if (__jsonProps.Contains("reasoning_budget")) __score2++;
             if (__jsonProps.Contains("reasoning_enabled")) __score2++;
+            if (__jsonProps.Contains("reasoning_mode")) __score2++;
             if (__jsonProps.Contains("temperature")) __score2++;
             if (__jsonProps.Contains("topK")) __score2++;
             if (__jsonProps.Contains("topP")) __score2++;
@@ -75,12 +78,14 @@ namespace Braintrust.JsonConverters
             var __score3 = 0;
             if (__jsonProps.Contains("reasoning_budget")) __score3++;
             if (__jsonProps.Contains("reasoning_enabled")) __score3++;
+            if (__jsonProps.Contains("reasoning_mode")) __score3++;
             if (__jsonProps.Contains("temperature")) __score3++;
             if (__jsonProps.Contains("topK")) __score3++;
             if (__jsonProps.Contains("use_cache")) __score3++;
             var __score4 = 0;
             if (__jsonProps.Contains("reasoning_budget")) __score4++;
             if (__jsonProps.Contains("reasoning_enabled")) __score4++;
+            if (__jsonProps.Contains("reasoning_mode")) __score4++;
             if (__jsonProps.Contains("use_cache")) __score4++;
             var __bestScore = 0;
             var __bestIndex = -1;
