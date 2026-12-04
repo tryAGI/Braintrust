@@ -17,6 +17,13 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("reasoning_mode")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Braintrust.JsonConverters.ModelParamsGoogleModelParamsReasoningModeJsonConverter))]
+        public global::Braintrust.ModelParamsGoogleModelParamsReasoningMode? ReasoningMode { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("reasoning_enabled")]
         public bool? ReasoningEnabled { get; set; }
 
@@ -60,6 +67,7 @@ namespace Braintrust
         /// Initializes a new instance of the <see cref="ModelParamsGoogleModelParams" /> class.
         /// </summary>
         /// <param name="useCache"></param>
+        /// <param name="reasoningMode"></param>
         /// <param name="reasoningEnabled"></param>
         /// <param name="reasoningBudget"></param>
         /// <param name="temperature"></param>
@@ -71,6 +79,7 @@ namespace Braintrust
 #endif
         public ModelParamsGoogleModelParams(
             bool? useCache,
+            global::Braintrust.ModelParamsGoogleModelParamsReasoningMode? reasoningMode,
             bool? reasoningEnabled,
             double? reasoningBudget,
             double? temperature,
@@ -79,6 +88,7 @@ namespace Braintrust
             double? topK)
         {
             this.UseCache = useCache;
+            this.ReasoningMode = reasoningMode;
             this.ReasoningEnabled = reasoningEnabled;
             this.ReasoningBudget = reasoningBudget;
             this.Temperature = temperature;

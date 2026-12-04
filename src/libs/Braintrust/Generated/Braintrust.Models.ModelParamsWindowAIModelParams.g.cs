@@ -17,6 +17,13 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("reasoning_mode")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Braintrust.JsonConverters.ModelParamsWindowAIModelParamsReasoningModeJsonConverter))]
+        public global::Braintrust.ModelParamsWindowAIModelParamsReasoningMode? ReasoningMode { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("reasoning_enabled")]
         public bool? ReasoningEnabled { get; set; }
 
@@ -48,6 +55,7 @@ namespace Braintrust
         /// Initializes a new instance of the <see cref="ModelParamsWindowAIModelParams" /> class.
         /// </summary>
         /// <param name="useCache"></param>
+        /// <param name="reasoningMode"></param>
         /// <param name="reasoningEnabled"></param>
         /// <param name="reasoningBudget"></param>
         /// <param name="temperature"></param>
@@ -57,12 +65,14 @@ namespace Braintrust
 #endif
         public ModelParamsWindowAIModelParams(
             bool? useCache,
+            global::Braintrust.ModelParamsWindowAIModelParamsReasoningMode? reasoningMode,
             bool? reasoningEnabled,
             double? reasoningBudget,
             double? temperature,
             double? topK)
         {
             this.UseCache = useCache;
+            this.ReasoningMode = reasoningMode;
             this.ReasoningEnabled = reasoningEnabled;
             this.ReasoningBudget = reasoningBudget;
             this.Temperature = temperature;

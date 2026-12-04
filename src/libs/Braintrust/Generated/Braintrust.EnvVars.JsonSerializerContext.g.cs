@@ -22,12 +22,14 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::System.Guid>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.EnvVarObjectType), TypeInfoPropertyName = "EnvVarObjectType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.EnvVar))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.EnvVarSecretCategory), TypeInfoPropertyName = "EnvVarSecretCategory2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.EnvVar))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PostEnvVarRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PostEnvVarRequestObjectType), TypeInfoPropertyName = "PostEnvVarRequestObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PostEnvVarRequestSecretCategory), TypeInfoPropertyName = "PostEnvVarRequestSecretCategory2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutEnvVarRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutEnvVarRequestObjectType), TypeInfoPropertyName = "PutEnvVarRequestObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutEnvVarRequestSecretCategory), TypeInfoPropertyName = "PutEnvVarRequestSecretCategory2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchEnvVarIdRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEnvVarResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.EnvVar>))]
@@ -38,7 +40,9 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.EnvVarObjectType?), TypeInfoPropertyName = "NullableEnvVarObjectType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.EnvVarSecretCategory?), TypeInfoPropertyName = "NullableEnvVarSecretCategory2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PostEnvVarRequestObjectType?), TypeInfoPropertyName = "NullablePostEnvVarRequestObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PostEnvVarRequestSecretCategory?), TypeInfoPropertyName = "NullablePostEnvVarRequestSecretCategory2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutEnvVarRequestObjectType?), TypeInfoPropertyName = "NullablePutEnvVarRequestObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutEnvVarRequestSecretCategory?), TypeInfoPropertyName = "NullablePutEnvVarRequestSecretCategory2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::System.Guid>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.EnvVar>))]
     internal sealed partial class EnvVarsSourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
@@ -132,9 +136,17 @@ namespace Braintrust
 
                     || typeToConvert == typeof(global::Braintrust.PostEnvVarRequestObjectType?)
 
+                    || typeToConvert == typeof(global::Braintrust.PostEnvVarRequestSecretCategory)
+
+                    || typeToConvert == typeof(global::Braintrust.PostEnvVarRequestSecretCategory?)
+
                     || typeToConvert == typeof(global::Braintrust.PutEnvVarRequestObjectType)
 
-                    || typeToConvert == typeof(global::Braintrust.PutEnvVarRequestObjectType?);
+                    || typeToConvert == typeof(global::Braintrust.PutEnvVarRequestObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutEnvVarRequestSecretCategory)
+
+                    || typeToConvert == typeof(global::Braintrust.PutEnvVarRequestSecretCategory?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -171,6 +183,16 @@ namespace Braintrust
                     return new global::Braintrust.JsonConverters.PostEnvVarRequestObjectTypeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Braintrust.PostEnvVarRequestSecretCategory))
+                {
+                    return new global::Braintrust.JsonConverters.PostEnvVarRequestSecretCategoryJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PostEnvVarRequestSecretCategory?))
+                {
+                    return new global::Braintrust.JsonConverters.PostEnvVarRequestSecretCategoryNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Braintrust.PutEnvVarRequestObjectType))
                 {
                     return new global::Braintrust.JsonConverters.PutEnvVarRequestObjectTypeJsonConverter();
@@ -179,6 +201,16 @@ namespace Braintrust
                 if (typeToConvert == typeof(global::Braintrust.PutEnvVarRequestObjectType?))
                 {
                     return new global::Braintrust.JsonConverters.PutEnvVarRequestObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutEnvVarRequestSecretCategory))
+                {
+                    return new global::Braintrust.JsonConverters.PutEnvVarRequestSecretCategoryJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutEnvVarRequestSecretCategory?))
+                {
+                    return new global::Braintrust.JsonConverters.PutEnvVarRequestSecretCategoryNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }

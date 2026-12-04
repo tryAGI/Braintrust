@@ -142,6 +142,7 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ResponseFormatNullishTextType), TypeInfoPropertyName = "ResponseFormatNullishTextType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParams), TypeInfoPropertyName = "ModelParams2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParams))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsReasoningMode), TypeInfoPropertyName = "ModelParamsOpenAIModelParamsReasoningMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceAuto), TypeInfoPropertyName = "ModelParamsOpenAIModelParamsToolChoiceAuto2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceNone), TypeInfoPropertyName = "ModelParamsOpenAIModelParamsToolChoiceNone2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceRequired), TypeInfoPropertyName = "ModelParamsOpenAIModelParamsToolChoiceRequired2")]
@@ -155,9 +156,13 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsChatTemplateKwargs))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsVerbosity), TypeInfoPropertyName = "ModelParamsOpenAIModelParamsVerbosity2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsAnthropicModelParams))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsAnthropicModelParamsReasoningMode), TypeInfoPropertyName = "ModelParamsAnthropicModelParamsReasoningMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsGoogleModelParams))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsGoogleModelParamsReasoningMode), TypeInfoPropertyName = "ModelParamsGoogleModelParamsReasoningMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsWindowAIModelParams))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsWindowAIModelParamsReasoningMode), TypeInfoPropertyName = "ModelParamsWindowAIModelParamsReasoningMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsJsCompletionParams))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsJsCompletionParamsReasoningMode), TypeInfoPropertyName = "ModelParamsJsCompletionParamsReasoningMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptOptionsNullish))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptParserNullish))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptParserNullishType), TypeInfoPropertyName = "PromptParserNullishType2")]
@@ -270,6 +275,7 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ResponseFormatNullishJsonSchemaType?), TypeInfoPropertyName = "NullableResponseFormatNullishJsonSchemaType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ResponseFormatNullishTextType?), TypeInfoPropertyName = "NullableResponseFormatNullishTextType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParams?), TypeInfoPropertyName = "NullableModelParams2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsReasoningMode?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsReasoningMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceAuto?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsToolChoiceAuto2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceNone?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsToolChoiceNone2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceRequired?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsToolChoiceRequired2")]
@@ -278,6 +284,10 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallNone?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsFunctionCallNone2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsReasoningEffort?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsReasoningEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsVerbosity?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsVerbosity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsAnthropicModelParamsReasoningMode?), TypeInfoPropertyName = "NullableModelParamsAnthropicModelParamsReasoningMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsGoogleModelParamsReasoningMode?), TypeInfoPropertyName = "NullableModelParamsGoogleModelParamsReasoningMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsWindowAIModelParamsReasoningMode?), TypeInfoPropertyName = "NullableModelParamsWindowAIModelParamsReasoningMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsJsCompletionParamsReasoningMode?), TypeInfoPropertyName = "NullableModelParamsJsCompletionParamsReasoningMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptParserNullishType?), TypeInfoPropertyName = "NullablePromptParserNullishType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PreprocessorId?), TypeInfoPropertyName = "NullablePreprocessorId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PreprocessorIdFunctionType?), TypeInfoPropertyName = "NullablePreprocessorIdFunctionType2")]
@@ -585,6 +595,10 @@ namespace Braintrust
 
                     || typeToConvert == typeof(global::Braintrust.ResponseFormatNullishTextType?)
 
+                    || typeToConvert == typeof(global::Braintrust.ModelParamsOpenAIModelParamsReasoningMode)
+
+                    || typeToConvert == typeof(global::Braintrust.ModelParamsOpenAIModelParamsReasoningMode?)
+
                     || typeToConvert == typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceAuto)
 
                     || typeToConvert == typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceAuto?)
@@ -616,6 +630,22 @@ namespace Braintrust
                     || typeToConvert == typeof(global::Braintrust.ModelParamsOpenAIModelParamsVerbosity)
 
                     || typeToConvert == typeof(global::Braintrust.ModelParamsOpenAIModelParamsVerbosity?)
+
+                    || typeToConvert == typeof(global::Braintrust.ModelParamsAnthropicModelParamsReasoningMode)
+
+                    || typeToConvert == typeof(global::Braintrust.ModelParamsAnthropicModelParamsReasoningMode?)
+
+                    || typeToConvert == typeof(global::Braintrust.ModelParamsGoogleModelParamsReasoningMode)
+
+                    || typeToConvert == typeof(global::Braintrust.ModelParamsGoogleModelParamsReasoningMode?)
+
+                    || typeToConvert == typeof(global::Braintrust.ModelParamsWindowAIModelParamsReasoningMode)
+
+                    || typeToConvert == typeof(global::Braintrust.ModelParamsWindowAIModelParamsReasoningMode?)
+
+                    || typeToConvert == typeof(global::Braintrust.ModelParamsJsCompletionParamsReasoningMode)
+
+                    || typeToConvert == typeof(global::Braintrust.ModelParamsJsCompletionParamsReasoningMode?)
 
                     || typeToConvert == typeof(global::Braintrust.PromptParserNullishType)
 
@@ -1078,6 +1108,16 @@ namespace Braintrust
                     return new global::Braintrust.JsonConverters.ResponseFormatNullishTextTypeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Braintrust.ModelParamsOpenAIModelParamsReasoningMode))
+                {
+                    return new global::Braintrust.JsonConverters.ModelParamsOpenAIModelParamsReasoningModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.ModelParamsOpenAIModelParamsReasoningMode?))
+                {
+                    return new global::Braintrust.JsonConverters.ModelParamsOpenAIModelParamsReasoningModeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceAuto))
                 {
                     return new global::Braintrust.JsonConverters.ModelParamsOpenAIModelParamsToolChoiceAutoJsonConverter();
@@ -1156,6 +1196,46 @@ namespace Braintrust
                 if (typeToConvert == typeof(global::Braintrust.ModelParamsOpenAIModelParamsVerbosity?))
                 {
                     return new global::Braintrust.JsonConverters.ModelParamsOpenAIModelParamsVerbosityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.ModelParamsAnthropicModelParamsReasoningMode))
+                {
+                    return new global::Braintrust.JsonConverters.ModelParamsAnthropicModelParamsReasoningModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.ModelParamsAnthropicModelParamsReasoningMode?))
+                {
+                    return new global::Braintrust.JsonConverters.ModelParamsAnthropicModelParamsReasoningModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.ModelParamsGoogleModelParamsReasoningMode))
+                {
+                    return new global::Braintrust.JsonConverters.ModelParamsGoogleModelParamsReasoningModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.ModelParamsGoogleModelParamsReasoningMode?))
+                {
+                    return new global::Braintrust.JsonConverters.ModelParamsGoogleModelParamsReasoningModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.ModelParamsWindowAIModelParamsReasoningMode))
+                {
+                    return new global::Braintrust.JsonConverters.ModelParamsWindowAIModelParamsReasoningModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.ModelParamsWindowAIModelParamsReasoningMode?))
+                {
+                    return new global::Braintrust.JsonConverters.ModelParamsWindowAIModelParamsReasoningModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.ModelParamsJsCompletionParamsReasoningMode))
+                {
+                    return new global::Braintrust.JsonConverters.ModelParamsJsCompletionParamsReasoningModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.ModelParamsJsCompletionParamsReasoningMode?))
+                {
+                    return new global::Braintrust.JsonConverters.ModelParamsJsCompletionParamsReasoningModeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Braintrust.PromptParserNullishType))

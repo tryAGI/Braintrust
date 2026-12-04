@@ -4,8 +4,7 @@
 namespace Braintrust
 {
     /// <summary>
-    /// The category of the secret: env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials<br/>
-    /// Default Value: env_var
+    /// The category of the secret: env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials
     /// </summary>
     public enum EnvVarSecretCategory
     {

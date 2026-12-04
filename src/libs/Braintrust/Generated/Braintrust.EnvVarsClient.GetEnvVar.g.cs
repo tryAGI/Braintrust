@@ -39,16 +39,18 @@ namespace Braintrust
             ref int? limit,
             ref global::Braintrust.Ids? ids,
             ref string? envVarName,
-            ref global::Braintrust.EnvVarObjectType? objectType,
-            ref global::System.Guid? objectId);
+            ref global::Braintrust.EnvVarObjectType objectType,
+            ref global::System.Guid objectId,
+            ref global::Braintrust.EnvVarSecretCategory? secretCategory);
         partial void PrepareGetEnvVarRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
             int? limit,
             global::Braintrust.Ids? ids,
             string? envVarName,
-            global::Braintrust.EnvVarObjectType? objectType,
-            global::System.Guid? objectId);
+            global::Braintrust.EnvVarObjectType objectType,
+            global::System.Guid objectId,
+            global::Braintrust.EnvVarSecretCategory? secretCategory);
         partial void ProcessGetEnvVarResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
@@ -77,24 +79,29 @@ namespace Braintrust
         /// <param name="objectId">
         /// The id of the object the environment variable is scoped for
         /// </param>
+        /// <param name="secretCategory">
+        /// The category of the secret: env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Braintrust.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::Braintrust.GetEnvVarResponse> GetEnvVarAsync(
+            global::Braintrust.EnvVarObjectType objectType,
+            global::System.Guid objectId,
             int? limit = default,
             global::Braintrust.Ids? ids = default,
             string? envVarName = default,
-            global::Braintrust.EnvVarObjectType? objectType = default,
-            global::System.Guid? objectId = default,
+            global::Braintrust.EnvVarSecretCategory? secretCategory = default,
             global::Braintrust.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
             var __response = await GetEnvVarAsResponseAsync(
+                objectType: objectType,
+                objectId: objectId,
                 limit: limit,
                 ids: ids,
                 envVarName: envVarName,
-                objectType: objectType,
-                objectId: objectId,
+                secretCategory: secretCategory,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
             ).ConfigureAwait(false);
@@ -120,15 +127,19 @@ namespace Braintrust
         /// <param name="objectId">
         /// The id of the object the environment variable is scoped for
         /// </param>
+        /// <param name="secretCategory">
+        /// The category of the secret: env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Braintrust.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::Braintrust.AutoSDKHttpResponse<global::Braintrust.GetEnvVarResponse>> GetEnvVarAsResponseAsync(
+            global::Braintrust.EnvVarObjectType objectType,
+            global::System.Guid objectId,
             int? limit = default,
             global::Braintrust.Ids? ids = default,
             string? envVarName = default,
-            global::Braintrust.EnvVarObjectType? objectType = default,
-            global::System.Guid? objectId = default,
+            global::Braintrust.EnvVarSecretCategory? secretCategory = default,
             global::Braintrust.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -140,7 +151,8 @@ namespace Braintrust
                 ids: ref ids,
                 envVarName: ref envVarName,
                 objectType: ref objectType,
-                objectId: ref objectId);
+                objectId: ref objectId,
+                secretCategory: ref secretCategory);
 
 
             var __authorizations = global::Braintrust.EndPointSecurityResolver.ResolveAuthorizations(
@@ -175,8 +187,9 @@ namespace Braintrust
                 static x => (global::System.Collections.Generic.IEnumerable<string?>)global::System.Linq.Enumerable.Select(x, static item => item.ToString() ?? throw new global::System.InvalidOperationException("A required query parameter returned null from ToString().")),
                 validate: false), delimiter: ",", explode: true)
                                 .AddOptionalParameter("env_var_name", envVarName)
-                                .AddOptionalParameter("object_type", objectType?.ToValueString())
-                                .AddOptionalParameter("object_id", objectId?.ToString())
+                                .AddRequiredParameter("object_type", objectType.ToValueString())
+                                .AddRequiredParameter("object_id", objectId.ToString() ?? throw new global::System.InvalidOperationException("A required query parameter returned null from ToString()."))
+                                .AddOptionalParameter("secret_category", secretCategory?.ToValueString())
                                 ;
                             var __path = __pathBuilder.ToString();
                 __path = global::Braintrust.AutoSDKRequestOptionsSupport.AppendQueryParameters(
@@ -222,7 +235,8 @@ namespace Braintrust
                     ids: ids,
                     envVarName: envVarName,
                     objectType: objectType,
-                    objectId: objectId);
+                    objectId: objectId,
+                    secretCategory: secretCategory);
 
                 return __httpRequest;
             }

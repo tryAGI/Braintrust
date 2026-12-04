@@ -17,6 +17,13 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("reasoning_mode")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Braintrust.JsonConverters.ModelParamsOpenAIModelParamsReasoningModeJsonConverter))]
+        public global::Braintrust.ModelParamsOpenAIModelParamsReasoningMode? ReasoningMode { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("reasoning_enabled")]
         public bool? ReasoningEnabled { get; set; }
 
@@ -131,6 +138,7 @@ namespace Braintrust
         /// Initializes a new instance of the <see cref="ModelParamsOpenAIModelParams" /> class.
         /// </summary>
         /// <param name="useCache"></param>
+        /// <param name="reasoningMode"></param>
         /// <param name="reasoningEnabled"></param>
         /// <param name="reasoningBudget"></param>
         /// <param name="temperature"></param>
@@ -155,6 +163,7 @@ namespace Braintrust
 #endif
         public ModelParamsOpenAIModelParams(
             bool? useCache,
+            global::Braintrust.ModelParamsOpenAIModelParamsReasoningMode? reasoningMode,
             bool? reasoningEnabled,
             double? reasoningBudget,
             double? temperature,
@@ -174,6 +183,7 @@ namespace Braintrust
             string? serviceTier)
         {
             this.UseCache = useCache;
+            this.ReasoningMode = reasoningMode;
             this.ReasoningEnabled = reasoningEnabled;
             this.ReasoningBudget = reasoningBudget;
             this.Temperature = temperature;

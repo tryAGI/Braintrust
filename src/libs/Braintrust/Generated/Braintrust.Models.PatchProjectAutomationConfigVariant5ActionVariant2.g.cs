@@ -23,7 +23,7 @@ namespace Braintrust
         public required string WorkspaceId { get; set; }
 
         /// <summary>
-        /// The Slack channel ID to post to
+        /// The Slack channel ID or resolved Slack member ID for a direct message
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("channel")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -54,7 +54,7 @@ namespace Braintrust
         /// The Slack workspace ID to post to
         /// </param>
         /// <param name="channel">
-        /// The Slack channel ID to post to
+        /// The Slack channel ID or resolved Slack member ID for a direct message
         /// </param>
         /// <param name="type">
         /// The type of action to take

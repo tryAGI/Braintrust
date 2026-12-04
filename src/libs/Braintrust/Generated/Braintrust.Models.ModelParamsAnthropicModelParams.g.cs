@@ -17,6 +17,13 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("reasoning_mode")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Braintrust.JsonConverters.ModelParamsAnthropicModelParamsReasoningModeJsonConverter))]
+        public global::Braintrust.ModelParamsAnthropicModelParamsReasoningMode? ReasoningMode { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("reasoning_enabled")]
         public bool? ReasoningEnabled { get; set; }
 
@@ -76,6 +83,7 @@ namespace Braintrust
         /// <param name="maxTokens"></param>
         /// <param name="temperature"></param>
         /// <param name="useCache"></param>
+        /// <param name="reasoningMode"></param>
         /// <param name="reasoningEnabled"></param>
         /// <param name="reasoningBudget"></param>
         /// <param name="topP"></param>
@@ -91,6 +99,7 @@ namespace Braintrust
             double maxTokens,
             double temperature,
             bool? useCache,
+            global::Braintrust.ModelParamsAnthropicModelParamsReasoningMode? reasoningMode,
             bool? reasoningEnabled,
             double? reasoningBudget,
             double? topP,
@@ -99,6 +108,7 @@ namespace Braintrust
             double? maxTokensToSample)
         {
             this.UseCache = useCache;
+            this.ReasoningMode = reasoningMode;
             this.ReasoningEnabled = reasoningEnabled;
             this.ReasoningBudget = reasoningBudget;
             this.MaxTokens = maxTokens;

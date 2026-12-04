@@ -15,6 +15,10 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
+        Sessions,
+        /// <summary>
+        ///
+        /// </summary>
         Spans,
         /// <summary>
         ///
@@ -39,6 +43,7 @@ namespace Braintrust
             return value switch
             {
                 ViewOptionsTableViewOptionsQueryShape.Logs => "logs",
+                ViewOptionsTableViewOptionsQueryShape.Sessions => "sessions",
                 ViewOptionsTableViewOptionsQueryShape.Spans => "spans",
                 ViewOptionsTableViewOptionsQueryShape.Topics => "topics",
                 ViewOptionsTableViewOptionsQueryShape.Traces => "traces",
@@ -53,6 +58,7 @@ namespace Braintrust
             return value switch
             {
                 "logs" => ViewOptionsTableViewOptionsQueryShape.Logs,
+                "sessions" => ViewOptionsTableViewOptionsQueryShape.Sessions,
                 "spans" => ViewOptionsTableViewOptionsQueryShape.Spans,
                 "topics" => ViewOptionsTableViewOptionsQueryShape.Topics,
                 "traces" => ViewOptionsTableViewOptionsQueryShape.Traces,
