@@ -11,7 +11,7 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
-        Sip,
+        Phone,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Braintrust
         {
             return value switch
             {
-                FunctionDataNullishConversationConfigVariant1AgentVariant3Type.Sip => "sip",
+                FunctionDataNullishConversationConfigVariant1AgentVariant3Type.Phone => "phone",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Braintrust
         {
             return value switch
             {
-                "sip" => FunctionDataNullishConversationConfigVariant1AgentVariant3Type.Sip,
+                "phone" => FunctionDataNullishConversationConfigVariant1AgentVariant3Type.Phone,
                 _ => null,
             };
         }

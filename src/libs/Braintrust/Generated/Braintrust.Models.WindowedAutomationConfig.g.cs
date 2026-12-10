@@ -42,6 +42,12 @@ namespace Braintrust
         public global::Braintrust.WindowedAutomationConfigThreshold? Threshold { get; set; }
 
         /// <summary>
+        /// Use Slack threads for notifications from direct threshold alerts. New alerts default to true. Existing alerts with no setting post separate messages.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("slack_threading")]
+        public bool? SlackThreading { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("window")]
@@ -92,6 +98,9 @@ namespace Braintrust
         /// <param name="threshold">
         /// Optional calculation and lifecycle policy that gate scheduled delivery
         /// </param>
+        /// <param name="slackThreading">
+        /// Use Slack threads for notifications from direct threshold alerts. New alerts default to true. Existing alerts with no setting post separate messages.
+        /// </param>
         /// <param name="loop">
         /// Optional Loop agent to run for each triggered window
         /// </param>
@@ -112,6 +121,7 @@ namespace Braintrust
             global::Braintrust.AutomationStatus? status,
             bool? continuous,
             global::Braintrust.WindowedAutomationConfigThreshold? threshold,
+            bool? slackThreading,
             global::Braintrust.WindowedAutomationConfigLoop? loop,
             global::Braintrust.WindowedAutomationConfigPatterns? patterns,
             global::System.Collections.Generic.IList<global::Braintrust.OneOf<global::Braintrust.WindowedAutomationConfigActionVariant1, global::Braintrust.WindowedAutomationConfigActionVariant2, global::Braintrust.WindowedAutomationConfigActionVariant3>>? actions)
@@ -121,6 +131,7 @@ namespace Braintrust
             this.Status = status;
             this.Continuous = continuous;
             this.Threshold = threshold;
+            this.SlackThreading = slackThreading;
             this.Window = window ?? throw new global::System.ArgumentNullException(nameof(window));
             this.Loop = loop;
             this.Patterns = patterns;

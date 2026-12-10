@@ -7,7 +7,7 @@ namespace Braintrust
         /// <summary>
         /// Create service token<br/>
         /// Create a new service token.<br/>
-        /// Authenticate with a service token. A service token whose service account is an organization owner can create tokens for any service account. A service token whose service account holds the Owner role on a project group can create tokens for a service account in the same organization when the target account has a permission grant on a project group it owns. The calling service account must also hold all of the target account's permissions in the organization; otherwise the request returns 403. User API keys cannot be used.
+        /// Authenticate with a service token. You can mint a service token if you are an owner of the service account's organization. If the service account is tied only to project groups, you can also mint a token if you have unrestricted ownership of every project group it is tied to.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -21,7 +21,7 @@ namespace Braintrust
         /// <summary>
         /// Create service token<br/>
         /// Create a new service token.<br/>
-        /// Authenticate with a service token. A service token whose service account is an organization owner can create tokens for any service account. A service token whose service account holds the Owner role on a project group can create tokens for a service account in the same organization when the target account has a permission grant on a project group it owns. The calling service account must also hold all of the target account's permissions in the organization; otherwise the request returns 403. User API keys cannot be used.
+        /// Authenticate with a service token. You can mint a service token if you are an owner of the service account's organization. If the service account is tied only to project groups, you can also mint a token if you have unrestricted ownership of every project group it is tied to.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -35,7 +35,7 @@ namespace Braintrust
         /// <summary>
         /// Create service token<br/>
         /// Create a new service token.<br/>
-        /// Authenticate with a service token. A service token whose service account is an organization owner can create tokens for any service account. A service token whose service account holds the Owner role on a project group can create tokens for a service account in the same organization when the target account has a permission grant on a project group it owns. The calling service account must also hold all of the target account's permissions in the organization; otherwise the request returns 403. User API keys cannot be used.
+        /// Authenticate with a service token. You can mint a service token if you are an owner of the service account's organization. If the service account is tied only to project groups, you can also mint a token if you have unrestricted ownership of every project group it is tied to.
         /// </summary>
         /// <param name="name">
         /// Name of the service token. Does not have to be unique

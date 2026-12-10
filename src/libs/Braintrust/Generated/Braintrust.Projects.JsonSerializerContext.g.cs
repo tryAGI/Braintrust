@@ -13,10 +13,18 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3_d73a5f8b4611dee9")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_6ba7a0621b213128")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_f26143b8dce531a2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_1a69b1541dd8d07c")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_d440e3085e2e689f")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AnyOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_6cb16280fd6b4e2f")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_007728fc155d7488")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>?), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3_fe2bfdeb88cc176b")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>?), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_fc3a1edb37a03976")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>?), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_07f3334294c929e4")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>?), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_f016bc5d8ea0aab6")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3_2a47e77ff3f8c39d")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_a2fac7b3998ea98c")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_cb4ddf2745e425fc")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_a54706067e9637c6")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, object>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<object>), TypeInfoPropertyName = "SystemCollectionsGeneric_ObjectList")]
@@ -57,15 +65,36 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3Type), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3Severity), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3Severity2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertMinSeverity), TypeInfoPropertyName = "ProjectSettingsPatternAlertMinSeverity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAutoInvestigateMinSeverity), TypeInfoPropertyName = "ProjectSettingsPatternAutoInvestigateMinSeverity2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.ProjectSettingsPatternSource>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternSource))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.Project))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProject))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProject))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.ProjectSettings, global::Braintrust.PatchProjectSettings>), TypeInfoPropertyName = "AllOfProjectSettingsPatchProjectSettings2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettings))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.PatchProjectSettingsSpanFieldOrderItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant1?, global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant2?>), TypeInfoPropertyName = "AnyOfPatchProjectSettingsSpanFieldOrderItemLayoutVariant1PatchProjectSettingsSpanFieldOrderItemLayoutVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant1), TypeInfoPropertyName = "PatchProjectSettingsSpanFieldOrderItemLayoutVariant12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant2), TypeInfoPropertyName = "PatchProjectSettingsSpanFieldOrderItemLayoutVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.PatchProjectSettingsRemoteEvalSource>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsRemoteEvalSource))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<string>>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<string>>), TypeInfoPropertyName = "AnyOfStringIListString2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertMention))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1Type), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2Type), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Type), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Severity), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3Severity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertMinSeverity), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertMinSeverity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.PatchProjectSettingsPatternSource>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternSource))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectPatternAutoInvestigateMinSeverity), TypeInfoPropertyName = "PatchProjectPatternAutoInvestigateMinSeverity2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProjectResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.Project>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
@@ -85,16 +114,28 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3Type?), TypeInfoPropertyName = "NullableProjectSettingsPatternAlertDestinationVariant3Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3Severity?), TypeInfoPropertyName = "NullableProjectSettingsPatternAlertDestinationVariant3Severity2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertMinSeverity?), TypeInfoPropertyName = "NullableProjectSettingsPatternAlertMinSeverity2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.ProjectSettings, global::Braintrust.PatchProjectSettings>?), TypeInfoPropertyName = "NullableAllOfProjectSettingsPatchProjectSettings2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAutoInvestigateMinSeverity?), TypeInfoPropertyName = "NullableProjectSettingsPatternAutoInvestigateMinSeverity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant1?, global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant2?>?), TypeInfoPropertyName = "NullableAnyOfPatchProjectSettingsSpanFieldOrderItemLayoutVariant1PatchProjectSettingsSpanFieldOrderItemLayoutVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant1?), TypeInfoPropertyName = "NullablePatchProjectSettingsSpanFieldOrderItemLayoutVariant12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant2?), TypeInfoPropertyName = "NullablePatchProjectSettingsSpanFieldOrderItemLayoutVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<string>>?), TypeInfoPropertyName = "NullableAnyOfStringIListString2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1Type?), TypeInfoPropertyName = "NullablePatchProjectSettingsPatternAlertDestinationVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2Type?), TypeInfoPropertyName = "NullablePatchProjectSettingsPatternAlertDestinationVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Type?), TypeInfoPropertyName = "NullablePatchProjectSettingsPatternAlertDestinationVariant3Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Severity?), TypeInfoPropertyName = "NullablePatchProjectSettingsPatternAlertDestinationVariant3Severity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertMinSeverity?), TypeInfoPropertyName = "NullablePatchProjectSettingsPatternAlertMinSeverity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectPatternAutoInvestigateMinSeverity?), TypeInfoPropertyName = "NullablePatchProjectPatternAutoInvestigateMinSeverity2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::System.Guid>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.ProjectSettingsSpanFieldOrderItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.ProjectSettingsRemoteEvalSource>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::System.Collections.Generic.List<string>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.ProjectSettingsPatternSource>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.PatchProjectSettingsSpanFieldOrderItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.PatchProjectSettingsRemoteEvalSource>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<string, global::System.Collections.Generic.List<string>>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, global::System.Collections.Generic.List<string>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.PatchProjectSettingsPatternSource>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.Project>))]
     internal sealed partial class ProjectsSourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
@@ -151,8 +192,10 @@ namespace Braintrust
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant1?, global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant2?>());
             options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.ProjectSettings, global::Braintrust.PatchProjectSettings>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant1?, global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant2?>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, bool?>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<object, string>());
@@ -219,7 +262,43 @@ namespace Braintrust
 
                     || typeToConvert == typeof(global::Braintrust.ProjectSettingsPatternAlertMinSeverity)
 
-                    || typeToConvert == typeof(global::Braintrust.ProjectSettingsPatternAlertMinSeverity?);
+                    || typeToConvert == typeof(global::Braintrust.ProjectSettingsPatternAlertMinSeverity?)
+
+                    || typeToConvert == typeof(global::Braintrust.ProjectSettingsPatternAutoInvestigateMinSeverity)
+
+                    || typeToConvert == typeof(global::Braintrust.ProjectSettingsPatternAutoInvestigateMinSeverity?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant1)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant1?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant2)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant2?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1Type)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2Type)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Type)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Severity)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Severity?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertMinSeverity)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertMinSeverity?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectPatternAutoInvestigateMinSeverity)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProjectPatternAutoInvestigateMinSeverity?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -324,6 +403,96 @@ namespace Braintrust
                 if (typeToConvert == typeof(global::Braintrust.ProjectSettingsPatternAlertMinSeverity?))
                 {
                     return new global::Braintrust.JsonConverters.ProjectSettingsPatternAlertMinSeverityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.ProjectSettingsPatternAutoInvestigateMinSeverity))
+                {
+                    return new global::Braintrust.JsonConverters.ProjectSettingsPatternAutoInvestigateMinSeverityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.ProjectSettingsPatternAutoInvestigateMinSeverity?))
+                {
+                    return new global::Braintrust.JsonConverters.ProjectSettingsPatternAutoInvestigateMinSeverityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant1))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectSettingsSpanFieldOrderItemLayoutVariant1JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant1?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectSettingsSpanFieldOrderItemLayoutVariant1NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant2))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectSettingsSpanFieldOrderItemLayoutVariant2JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant2?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectSettingsSpanFieldOrderItemLayoutVariant2NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1Type))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectSettingsPatternAlertDestinationVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1Type?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectSettingsPatternAlertDestinationVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2Type))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectSettingsPatternAlertDestinationVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2Type?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectSettingsPatternAlertDestinationVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Type))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectSettingsPatternAlertDestinationVariant3TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Type?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectSettingsPatternAlertDestinationVariant3TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Severity))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectSettingsPatternAlertDestinationVariant3SeverityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Severity?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectSettingsPatternAlertDestinationVariant3SeverityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertMinSeverity))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectSettingsPatternAlertMinSeverityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectSettingsPatternAlertMinSeverity?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectSettingsPatternAlertMinSeverityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectPatternAutoInvestigateMinSeverity))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectPatternAutoInvestigateMinSeverityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProjectPatternAutoInvestigateMinSeverity?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProjectPatternAutoInvestigateMinSeverityNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }
