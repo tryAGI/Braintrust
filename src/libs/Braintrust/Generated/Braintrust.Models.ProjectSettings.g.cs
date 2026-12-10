@@ -94,6 +94,13 @@ namespace Braintrust
         public bool? PatternAlertInformational { get; set; }
 
         /// <summary>
+        /// Lowest severity that starts an investigation when a Pattern opens or reopens. Unset or null disables automatic investigations.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("pattern_auto_investigate_min_severity")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Braintrust.JsonConverters.ProjectSettingsPatternAutoInvestigateMinSeverityJsonConverter))]
+        public global::Braintrust.ProjectSettingsPatternAutoInvestigateMinSeverity? PatternAutoInvestigateMinSeverity { get; set; }
+
+        /// <summary>
         /// Sources outside Braintrust that Patterns reads alongside this project's logs, each through a project MCP server. Up to 10 sources can be enabled.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("pattern_sources")]
@@ -167,6 +174,9 @@ namespace Braintrust
         /// <param name="patternAlertInformational">
         /// Whether new and reactivated informational Patterns send alerts, independent of `pattern_alert_min_severity`. Unset or null sends alerts for informational Patterns.
         /// </param>
+        /// <param name="patternAutoInvestigateMinSeverity">
+        /// Lowest severity that starts an investigation when a Pattern opens or reopens. Unset or null disables automatic investigations.
+        /// </param>
         /// <param name="patternSources">
         /// Sources outside Braintrust that Patterns reads alongside this project's logs, each through a project MCP server. Up to 10 sources can be enabled.
         /// </param>
@@ -195,6 +205,7 @@ namespace Braintrust
             global::System.Collections.Generic.IList<global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>>? patternAlertDestinations,
             global::Braintrust.ProjectSettingsPatternAlertMinSeverity? patternAlertMinSeverity,
             bool? patternAlertInformational,
+            global::Braintrust.ProjectSettingsPatternAutoInvestigateMinSeverity? patternAutoInvestigateMinSeverity,
             global::System.Collections.Generic.IList<global::Braintrust.ProjectSettingsPatternSource>? patternSources,
             global::System.Collections.Generic.IList<string>? patternExcludedCategories,
             global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<string>>? sessionIdFields,
@@ -214,6 +225,7 @@ namespace Braintrust
             this.PatternAlertDestinations = patternAlertDestinations;
             this.PatternAlertMinSeverity = patternAlertMinSeverity;
             this.PatternAlertInformational = patternAlertInformational;
+            this.PatternAutoInvestigateMinSeverity = patternAutoInvestigateMinSeverity;
             this.PatternSources = patternSources;
             this.PatternExcludedCategories = patternExcludedCategories;
             this.SessionIdFields = sessionIdFields;

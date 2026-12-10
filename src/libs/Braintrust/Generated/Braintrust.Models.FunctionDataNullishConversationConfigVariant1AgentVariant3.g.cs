@@ -18,9 +18,9 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("uri")]
+        [global::System.Text.Json.Serialization.JsonPropertyName("phone_number")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required string Uri { get; set; }
+        public required string PhoneNumber { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -31,17 +31,17 @@ namespace Braintrust
         /// <summary>
         /// Initializes a new instance of the <see cref="FunctionDataNullishConversationConfigVariant1AgentVariant3" /> class.
         /// </summary>
-        /// <param name="uri"></param>
+        /// <param name="phoneNumber"></param>
         /// <param name="type"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public FunctionDataNullishConversationConfigVariant1AgentVariant3(
-            string uri,
+            string phoneNumber,
             global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3Type type)
         {
             this.Type = type;
-            this.Uri = uri ?? throw new global::System.ArgumentNullException(nameof(uri));
+            this.PhoneNumber = phoneNumber ?? throw new global::System.ArgumentNullException(nameof(phoneNumber));
         }
 
         /// <summary>

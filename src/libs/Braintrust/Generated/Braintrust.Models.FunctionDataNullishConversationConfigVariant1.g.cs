@@ -34,9 +34,9 @@ namespace Braintrust
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("agent")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3>))]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant4>))]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3> Agent { get; set; }
+        public required global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant4> Agent { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -63,7 +63,7 @@ namespace Braintrust
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public FunctionDataNullishConversationConfigVariant1(
-            global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3> agent,
+            global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant4> agent,
             global::Braintrust.FunctionDataNullishConversationConfigVariant1Initiator? initiator,
             int? timeoutSeconds,
             global::Braintrust.FunctionDataNullishConversationConfigVariant1Modality? modality)

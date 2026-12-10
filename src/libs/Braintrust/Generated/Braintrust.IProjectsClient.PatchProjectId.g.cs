@@ -53,6 +53,9 @@ namespace Braintrust
         /// <param name="settings">
         /// Project settings. Patch operations replace all settings, so make sure you include all settings you want to keep.
         /// </param>
+        /// <param name="patternAutoInvestigateMinSeverity">
+        /// Lowest severity that starts an investigation when a Pattern opens or reopens. Send this field on its own. Set it to null to disable automatic investigations.
+        /// </param>
         /// <param name="onlyIfUnset">
         /// When provided, patch only settings.user_id_fields or settings.session_id_fields and preserve other settings. True initializes an unset field; false explicitly overrides or clears it. Initialization requires one field path.
         /// </param>
@@ -64,7 +67,8 @@ namespace Braintrust
             string? name = default,
             string? description = default,
             string? userId = default,
-            global::Braintrust.AllOf<global::Braintrust.ProjectSettings, global::Braintrust.PatchProjectSettings>? settings = default,
+            global::Braintrust.PatchProjectSettings? settings = default,
+            global::Braintrust.PatchProjectPatternAutoInvestigateMinSeverity? patternAutoInvestigateMinSeverity = default,
             bool? onlyIfUnset = default,
             global::Braintrust.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);

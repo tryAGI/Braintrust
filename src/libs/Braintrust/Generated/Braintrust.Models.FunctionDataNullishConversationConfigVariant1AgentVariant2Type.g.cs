@@ -11,7 +11,7 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
-        Phone,
+        Websocket,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Braintrust
         {
             return value switch
             {
-                FunctionDataNullishConversationConfigVariant1AgentVariant2Type.Phone => "phone",
+                FunctionDataNullishConversationConfigVariant1AgentVariant2Type.Websocket => "websocket",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Braintrust
         {
             return value switch
             {
-                "phone" => FunctionDataNullishConversationConfigVariant1AgentVariant2Type.Phone,
+                "websocket" => FunctionDataNullishConversationConfigVariant1AgentVariant2Type.Websocket,
                 _ => null,
             };
         }

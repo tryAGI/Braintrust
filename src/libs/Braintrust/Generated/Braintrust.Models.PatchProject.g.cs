@@ -30,8 +30,14 @@ namespace Braintrust
         /// Project settings. Patch operations replace all settings, so make sure you include all settings you want to keep.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("settings")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.ProjectSettings, global::Braintrust.PatchProjectSettings>))]
-        public global::Braintrust.AllOf<global::Braintrust.ProjectSettings, global::Braintrust.PatchProjectSettings>? Settings { get; set; }
+        public global::Braintrust.PatchProjectSettings? Settings { get; set; }
+
+        /// <summary>
+        /// Lowest severity that starts an investigation when a Pattern opens or reopens. Send this field on its own. Set it to null to disable automatic investigations.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("pattern_auto_investigate_min_severity")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Braintrust.JsonConverters.PatchProjectPatternAutoInvestigateMinSeverityJsonConverter))]
+        public global::Braintrust.PatchProjectPatternAutoInvestigateMinSeverity? PatternAutoInvestigateMinSeverity { get; set; }
 
         /// <summary>
         /// When provided, patch only settings.user_id_fields or settings.session_id_fields and preserve other settings. True initializes an unset field; false explicitly overrides or clears it. Initialization requires one field path.
@@ -56,6 +62,9 @@ namespace Braintrust
         /// <param name="settings">
         /// Project settings. Patch operations replace all settings, so make sure you include all settings you want to keep.
         /// </param>
+        /// <param name="patternAutoInvestigateMinSeverity">
+        /// Lowest severity that starts an investigation when a Pattern opens or reopens. Send this field on its own. Set it to null to disable automatic investigations.
+        /// </param>
         /// <param name="onlyIfUnset">
         /// When provided, patch only settings.user_id_fields or settings.session_id_fields and preserve other settings. True initializes an unset field; false explicitly overrides or clears it. Initialization requires one field path.
         /// </param>
@@ -66,13 +75,15 @@ namespace Braintrust
             string? name,
             string? description,
             string? userId,
-            global::Braintrust.AllOf<global::Braintrust.ProjectSettings, global::Braintrust.PatchProjectSettings>? settings,
+            global::Braintrust.PatchProjectSettings? settings,
+            global::Braintrust.PatchProjectPatternAutoInvestigateMinSeverity? patternAutoInvestigateMinSeverity,
             bool? onlyIfUnset)
         {
             this.Name = name;
             this.Description = description;
             this.UserId = userId;
             this.Settings = settings;
+            this.PatternAutoInvestigateMinSeverity = patternAutoInvestigateMinSeverity;
             this.OnlyIfUnset = onlyIfUnset;
         }
 
