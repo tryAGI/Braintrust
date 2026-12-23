@@ -51,14 +51,14 @@ namespace Braintrust
             ref string content);
 
         /// <summary>
-        /// Revoke ingest key<br/>
-        /// Revoke an ingest key. Requires project delete_acls permission. Cached authorization remains valid until the existing key caches expire.
+        /// Delete ingest key<br/>
+        /// Permanently delete an ingest key. This action cannot be undone. Cached authorization can keep the key working for up to 70 seconds. Requires project delete_acls permission.
         /// </summary>
         /// <param name="id"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Braintrust.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Braintrust.IngestKey> DeleteIngestKeyAsync(
+        public async global::System.Threading.Tasks.Task<global::Braintrust.DeleteIngestKeyResponse> DeleteIngestKeyAsync(
             global::System.Guid id,
             global::Braintrust.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -72,14 +72,14 @@ namespace Braintrust
             return __response.Body;
         }
         /// <summary>
-        /// Revoke ingest key<br/>
-        /// Revoke an ingest key. Requires project delete_acls permission. Cached authorization remains valid until the existing key caches expire.
+        /// Delete ingest key<br/>
+        /// Permanently delete an ingest key. This action cannot be undone. Cached authorization can keep the key working for up to 70 seconds. Requires project delete_acls permission.
         /// </summary>
         /// <param name="id"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Braintrust.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Braintrust.AutoSDKHttpResponse<global::Braintrust.IngestKey>> DeleteIngestKeyAsResponseAsync(
+        public async global::System.Threading.Tasks.Task<global::Braintrust.AutoSDKHttpResponse<global::Braintrust.DeleteIngestKeyResponse>> DeleteIngestKeyAsResponseAsync(
             global::System.Guid id,
             global::Braintrust.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -542,9 +542,9 @@ namespace Braintrust
                                 {
                                     __response.EnsureSuccessStatusCode();
 
-                                    var __value = global::Braintrust.IngestKey.FromJson(__content, JsonSerializerContext) ??
+                                    var __value = global::Braintrust.DeleteIngestKeyResponse.FromJson(__content, JsonSerializerContext) ??
                                         throw new global::System.InvalidOperationException($"Response deserialization failed for \"{__content}\" ");
-                                    return new global::Braintrust.AutoSDKHttpResponse<global::Braintrust.IngestKey>(
+                                    return new global::Braintrust.AutoSDKHttpResponse<global::Braintrust.DeleteIngestKeyResponse>(
                                         statusCode: __response.StatusCode,
                                         headers: global::Braintrust.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,
@@ -574,9 +574,9 @@ namespace Braintrust
                 #endif
                                     ).ConfigureAwait(false);
 
-                                    var __value = await global::Braintrust.IngestKey.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
+                                    var __value = await global::Braintrust.DeleteIngestKeyResponse.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
                                         throw new global::System.InvalidOperationException("Response deserialization failed.");
-                                    return new global::Braintrust.AutoSDKHttpResponse<global::Braintrust.IngestKey>(
+                                    return new global::Braintrust.AutoSDKHttpResponse<global::Braintrust.DeleteIngestKeyResponse>(
                                         statusCode: __response.StatusCode,
                                         headers: global::Braintrust.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,

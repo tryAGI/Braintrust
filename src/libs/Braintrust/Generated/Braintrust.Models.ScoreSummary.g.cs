@@ -43,6 +43,18 @@ namespace Braintrust
         public required int Regressions { get; set; }
 
         /// <summary>
+        /// Standard error of the mean score
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("standard_error")]
+        public double? StandardError { get; set; }
+
+        /// <summary>
+        /// Confidence interval for the mean score
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("confidence_interval")]
+        public global::Braintrust.ConfidenceInterval? ConfidenceInterval { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -66,6 +78,12 @@ namespace Braintrust
         /// <param name="diff">
         /// Difference in score between the current and comparison experiment
         /// </param>
+        /// <param name="standardError">
+        /// Standard error of the mean score
+        /// </param>
+        /// <param name="confidenceInterval">
+        /// Confidence interval for the mean score
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -74,13 +92,17 @@ namespace Braintrust
             double score,
             int improvements,
             int regressions,
-            double? diff)
+            double? diff,
+            double? standardError,
+            global::Braintrust.ConfidenceInterval? confidenceInterval)
         {
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
             this.Score = score;
             this.Diff = diff;
             this.Improvements = improvements;
             this.Regressions = regressions;
+            this.StandardError = standardError;
+            this.ConfidenceInterval = confidenceInterval;
         }
 
         /// <summary>

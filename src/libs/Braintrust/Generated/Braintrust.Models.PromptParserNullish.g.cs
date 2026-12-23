@@ -23,6 +23,12 @@ namespace Braintrust
         public required bool UseCot { get; set; }
 
         /// <summary>
+        /// Minimum probability for a yes/no answer to count as yes. Only valid when the prompt type is `model_request`.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("threshold")]
+        public double? Threshold { get; set; }
+
+        /// <summary>
         /// Map of choices to scores (0-1). Used by scorers.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("choice_scores")]
@@ -57,6 +63,9 @@ namespace Braintrust
         /// </summary>
         /// <param name="useCot"></param>
         /// <param name="type"></param>
+        /// <param name="threshold">
+        /// Minimum probability for a yes/no answer to count as yes. Only valid when the prompt type is `model_request`.
+        /// </param>
         /// <param name="choiceScores">
         /// Map of choices to scores (0-1). Used by scorers.
         /// </param>
@@ -75,6 +84,7 @@ namespace Braintrust
         public PromptParserNullish(
             bool useCot,
             global::Braintrust.PromptParserNullishType type,
+            double? threshold,
             global::System.Collections.Generic.Dictionary<string, double>? choiceScores,
             global::System.Collections.Generic.IList<string>? choice,
             bool? allowNoMatch,
@@ -82,6 +92,7 @@ namespace Braintrust
         {
             this.Type = type;
             this.UseCot = useCot;
+            this.Threshold = threshold;
             this.ChoiceScores = choiceScores;
             this.Choice = choice;
             this.AllowNoMatch = allowNoMatch;

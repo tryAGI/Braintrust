@@ -4,27 +4,31 @@
 namespace Braintrust
 {
     /// <summary>
-    /// The category of the secret: env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials<br/>
+    /// The category of the secret<br/>
     /// Default Value: env_var
     /// </summary>
     public enum PutEnvVarRequestSecretCategory
     {
         /// <summary>
-        /// env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials
+        ///
         /// </summary>
         AiProvider,
         /// <summary>
-        /// env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials
+        ///
         /// </summary>
         AutomationIntegration,
         /// <summary>
-        /// env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials
+        ///
         /// </summary>
         EnvVar,
         /// <summary>
-        /// env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials
+        ///
         /// </summary>
         SandboxProvider,
+        /// <summary>
+        ///
+        /// </summary>
+        WorldService,
     }
 
     /// <summary>
@@ -43,6 +47,7 @@ namespace Braintrust
                 PutEnvVarRequestSecretCategory.AutomationIntegration => "automation_integration",
                 PutEnvVarRequestSecretCategory.EnvVar => "env_var",
                 PutEnvVarRequestSecretCategory.SandboxProvider => "sandbox_provider",
+                PutEnvVarRequestSecretCategory.WorldService => "world_service",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -57,6 +62,7 @@ namespace Braintrust
                 "automation_integration" => PutEnvVarRequestSecretCategory.AutomationIntegration,
                 "env_var" => PutEnvVarRequestSecretCategory.EnvVar,
                 "sandbox_provider" => PutEnvVarRequestSecretCategory.SandboxProvider,
+                "world_service" => PutEnvVarRequestSecretCategory.WorldService,
                 _ => null,
             };
         }

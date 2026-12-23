@@ -50,6 +50,19 @@ namespace Braintrust
         public required int Regressions { get; set; }
 
         /// <summary>
+        /// Standard error of the mean metric
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("standard_error")]
+        public double? StandardError { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("confidence_interval")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.ConfidenceInterval, object>))]
+        public global::Braintrust.AllOf<global::Braintrust.ConfidenceInterval, object>? ConfidenceInterval { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -76,6 +89,10 @@ namespace Braintrust
         /// <param name="diff">
         /// Difference in metric between the current and comparison experiment
         /// </param>
+        /// <param name="standardError">
+        /// Standard error of the mean metric
+        /// </param>
+        /// <param name="confidenceInterval"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -85,7 +102,9 @@ namespace Braintrust
             string unit,
             int improvements,
             int regressions,
-            double? diff)
+            double? diff,
+            double? standardError,
+            global::Braintrust.AllOf<global::Braintrust.ConfidenceInterval, object>? confidenceInterval)
         {
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
             this.Metric = metric;
@@ -93,6 +112,8 @@ namespace Braintrust
             this.Diff = diff;
             this.Improvements = improvements;
             this.Regressions = regressions;
+            this.StandardError = standardError;
+            this.ConfidenceInterval = confidenceInterval;
         }
 
         /// <summary>

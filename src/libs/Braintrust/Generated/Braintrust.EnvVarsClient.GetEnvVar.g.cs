@@ -80,7 +80,7 @@ namespace Braintrust
         /// The id of the object the environment variable is scoped for
         /// </param>
         /// <param name="secretCategory">
-        /// The category of the secret: env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials
+        /// The category of the secret
         /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -128,7 +128,7 @@ namespace Braintrust
         /// The id of the object the environment variable is scoped for
         /// </param>
         /// <param name="secretCategory">
-        /// The category of the secret: env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials
+        /// The category of the secret
         /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>

@@ -23,6 +23,12 @@ namespace Braintrust
         public required string Name { get; set; }
 
         /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("policy")]
+        public global::Braintrust.CreateIngestKeyRequestPolicy? Policy { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -33,15 +39,18 @@ namespace Braintrust
         /// </summary>
         /// <param name="projectId"></param>
         /// <param name="name"></param>
+        /// <param name="policy"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public CreateIngestKeyRequest(
             global::System.Guid projectId,
-            string name)
+            string name,
+            global::Braintrust.CreateIngestKeyRequestPolicy? policy)
         {
             this.ProjectId = projectId;
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
+            this.Policy = policy;
         }
 
         /// <summary>

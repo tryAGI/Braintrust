@@ -17,6 +17,9 @@ namespace Braintrust
         /// <param name="comparisonExperimentId">
         /// The experiment to compare against, if summarizing scores and metrics. If omitted, will fall back to the `base_exp_id` stored in the experiment metadata, and then to the most recent experiment run in the same project. Must pass `summarize_scores=true` for this id to be used
         /// </param>
+        /// <param name="includeConfidenceIntervals">
+        /// Whether to include standard_error and 95% confidence_interval on score and metric summaries (opt-in for SDK backward compatibility).
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Braintrust.ApiException"></exception>
@@ -24,6 +27,7 @@ namespace Braintrust
             global::System.Guid experimentId,
             bool? summarizeScores = default,
             global::System.Guid? comparisonExperimentId = default,
+            bool? includeConfidenceIntervals = default,
             global::Braintrust.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
@@ -39,6 +43,9 @@ namespace Braintrust
         /// <param name="comparisonExperimentId">
         /// The experiment to compare against, if summarizing scores and metrics. If omitted, will fall back to the `base_exp_id` stored in the experiment metadata, and then to the most recent experiment run in the same project. Must pass `summarize_scores=true` for this id to be used
         /// </param>
+        /// <param name="includeConfidenceIntervals">
+        /// Whether to include standard_error and 95% confidence_interval on score and metric summaries (opt-in for SDK backward compatibility).
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Braintrust.ApiException"></exception>
@@ -46,6 +53,7 @@ namespace Braintrust
             global::System.Guid experimentId,
             bool? summarizeScores = default,
             global::System.Guid? comparisonExperimentId = default,
+            bool? includeConfidenceIntervals = default,
             global::Braintrust.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
     }

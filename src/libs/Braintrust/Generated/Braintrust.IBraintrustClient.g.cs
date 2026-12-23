@@ -130,6 +130,11 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
+        public ModelsClient Models { get; }
+
+        /// <summary>
+        ///
+        /// </summary>
         public OrganizationsClient Organizations { get; }
 
         /// <summary>
@@ -166,6 +171,11 @@ namespace Braintrust
         ///
         /// </summary>
         public PromptsClient Prompts { get; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public ProtectedFieldsClient ProtectedFields { get; }
 
         /// <summary>
         ///

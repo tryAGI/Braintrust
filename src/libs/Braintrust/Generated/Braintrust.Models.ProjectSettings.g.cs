@@ -75,10 +75,16 @@ namespace Braintrust
         public global::Braintrust.ProjectSettingsPatternAlertMention? PatternAlertMention { get; set; }
 
         /// <summary>
-        /// Project-wide Slack, webhook, and PagerDuty destinations for new and reactivated Pattern alerts. An empty array disables alerts.
+        /// Project-wide Slack, webhook, and PagerDuty destinations for every Pattern alert. A Pattern alert with routing rules also goes to the destinations of each one the project uses, and their Slack channels link to the alert in this Slack destination. An empty array disables alerts that match none of the routing rules.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("pattern_alert_destinations")]
         public global::System.Collections.Generic.IList<global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>>? PatternAlertDestinations { get; set; }
+
+        /// <summary>
+        /// IDs of the routing rules this project uses. They can belong to any project in the organization. Agents see only these rules, and routed alerts go only to their destinations. Unset or empty uses none.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("alert_routing_rule_ids")]
+        public global::System.Collections.Generic.IList<string>? AlertRoutingRuleIds { get; set; }
 
         /// <summary>
         /// Lowest severity that sends Pattern alerts: `low`, `medium`, or `high`. New and reactivated Patterns below it don't send alerts, and raising an active Pattern's severity to it or above sends one. Patterns without a severity count as low. Informational Patterns follow `pattern_alert_informational` instead. Unset or null uses medium.
@@ -105,6 +111,12 @@ namespace Braintrust
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("pattern_sources")]
         public global::System.Collections.Generic.IList<global::Braintrust.ProjectSettingsPatternSource>? PatternSources { get; set; }
+
+        /// <summary>
+        /// Custom context for Patterns, applied alongside normal discovery
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("pattern_custom_context")]
+        public global::System.Collections.Generic.IList<global::Braintrust.ProjectSettingsPatternCustomContextItem>? PatternCustomContext { get; set; }
 
         /// <summary>
         /// Patterns rubric categories that are turned off for this project. Patterns doesn't look for or assign them.
@@ -166,7 +178,10 @@ namespace Braintrust
         /// Project-wide Slack user or agent and prompt for Pattern alert threads. Applies only to destinations in the selected workspace. Unset or null disables mentions.
         /// </param>
         /// <param name="patternAlertDestinations">
-        /// Project-wide Slack, webhook, and PagerDuty destinations for new and reactivated Pattern alerts. An empty array disables alerts.
+        /// Project-wide Slack, webhook, and PagerDuty destinations for every Pattern alert. A Pattern alert with routing rules also goes to the destinations of each one the project uses, and their Slack channels link to the alert in this Slack destination. An empty array disables alerts that match none of the routing rules.
+        /// </param>
+        /// <param name="alertRoutingRuleIds">
+        /// IDs of the routing rules this project uses. They can belong to any project in the organization. Agents see only these rules, and routed alerts go only to their destinations. Unset or empty uses none.
         /// </param>
         /// <param name="patternAlertMinSeverity">
         /// Lowest severity that sends Pattern alerts: `low`, `medium`, or `high`. New and reactivated Patterns below it don't send alerts, and raising an active Pattern's severity to it or above sends one. Patterns without a severity count as low. Informational Patterns follow `pattern_alert_informational` instead. Unset or null uses medium.
@@ -179,6 +194,9 @@ namespace Braintrust
         /// </param>
         /// <param name="patternSources">
         /// Sources outside Braintrust that Patterns reads alongside this project's logs, each through a project MCP server. Up to 10 sources can be enabled.
+        /// </param>
+        /// <param name="patternCustomContext">
+        /// Custom context for Patterns, applied alongside normal discovery
         /// </param>
         /// <param name="patternExcludedCategories">
         /// Patterns rubric categories that are turned off for this project. Patterns doesn't look for or assign them.
@@ -203,10 +221,12 @@ namespace Braintrust
             global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<string>>? userIdFields,
             global::Braintrust.ProjectSettingsPatternAlertMention? patternAlertMention,
             global::System.Collections.Generic.IList<global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>>? patternAlertDestinations,
+            global::System.Collections.Generic.IList<string>? alertRoutingRuleIds,
             global::Braintrust.ProjectSettingsPatternAlertMinSeverity? patternAlertMinSeverity,
             bool? patternAlertInformational,
             global::Braintrust.ProjectSettingsPatternAutoInvestigateMinSeverity? patternAutoInvestigateMinSeverity,
             global::System.Collections.Generic.IList<global::Braintrust.ProjectSettingsPatternSource>? patternSources,
+            global::System.Collections.Generic.IList<global::Braintrust.ProjectSettingsPatternCustomContextItem>? patternCustomContext,
             global::System.Collections.Generic.IList<string>? patternExcludedCategories,
             global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<string>>? sessionIdFields,
             global::Braintrust.NullableSavedFunctionId? defaultPreprocessor)
@@ -223,10 +243,12 @@ namespace Braintrust
             this.UserIdFields = userIdFields;
             this.PatternAlertMention = patternAlertMention;
             this.PatternAlertDestinations = patternAlertDestinations;
+            this.AlertRoutingRuleIds = alertRoutingRuleIds;
             this.PatternAlertMinSeverity = patternAlertMinSeverity;
             this.PatternAlertInformational = patternAlertInformational;
             this.PatternAutoInvestigateMinSeverity = patternAutoInvestigateMinSeverity;
             this.PatternSources = patternSources;
+            this.PatternCustomContext = patternCustomContext;
             this.PatternExcludedCategories = patternExcludedCategories;
             this.SessionIdFields = sessionIdFields;
             this.DefaultPreprocessor = defaultPreprocessor;

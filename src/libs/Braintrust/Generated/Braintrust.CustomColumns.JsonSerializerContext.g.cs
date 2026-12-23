@@ -2,56 +2,7 @@
 #nullable enable
 
 namespace Braintrust
-{
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, object>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<object>), TypeInfoPropertyName = "SystemCollectionsGeneric_ObjectList")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(string[]))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Text.Json.JsonElement?))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(string))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(object))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AclObjectType), TypeInfoPropertyName = "AclObjectType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CustomColumnVariant), TypeInfoPropertyName = "CustomColumnVariant2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CustomColumn))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.CustomColumnSubtype?>), TypeInfoPropertyName = "AnyOfAclObjectTypeCustomColumnSubtype2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CustomColumnSubtype), TypeInfoPropertyName = "CustomColumnSubtype2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateCustomColumn))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.AclObjectType?, object>), TypeInfoPropertyName = "AllOfAclObjectTypeObject2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.CreateCustomColumnSubtype?>), TypeInfoPropertyName = "AnyOfAclObjectTypeCreateCustomColumnSubtype2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateCustomColumnSubtype), TypeInfoPropertyName = "CreateCustomColumnSubtype2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.CustomColumnVariant?, object>), TypeInfoPropertyName = "AllOfCustomColumnVariantObject2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchCustomColumn))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetCustomColumnObjectType), TypeInfoPropertyName = "GetCustomColumnObjectType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.GetCustomColumnSubtype2?>), TypeInfoPropertyName = "AnyOfAclObjectTypeGetCustomColumnSubtype22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetCustomColumnSubtype2), TypeInfoPropertyName = "GetCustomColumnSubtype22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetCustomColumnResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.CustomColumn>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AclObjectType?), TypeInfoPropertyName = "NullableAclObjectType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CustomColumnVariant?), TypeInfoPropertyName = "NullableCustomColumnVariant2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.CustomColumnSubtype?>?), TypeInfoPropertyName = "NullableAnyOfAclObjectTypeCustomColumnSubtype2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CustomColumnSubtype?), TypeInfoPropertyName = "NullableCustomColumnSubtype2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.AclObjectType?, object>?), TypeInfoPropertyName = "NullableAllOfAclObjectTypeObject2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.CreateCustomColumnSubtype?>?), TypeInfoPropertyName = "NullableAnyOfAclObjectTypeCreateCustomColumnSubtype2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateCustomColumnSubtype?), TypeInfoPropertyName = "NullableCreateCustomColumnSubtype2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.CustomColumnVariant?, object>?), TypeInfoPropertyName = "NullableAllOfCustomColumnVariantObject2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetCustomColumnObjectType?), TypeInfoPropertyName = "NullableGetCustomColumnObjectType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.GetCustomColumnSubtype2?>?), TypeInfoPropertyName = "NullableAnyOfAclObjectTypeGetCustomColumnSubtype22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetCustomColumnSubtype2?), TypeInfoPropertyName = "NullableGetCustomColumnSubtype22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.CustomColumn>))]
-    internal sealed partial class CustomColumnsSourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-    /// <summary>
+{    /// <summary>
     ///
     /// </summary>
     public sealed partial class CustomColumnsSourceGenerationContext : global::System.Text.Json.Serialization.JsonSerializerContext
@@ -95,23 +46,7 @@ namespace Braintrust
         [global::System.ComponentModel.EditorBrowsable(global::System.ComponentModel.EditorBrowsableState.Never)]
         public static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
-            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<double?, bool?>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<double?, bool?>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<double?, bool?>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, bool?>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<object, string>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, bool?>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<global::Braintrust.AclObjectType?, global::Braintrust.CustomColumnSubtype?>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.AclObjectType?, object>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<global::Braintrust.AclObjectType?, global::Braintrust.CreateCustomColumnSubtype?>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.CustomColumnVariant?, object>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<global::Braintrust.AclObjectType?, global::Braintrust.GetCustomColumnSubtype2?>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.CustomColumnVariant?, object>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<global::System.Guid?, global::System.Collections.Generic.IList<global::System.Guid>>());
-            options.Converters.Add(new global::Braintrust.JsonConverters.UnixTimestampJsonConverter());
-            options.Converters.Add(new LazyEnumJsonConverterFactory());
+            global::Braintrust.SourceGenerationContext.AddConverters(options);
         }
 
         private static global::System.Text.Json.JsonSerializerOptions CreateDefaultOptions()
@@ -124,104 +59,6 @@ namespace Braintrust
             AddConverters(options);
 
             return options;
-        }
-
-
-        private sealed class LazyEnumJsonConverterFactory : global::System.Text.Json.Serialization.JsonConverterFactory
-        {
-            public override bool CanConvert(global::System.Type typeToConvert)
-            {
-                return
-                    typeToConvert == typeof(global::Braintrust.AclObjectType)
-
-                    || typeToConvert == typeof(global::Braintrust.AclObjectType?)
-
-                    || typeToConvert == typeof(global::Braintrust.CustomColumnVariant)
-
-                    || typeToConvert == typeof(global::Braintrust.CustomColumnVariant?)
-
-                    || typeToConvert == typeof(global::Braintrust.CustomColumnSubtype)
-
-                    || typeToConvert == typeof(global::Braintrust.CustomColumnSubtype?)
-
-                    || typeToConvert == typeof(global::Braintrust.CreateCustomColumnSubtype)
-
-                    || typeToConvert == typeof(global::Braintrust.CreateCustomColumnSubtype?)
-
-                    || typeToConvert == typeof(global::Braintrust.GetCustomColumnObjectType)
-
-                    || typeToConvert == typeof(global::Braintrust.GetCustomColumnObjectType?)
-
-                    || typeToConvert == typeof(global::Braintrust.GetCustomColumnSubtype2)
-
-                    || typeToConvert == typeof(global::Braintrust.GetCustomColumnSubtype2?);
-            }
-
-            public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
-                global::System.Type typeToConvert,
-                global::System.Text.Json.JsonSerializerOptions options)
-            {
-                if (typeToConvert == typeof(global::Braintrust.AclObjectType))
-                {
-                    return new global::Braintrust.JsonConverters.AclObjectTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Braintrust.AclObjectType?))
-                {
-                    return new global::Braintrust.JsonConverters.AclObjectTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Braintrust.CustomColumnVariant))
-                {
-                    return new global::Braintrust.JsonConverters.CustomColumnVariantJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Braintrust.CustomColumnVariant?))
-                {
-                    return new global::Braintrust.JsonConverters.CustomColumnVariantNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Braintrust.CustomColumnSubtype))
-                {
-                    return new global::Braintrust.JsonConverters.CustomColumnSubtypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Braintrust.CustomColumnSubtype?))
-                {
-                    return new global::Braintrust.JsonConverters.CustomColumnSubtypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Braintrust.CreateCustomColumnSubtype))
-                {
-                    return new global::Braintrust.JsonConverters.CreateCustomColumnSubtypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Braintrust.CreateCustomColumnSubtype?))
-                {
-                    return new global::Braintrust.JsonConverters.CreateCustomColumnSubtypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Braintrust.GetCustomColumnObjectType))
-                {
-                    return new global::Braintrust.JsonConverters.GetCustomColumnObjectTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Braintrust.GetCustomColumnObjectType?))
-                {
-                    return new global::Braintrust.JsonConverters.GetCustomColumnObjectTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Braintrust.GetCustomColumnSubtype2))
-                {
-                    return new global::Braintrust.JsonConverters.GetCustomColumnSubtype2JsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Braintrust.GetCustomColumnSubtype2?))
-                {
-                    return new global::Braintrust.JsonConverters.GetCustomColumnSubtype2NullableJsonConverter();
-                }
-                throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
-            }
         }
 
         private sealed class LazyChunkResolver : global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver
@@ -263,7 +100,7 @@ namespace Braintrust
             {
                 return index switch
                 {
-                    0 => new CustomColumnsSourceGenerationContextChunk0(new global::System.Text.Json.JsonSerializerOptions()),
+                    0 => global::Braintrust.SourceGenerationContext.TypeInfoResolver,
                     _ => throw new global::System.ArgumentOutOfRangeException(nameof(index)),
                 };
             }
