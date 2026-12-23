@@ -25,6 +25,12 @@ namespace Braintrust
         /// <param name="projectAutomationName">
         /// Name of the project_automation to search for
         /// </param>
+        /// <param name="projectName">
+        /// Name of the project to search for
+        /// </param>
+        /// <param name="projectId">
+        /// Project id
+        /// </param>
         /// <param name="orgName">
         /// Filter search results to within a particular organization
         /// </param>
@@ -37,6 +43,8 @@ namespace Braintrust
             global::System.Guid? endingBefore = default,
             global::Braintrust.Ids? ids = default,
             string? projectAutomationName = default,
+            string? projectName = default,
+            global::System.Guid? projectId = default,
             string? orgName = default,
             global::Braintrust.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
@@ -61,6 +69,12 @@ namespace Braintrust
         /// <param name="projectAutomationName">
         /// Name of the project_automation to search for
         /// </param>
+        /// <param name="projectName">
+        /// Name of the project to search for
+        /// </param>
+        /// <param name="projectId">
+        /// Project id
+        /// </param>
         /// <param name="orgName">
         /// Filter search results to within a particular organization
         /// </param>
@@ -73,6 +87,8 @@ namespace Braintrust
             global::System.Guid? endingBefore = default,
             global::Braintrust.Ids? ids = default,
             string? projectAutomationName = default,
+            string? projectName = default,
+            global::System.Guid? projectId = default,
             string? orgName = default,
             global::Braintrust.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);

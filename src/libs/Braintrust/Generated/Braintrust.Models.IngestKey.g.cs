@@ -45,6 +45,18 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("policy")]
+        public global::Braintrust.IngestKeyPolicy? Policy { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("disabled_at")]
+        public global::System.DateTime? DisabledAt { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("preview_name")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required string PreviewName { get; set; }
@@ -70,6 +82,8 @@ namespace Braintrust
         /// <param name="created">
         /// Date of ingest key creation
         /// </param>
+        /// <param name="policy"></param>
+        /// <param name="disabledAt"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -79,13 +93,17 @@ namespace Braintrust
             global::System.Guid orgId,
             global::System.Guid projectId,
             string previewName,
-            global::System.DateTime? created)
+            global::System.DateTime? created,
+            global::Braintrust.IngestKeyPolicy? policy,
+            global::System.DateTime? disabledAt)
         {
             this.Id = id;
             this.Created = created;
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
             this.OrgId = orgId;
             this.ProjectId = projectId;
+            this.Policy = policy;
+            this.DisabledAt = disabledAt;
             this.PreviewName = previewName ?? throw new global::System.ArgumentNullException(nameof(previewName));
         }
 

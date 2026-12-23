@@ -63,6 +63,14 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant4>), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant1AgentVariant4_6a97ac72637679a6")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2>), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant2AgentVariant2_cc0fc477fb66b5d1")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptDataMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions, global::Braintrust.PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers>), TypeInfoPropertyName = "PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers_5dbc7250a4b23b86")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2_b490c40812517d84")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2_753202c837e12c25")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_b858a2e1e22e4f52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_e52b16a70d7def94")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1, global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2>), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2_bc5e2aaaf60d15ef")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_c0b5b6a933612ac2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_65fd3274e7f0a4d0")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_35d2a35b563c99ab")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>?), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3_fe2bfdeb88cc176b")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>?), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_fc3a1edb37a03976")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>?), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_07f3334294c929e4")]
@@ -108,6 +116,14 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant4>?), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant1AgentVariant4_0444a538a43ea203")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2>?), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant2AgentVariant2_2989eaa60862c9af")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptDataMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions, global::Braintrust.PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers>?), TypeInfoPropertyName = "PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers_2c2424cd8ae0cdf5")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2_6b481da62fcfe1c5")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2_b77af77ac6374ee7")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_52310b33d70f412a")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_0a98634486b4f850")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1, global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2>?), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2_328ea740e6b7b5d7")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_e67630f572666b65")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_7015ce2aa40039ca")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_94a08376ac6cd7fd")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3_2a47e77ff3f8c39d")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_a2fac7b3998ea98c")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_cb4ddf2745e425fc")]
@@ -180,6 +196,8 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAutoInvestigateMinSeverity), TypeInfoPropertyName = "ProjectSettingsPatternAutoInvestigateMinSeverity2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.ProjectSettingsPatternSource>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternSource))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.ProjectSettingsPatternCustomContextItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternCustomContextItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.Project))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProject))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProject))]
@@ -275,8 +293,10 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FeedbackExperimentItemSource), TypeInfoPropertyName = "FeedbackExperimentItemSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FeedbackExperimentEventRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.FeedbackExperimentItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ConfidenceInterval))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ScoreSummary))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.MetricSummary))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.ConfidenceInterval, object>), TypeInfoPropertyName = "AllOfConfidenceIntervalObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SummarizeExperimentResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::Braintrust.ScoreSummary>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::Braintrust.MetricSummary>))]
@@ -370,6 +390,8 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionMessageParam>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishCompletion))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishCompletionType), TypeInfoPropertyName = "PromptBlockDataNullishCompletionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishModelRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishModelRequestType), TypeInfoPropertyName = "PromptBlockDataNullishModelRequestType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishDecisions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishDecisionsType), TypeInfoPropertyName = "PromptBlockDataNullishDecisionsType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataNullishDecisionsInputVariant2Item>>), TypeInfoPropertyName = "AnyOfStringIListPromptBlockDataNullishDecisionsInputVariant2Item2")]
@@ -487,28 +509,6 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.RetentionObjectType), TypeInfoPropertyName = "RetentionObjectType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorId), TypeInfoPropertyName = "SavedPreprocessorId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorIdFunction))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorIdFunctionType), TypeInfoPropertyName = "SavedPreprocessorIdFunctionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorIdPreprocessorGlobal))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorIdPreprocessorGlobalType), TypeInfoPropertyName = "SavedPreprocessorIdPreprocessorGlobalType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorIdPreprocessorGlobalFunctionType), TypeInfoPropertyName = "SavedPreprocessorIdPreprocessorGlobalFunctionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfig))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigEventType), TypeInfoPropertyName = "WindowedAutomationConfigEventType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigProductOrigin), TypeInfoPropertyName = "WindowedAutomationConfigProductOrigin2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThreshold))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdCalculation))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdCalculationType), TypeInfoPropertyName = "WindowedAutomationConfigThresholdCalculationType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdCalculationOutput))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdCalculationOutputType), TypeInfoPropertyName = "WindowedAutomationConfigThresholdCalculationOutputType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicy))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicyCondition))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicyConditionType), TypeInfoPropertyName = "WindowedAutomationConfigThresholdPolicyConditionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicyConditionOperator), TypeInfoPropertyName = "WindowedAutomationConfigThresholdPolicyConditionOperator2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicyNoDataBehavior), TypeInfoPropertyName = "WindowedAutomationConfigThresholdPolicyNoDataBehavior2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigWindow))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1, global::Braintrust.WindowedAutomationConfigWindowScheduleVariant2>), TypeInfoPropertyName = "OneOfWindowedAutomationConfigWindowScheduleVariant1WindowedAutomationConfigWindowScheduleVariant22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1Type), TypeInfoPropertyName = "WindowedAutomationConfigWindowScheduleVariant1Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigWindowScheduleVariant2))]
     internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -573,6 +573,14 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant4>), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant1AgentVariant4_6a97ac72637679a6")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2>), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant2AgentVariant2_cc0fc477fb66b5d1")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptDataMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions, global::Braintrust.PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers>), TypeInfoPropertyName = "PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers_5dbc7250a4b23b86")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2_b490c40812517d84")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2_753202c837e12c25")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_b858a2e1e22e4f52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_e52b16a70d7def94")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1, global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2>), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2_bc5e2aaaf60d15ef")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_c0b5b6a933612ac2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_65fd3274e7f0a4d0")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_35d2a35b563c99ab")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>?), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3_fe2bfdeb88cc176b")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>?), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_fc3a1edb37a03976")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>?), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_07f3334294c929e4")]
@@ -618,6 +626,14 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant4>?), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant1AgentVariant4_0444a538a43ea203")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2>?), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant2AgentVariant2_2989eaa60862c9af")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptDataMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions, global::Braintrust.PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers>?), TypeInfoPropertyName = "PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers_2c2424cd8ae0cdf5")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2_6b481da62fcfe1c5")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2_b77af77ac6374ee7")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_52310b33d70f412a")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_0a98634486b4f850")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1, global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2>?), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2_328ea740e6b7b5d7")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_e67630f572666b65")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_7015ce2aa40039ca")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_94a08376ac6cd7fd")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3_2a47e77ff3f8c39d")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_a2fac7b3998ea98c")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_cb4ddf2745e425fc")]
@@ -632,6 +648,28 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant1, global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2_8e00737fe77c26c0")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant1, global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2_68b5dac1604caccb")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.PromptBlockDataDecisionsQuestion, global::Braintrust.OneOf<global::Braintrust.PromptBlockDataDecisionsQuestionVariant1, global::Braintrust.PromptBlockDataDecisionsQuestionVariant2, global::Braintrust.PromptBlockDataDecisionsQuestionVariant3>?>>), TypeInfoPropertyName = "PromptBlockDataDecisionsQuestionVariant3_9ea3f82706abd655")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorIdFunctionType), TypeInfoPropertyName = "SavedPreprocessorIdFunctionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorIdPreprocessorGlobal))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorIdPreprocessorGlobalType), TypeInfoPropertyName = "SavedPreprocessorIdPreprocessorGlobalType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorIdPreprocessorGlobalFunctionType), TypeInfoPropertyName = "SavedPreprocessorIdPreprocessorGlobalFunctionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfig))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigEventType), TypeInfoPropertyName = "WindowedAutomationConfigEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigProductOrigin), TypeInfoPropertyName = "WindowedAutomationConfigProductOrigin2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThreshold))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdCalculation))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdCalculationType), TypeInfoPropertyName = "WindowedAutomationConfigThresholdCalculationType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdCalculationOutput))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdCalculationOutputType), TypeInfoPropertyName = "WindowedAutomationConfigThresholdCalculationOutputType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicy))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicyCondition))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicyConditionType), TypeInfoPropertyName = "WindowedAutomationConfigThresholdPolicyConditionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicyConditionOperator), TypeInfoPropertyName = "WindowedAutomationConfigThresholdPolicyConditionOperator2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicyNoDataBehavior), TypeInfoPropertyName = "WindowedAutomationConfigThresholdPolicyNoDataBehavior2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigWindow))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1, global::Braintrust.WindowedAutomationConfigWindowScheduleVariant2>), TypeInfoPropertyName = "OneOfWindowedAutomationConfigWindowScheduleVariant1WindowedAutomationConfigWindowScheduleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1Type), TypeInfoPropertyName = "WindowedAutomationConfigWindowScheduleVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigWindowScheduleVariant2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigWindowScheduleVariant2Type), TypeInfoPropertyName = "WindowedAutomationConfigWindowScheduleVariant2Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigLoop))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigLoopDigest))]
@@ -869,6 +907,8 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataChatType), TypeInfoPropertyName = "PromptBlockDataChatType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataCompletion))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataCompletionType), TypeInfoPropertyName = "PromptBlockDataCompletionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataModelRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataModelRequestType), TypeInfoPropertyName = "PromptBlockDataModelRequestType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataDecisions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataDecisionsType), TypeInfoPropertyName = "PromptBlockDataDecisionsType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataDecisionsInputVariant2Item>>), TypeInfoPropertyName = "AnyOfStringIListPromptBlockDataDecisionsInputVariant2Item2")]
@@ -979,46 +1019,6 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant1Type), TypeInfoPropertyName = "FunctionDataConversationConfigVariant1AgentVariant1Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant2Type), TypeInfoPropertyName = "FunctionDataConversationConfigVariant1AgentVariant2Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant2Authentication), TypeInfoPropertyName = "FunctionDataConversationConfigVariant1AgentVariant2Authentication2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant3))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant3Type), TypeInfoPropertyName = "FunctionDataConversationConfigVariant1AgentVariant3Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant4))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant4Type), TypeInfoPropertyName = "FunctionDataConversationConfigVariant1AgentVariant4Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2Initiator), TypeInfoPropertyName = "FunctionDataConversationConfigVariant2Initiator2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2Modality), TypeInfoPropertyName = "FunctionDataConversationConfigVariant2Modality2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant1, global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2>), TypeInfoPropertyName = "OneOfFunctionDataConversationConfigVariant2AgentVariant1FunctionDataConversationConfigVariant2AgentVariant22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant1Type), TypeInfoPropertyName = "FunctionDataConversationConfigVariant2AgentVariant1Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2Type), TypeInfoPropertyName = "FunctionDataConversationConfigVariant2AgentVariant2Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2Permissions), TypeInfoPropertyName = "FunctionDataConversationConfigVariant2AgentVariant2Permissions2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.Function))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionLogId), TypeInfoPropertyName = "FunctionLogId2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionOrigin))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionFunctionSchema))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateFunction))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateFunctionOrigin))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateFunctionFunctionSchema))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullish), TypeInfoPropertyName = "FunctionDataNullish2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishPrompt))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishPromptType), TypeInfoPropertyName = "FunctionDataNullishPromptType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCode))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCodeType), TypeInfoPropertyName = "FunctionDataNullishCodeType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.AllOf<global::Braintrust.FunctionDataNullishCodeData, global::Braintrust.CodeBundle>?, global::Braintrust.FunctionDataNullishCodeData2>), TypeInfoPropertyName = "AnyOfAllOfFunctionDataNullishCodeDataCodeBundleFunctionDataNullishCodeData22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.FunctionDataNullishCodeData, global::Braintrust.CodeBundle>), TypeInfoPropertyName = "AllOfFunctionDataNullishCodeDataCodeBundle2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCodeData))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCodeDataType), TypeInfoPropertyName = "FunctionDataNullishCodeDataType2_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCodeData2))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCodeDataType2), TypeInfoPropertyName = "FunctionDataNullishCodeDataType22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCodeDataRuntimeContext))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCodeDataRuntimeContextRuntime), TypeInfoPropertyName = "FunctionDataNullishCodeDataRuntimeContextRuntime2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishRemoteEval))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishRemoteEvalType), TypeInfoPropertyName = "FunctionDataNullishRemoteEvalType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishGlobal))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishGlobalType), TypeInfoPropertyName = "FunctionDataNullishGlobalType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishParameters))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishParametersType), TypeInfoPropertyName = "FunctionDataNullishParametersType2")]
     internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -1083,6 +1083,14 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant4>), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant1AgentVariant4_6a97ac72637679a6")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2>), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant2AgentVariant2_cc0fc477fb66b5d1")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptDataMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions, global::Braintrust.PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers>), TypeInfoPropertyName = "PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers_5dbc7250a4b23b86")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2_b490c40812517d84")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2_753202c837e12c25")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_b858a2e1e22e4f52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_e52b16a70d7def94")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1, global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2>), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2_bc5e2aaaf60d15ef")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_c0b5b6a933612ac2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_65fd3274e7f0a4d0")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_35d2a35b563c99ab")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>?), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3_fe2bfdeb88cc176b")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>?), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_fc3a1edb37a03976")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>?), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_07f3334294c929e4")]
@@ -1128,6 +1136,14 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant4>?), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant1AgentVariant4_0444a538a43ea203")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2>?), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant2AgentVariant2_2989eaa60862c9af")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptDataMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions, global::Braintrust.PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers>?), TypeInfoPropertyName = "PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers_2c2424cd8ae0cdf5")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2_6b481da62fcfe1c5")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2_b77af77ac6374ee7")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_52310b33d70f412a")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_0a98634486b4f850")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1, global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2>?), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2_328ea740e6b7b5d7")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_e67630f572666b65")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_7015ce2aa40039ca")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_94a08376ac6cd7fd")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3_2a47e77ff3f8c39d")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_a2fac7b3998ea98c")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_cb4ddf2745e425fc")]
@@ -1142,6 +1158,46 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant1, global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2_8e00737fe77c26c0")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant1, global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2_68b5dac1604caccb")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.PromptBlockDataDecisionsQuestion, global::Braintrust.OneOf<global::Braintrust.PromptBlockDataDecisionsQuestionVariant1, global::Braintrust.PromptBlockDataDecisionsQuestionVariant2, global::Braintrust.PromptBlockDataDecisionsQuestionVariant3>?>>), TypeInfoPropertyName = "PromptBlockDataDecisionsQuestionVariant3_9ea3f82706abd655")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant2Authentication), TypeInfoPropertyName = "FunctionDataConversationConfigVariant1AgentVariant2Authentication2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant3Type), TypeInfoPropertyName = "FunctionDataConversationConfigVariant1AgentVariant3Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant4))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant4Type), TypeInfoPropertyName = "FunctionDataConversationConfigVariant1AgentVariant4Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2Initiator), TypeInfoPropertyName = "FunctionDataConversationConfigVariant2Initiator2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2Modality), TypeInfoPropertyName = "FunctionDataConversationConfigVariant2Modality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant1, global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2>), TypeInfoPropertyName = "OneOfFunctionDataConversationConfigVariant2AgentVariant1FunctionDataConversationConfigVariant2AgentVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant1Type), TypeInfoPropertyName = "FunctionDataConversationConfigVariant2AgentVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2Type), TypeInfoPropertyName = "FunctionDataConversationConfigVariant2AgentVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataConversationConfigVariant2AgentVariant2Permissions), TypeInfoPropertyName = "FunctionDataConversationConfigVariant2AgentVariant2Permissions2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.Function))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionLogId), TypeInfoPropertyName = "FunctionLogId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionOrigin))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionFunctionSchema))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateFunction))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateFunctionOrigin))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateFunctionFunctionSchema))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullish), TypeInfoPropertyName = "FunctionDataNullish2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishPrompt))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishPromptType), TypeInfoPropertyName = "FunctionDataNullishPromptType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCode))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCodeType), TypeInfoPropertyName = "FunctionDataNullishCodeType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.AllOf<global::Braintrust.FunctionDataNullishCodeData, global::Braintrust.CodeBundle>?, global::Braintrust.FunctionDataNullishCodeData2>), TypeInfoPropertyName = "AnyOfAllOfFunctionDataNullishCodeDataCodeBundleFunctionDataNullishCodeData22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.FunctionDataNullishCodeData, global::Braintrust.CodeBundle>), TypeInfoPropertyName = "AllOfFunctionDataNullishCodeDataCodeBundle2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCodeData))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCodeDataType), TypeInfoPropertyName = "FunctionDataNullishCodeDataType2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCodeData2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCodeDataType2), TypeInfoPropertyName = "FunctionDataNullishCodeDataType22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCodeDataRuntimeContext))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishCodeDataRuntimeContextRuntime), TypeInfoPropertyName = "FunctionDataNullishCodeDataRuntimeContextRuntime2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishRemoteEval))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishRemoteEvalType), TypeInfoPropertyName = "FunctionDataNullishRemoteEvalType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishGlobal))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishGlobalType), TypeInfoPropertyName = "FunctionDataNullishGlobalType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishParameters))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishParametersType), TypeInfoPropertyName = "FunctionDataNullishParametersType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishParametersSchema))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishParametersSchemaType), TypeInfoPropertyName = "FunctionDataNullishParametersSchemaType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionDataNullishConversation))]
@@ -1246,6 +1302,14 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateDatasetSnapshot))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchDatasetSnapshot))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.IngestKey))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.IngestKeyPolicy))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.IngestKeyPolicyRequestRate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(long))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.IngestKeyPolicyRequestRateUnit), TypeInfoPropertyName = "IngestKeyPolicyRequestRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.IngestKeyPolicyByteRate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.IngestKeyPolicyByteRateUnit), TypeInfoPropertyName = "IngestKeyPolicyByteRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.IngestKeyPolicyRowRate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.IngestKeyPolicyRowRateUnit), TypeInfoPropertyName = "IngestKeyPolicyRowRateUnit2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CustomColumnVariant), TypeInfoPropertyName = "CustomColumnVariant2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CustomColumn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.CustomColumnSubtype?>), TypeInfoPropertyName = "AnyOfAclObjectTypeCustomColumnSubtype2")]
@@ -1259,6 +1323,18 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.Environment))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateEnvironment))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchEnvironment))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelSummary))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelList))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.ModelSummary>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.Model), TypeInfoPropertyName = "Model2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelVariant2Ui))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.ModelVariant2UiInputItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelVariant2UiInputItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelVariant2UiInputItemComponent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.ModelVariant2UiParam>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelVariant2UiParam))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelVariant2UiParamComponent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CrossObjectInsertResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::Braintrust.InsertEventsResponse>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CrossObjectInsertRequest))]
@@ -1319,6 +1395,63 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutEnvVarRequestSecretCategory), TypeInfoPropertyName = "PutEnvVarRequestSecretCategory2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchEnvVarIdRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateIngestKeyRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateIngestKeyRequestPolicy))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateIngestKeyRequestPolicyRequestRate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateIngestKeyRequestPolicyRequestRateUnit), TypeInfoPropertyName = "CreateIngestKeyRequestPolicyRequestRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateIngestKeyRequestPolicyByteRate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateIngestKeyRequestPolicyByteRateUnit), TypeInfoPropertyName = "CreateIngestKeyRequestPolicyByteRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateIngestKeyRequestPolicyRowRate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateIngestKeyRequestPolicyRowRateUnit), TypeInfoPropertyName = "CreateIngestKeyRequestPolicyRowRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyRequestPolicy))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyRequestPolicyRequestRate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyRequestPolicyRequestRateUnit), TypeInfoPropertyName = "UpdateIngestKeyRequestPolicyRequestRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyRequestPolicyByteRate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyRequestPolicyByteRateUnit), TypeInfoPropertyName = "UpdateIngestKeyRequestPolicyByteRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyRequestPolicyRowRate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyRequestPolicyRowRateUnit), TypeInfoPropertyName = "UpdateIngestKeyRequestPolicyRowRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestScopeObjectType), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRestrictObjectType), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRestrictObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2>), TypeInfoPropertyName = "OneOfPutProtectedFieldPolicyRequestRuleVariant1PutProtectedFieldPolicyRequestRuleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::Braintrust.AnyOf<string, int?>>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AnyOf<string, int?>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, int?>), TypeInfoPropertyName = "AnyOfStringInt322")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1Stage), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant1Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1Action), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant1Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1Type), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2Type), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2Stage), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant2Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2Action), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant2Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestScopeObjectType), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRestrictObjectType), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRestrictObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1, global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2>), TypeInfoPropertyName = "OneOfCreateProtectedFieldRuleRequestRuleVariant1CreateProtectedFieldRuleRequestRuleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1Stage), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant1Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1Action), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant1Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1Type), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2Type), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2Stage), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant2Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2Action), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant2Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleRequestScopeObjectType), TypeInfoPropertyName = "PatchProtectedFieldRuleRequestScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleRequestRestrictObjectType), TypeInfoPropertyName = "PatchProtectedFieldRuleRequestRestrictObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleRequestStage), TypeInfoPropertyName = "PatchProtectedFieldRuleRequestStage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleRequestAction), TypeInfoPropertyName = "PatchProtectedFieldRuleRequestAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant1, global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant2>), TypeInfoPropertyName = "OneOfPatchProtectedFieldRuleRequestEntityOperatorsVariant1PatchProtectedFieldRuleRequestEntityOperatorsVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant1Type), TypeInfoPropertyName = "PatchProtectedFieldRuleRequestEntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant2Type), TypeInfoPropertyName = "PatchProtectedFieldRuleRequestEntityOperatorsVariant2Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProxycredentialsRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProxycredentialsRequestLogging))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectScoreType?, global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>>>), TypeInfoPropertyName = "AnyOfProjectScoreTypeIListAllOfProjectScoreTypeObject2")]
@@ -1327,6 +1460,12 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetCustomColumnObjectType), TypeInfoPropertyName = "GetCustomColumnObjectType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.GetCustomColumnSubtype2?>), TypeInfoPropertyName = "AnyOfAclObjectTypeGetCustomColumnSubtype22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetCustomColumnSubtype2), TypeInfoPropertyName = "GetCustomColumnSubtype22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyScopeObjectType), TypeInfoPropertyName = "GetProtectedFieldPolicyScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyRestrictObjectType), TypeInfoPropertyName = "GetProtectedFieldPolicyRestrictObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyRestrictObjectType), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyRestrictObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyStage), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyStage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleScopeObjectType), TypeInfoPropertyName = "DeleteProtectedFieldRuleScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleRestrictObjectType), TypeInfoPropertyName = "DeleteProtectedFieldRuleRestrictObjectType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::System.Guid?, global::System.Collections.Generic.IList<global::System.Guid>>), TypeInfoPropertyName = "AnyOfGuidIListGuid2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProjectResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.Project>))]
@@ -1378,157 +1517,18 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.IngestKey, global::Braintrust.ListIngestKeysResponseObject>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.IngestKey, global::Braintrust.ListIngestKeysResponseObject>), TypeInfoPropertyName = "AllOfIngestKeyListIngestKeysResponseObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ListIngestKeysResponseObject))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetCustomColumnResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.CustomColumn>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ListEnvironmentsResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.Environment>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProxycredentialsResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<double?, bool?>?), TypeInfoPropertyName = "NullableAnyOfDoubleBoolean2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ScoreResult?), TypeInfoPropertyName = "NullableScoreResult2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.Ids?), TypeInfoPropertyName = "NullableIds2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewType?), TypeInfoPropertyName = "NullableViewType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UserGivenName?), TypeInfoPropertyName = "NullableUserGivenName2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UserFamilyName?), TypeInfoPropertyName = "NullableUserFamilyName2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UserEmail?), TypeInfoPropertyName = "NullableUserEmail2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AclObjectType?), TypeInfoPropertyName = "NullableAclObjectType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AclListOrgObjectType?), TypeInfoPropertyName = "NullableAclListOrgObjectType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AclListPermission?), TypeInfoPropertyName = "NullableAclListPermission2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AclListRestrictObjectType?), TypeInfoPropertyName = "NullableAclListRestrictObjectType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectScoreType?), TypeInfoPropertyName = "NullableProjectScoreType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AISecretType?), TypeInfoPropertyName = "NullableAISecretType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.EnvVarObjectType?), TypeInfoPropertyName = "NullableEnvVarObjectType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.EnvVarSecretCategory?), TypeInfoPropertyName = "NullableEnvVarSecretCategory2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionTypeEnum?), TypeInfoPropertyName = "NullableFunctionTypeEnum2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.NullableSavedFunctionId?), TypeInfoPropertyName = "NullableNullableSavedFunctionId2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.NullableSavedFunctionIdFunctionType?), TypeInfoPropertyName = "NullableNullableSavedFunctionIdFunctionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.NullableSavedFunctionIdGlobalType?), TypeInfoPropertyName = "NullableNullableSavedFunctionIdGlobalType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant1?, global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant2?>?), TypeInfoPropertyName = "NullableAnyOfProjectSettingsSpanFieldOrderItemLayoutVariant1ProjectSettingsSpanFieldOrderItemLayoutVariant22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant1?), TypeInfoPropertyName = "NullableProjectSettingsSpanFieldOrderItemLayoutVariant12")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant2?), TypeInfoPropertyName = "NullableProjectSettingsSpanFieldOrderItemLayoutVariant22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1Type?), TypeInfoPropertyName = "NullableProjectSettingsPatternAlertDestinationVariant1Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2Type?), TypeInfoPropertyName = "NullableProjectSettingsPatternAlertDestinationVariant2Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3Type?), TypeInfoPropertyName = "NullableProjectSettingsPatternAlertDestinationVariant3Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3Severity?), TypeInfoPropertyName = "NullableProjectSettingsPatternAlertDestinationVariant3Severity2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertMinSeverity?), TypeInfoPropertyName = "NullableProjectSettingsPatternAlertMinSeverity2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAutoInvestigateMinSeverity?), TypeInfoPropertyName = "NullableProjectSettingsPatternAutoInvestigateMinSeverity2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant1?, global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant2?>?), TypeInfoPropertyName = "NullableAnyOfPatchProjectSettingsSpanFieldOrderItemLayoutVariant1PatchProjectSettingsSpanFieldOrderItemLayoutVariant22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant1?), TypeInfoPropertyName = "NullablePatchProjectSettingsSpanFieldOrderItemLayoutVariant12")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant2?), TypeInfoPropertyName = "NullablePatchProjectSettingsSpanFieldOrderItemLayoutVariant22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<string>>?), TypeInfoPropertyName = "NullableAnyOfStringIListString2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1Type?), TypeInfoPropertyName = "NullablePatchProjectSettingsPatternAlertDestinationVariant1Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2Type?), TypeInfoPropertyName = "NullablePatchProjectSettingsPatternAlertDestinationVariant2Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Type?), TypeInfoPropertyName = "NullablePatchProjectSettingsPatternAlertDestinationVariant3Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Severity?), TypeInfoPropertyName = "NullablePatchProjectSettingsPatternAlertDestinationVariant3Severity2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertMinSeverity?), TypeInfoPropertyName = "NullablePatchProjectSettingsPatternAlertMinSeverity2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectPatternAutoInvestigateMinSeverity?), TypeInfoPropertyName = "NullablePatchProjectPatternAutoInvestigateMinSeverity2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SpanType?), TypeInfoPropertyName = "NullableSpanType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SpanAttributesPurpose?), TypeInfoPropertyName = "NullableSpanAttributesPurpose2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SpanAttributesLogLevel?), TypeInfoPropertyName = "NullableSpanAttributesLogLevel2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ObjectReferenceNullishObjectType?), TypeInfoPropertyName = "NullableObjectReferenceNullishObjectType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectLogsEventLogId?), TypeInfoPropertyName = "NullableProjectLogsEventLogId2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FeedbackResponseSchemaStatus?), TypeInfoPropertyName = "NullableFeedbackResponseSchemaStatus2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FeedbackProjectLogsItemSource?), TypeInfoPropertyName = "NullableFeedbackProjectLogsItemSource2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FeedbackExperimentItemSource?), TypeInfoPropertyName = "NullableFeedbackExperimentItemSource2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FeedbackDatasetItemSource?), TypeInfoPropertyName = "NullableFeedbackDatasetItemSource2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartTextType?), TypeInfoPropertyName = "NullableChatCompletionContentPartTextType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartTextCacheControlType?), TypeInfoPropertyName = "NullableChatCompletionContentPartTextCacheControlType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartTextCacheControlTtl?), TypeInfoPropertyName = "NullableChatCompletionContentPartTextCacheControlTtl2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartTextWithTitleType?), TypeInfoPropertyName = "NullableChatCompletionContentPartTextWithTitleType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartTextWithTitleCacheControlType?), TypeInfoPropertyName = "NullableChatCompletionContentPartTextWithTitleCacheControlType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartTextWithTitleCacheControlTtl?), TypeInfoPropertyName = "NullableChatCompletionContentPartTextWithTitleCacheControlTtl2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailAuto?), TypeInfoPropertyName = "NullableChatCompletionContentPartImageWithTitleImageUrlDetailAuto2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailLow?), TypeInfoPropertyName = "NullableChatCompletionContentPartImageWithTitleImageUrlDetailLow2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailHigh?), TypeInfoPropertyName = "NullableChatCompletionContentPartImageWithTitleImageUrlDetailHigh2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartImageWithTitleType?), TypeInfoPropertyName = "NullableChatCompletionContentPartImageWithTitleType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartImageWithTitleCacheControlType?), TypeInfoPropertyName = "NullableChatCompletionContentPartImageWithTitleCacheControlType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartImageWithTitleCacheControlTtl?), TypeInfoPropertyName = "NullableChatCompletionContentPartImageWithTitleCacheControlTtl2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartInputAudioWithTitleInputAudioFormat?), TypeInfoPropertyName = "NullableChatCompletionContentPartInputAudioWithTitleInputAudioFormat2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartInputAudioWithTitleType?), TypeInfoPropertyName = "NullableChatCompletionContentPartInputAudioWithTitleType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartInputAudioWithTitleCacheControlType?), TypeInfoPropertyName = "NullableChatCompletionContentPartInputAudioWithTitleCacheControlType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartInputAudioWithTitleCacheControlTtl?), TypeInfoPropertyName = "NullableChatCompletionContentPartInputAudioWithTitleCacheControlTtl2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartFileWithTitleType?), TypeInfoPropertyName = "NullableChatCompletionContentPartFileWithTitleType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartFileWithTitleCacheControlType?), TypeInfoPropertyName = "NullableChatCompletionContentPartFileWithTitleCacheControlType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartFileWithTitleCacheControlTtl?), TypeInfoPropertyName = "NullableChatCompletionContentPartFileWithTitleCacheControlTtl2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPart?), TypeInfoPropertyName = "NullableChatCompletionContentPart2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageToolCallType?), TypeInfoPropertyName = "NullableChatCompletionMessageToolCallType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParam?), TypeInfoPropertyName = "NullableChatCompletionMessageParam2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionContentPartText>>?), TypeInfoPropertyName = "NullableAnyOfStringIListChatCompletionContentPartText2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParamSystemRole?), TypeInfoPropertyName = "NullableChatCompletionMessageParamSystemRole2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionContentPart>>?), TypeInfoPropertyName = "NullableAnyOfStringIListChatCompletionContentPart2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParamUserRole?), TypeInfoPropertyName = "NullableChatCompletionMessageParamUserRole2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParamAssistantRole?), TypeInfoPropertyName = "NullableChatCompletionMessageParamAssistantRole2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParamToolRole?), TypeInfoPropertyName = "NullableChatCompletionMessageParamToolRole2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParamFunctionRole?), TypeInfoPropertyName = "NullableChatCompletionMessageParamFunctionRole2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParamDeveloperRole?), TypeInfoPropertyName = "NullableChatCompletionMessageParamDeveloperRole2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParamFallbackRole?), TypeInfoPropertyName = "NullableChatCompletionMessageParamFallbackRole2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullish?), TypeInfoPropertyName = "NullablePromptBlockDataNullish2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishChatType?), TypeInfoPropertyName = "NullablePromptBlockDataNullishChatType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishCompletionType?), TypeInfoPropertyName = "NullablePromptBlockDataNullishCompletionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishDecisionsType?), TypeInfoPropertyName = "NullablePromptBlockDataNullishDecisionsType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataNullishDecisionsInputVariant2Item>>?), TypeInfoPropertyName = "NullableAnyOfStringIListPromptBlockDataNullishDecisionsInputVariant2Item2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishDecisionsInputVariant2ItemRole?), TypeInfoPropertyName = "NullablePromptBlockDataNullishDecisionsInputVariant2ItemRole2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant1Type?), TypeInfoPropertyName = "NullablePromptBlockDataNullishDecisionsQuestionVariant1Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2Type?), TypeInfoPropertyName = "NullablePromptBlockDataNullishDecisionsQuestionVariant2Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, bool?>?), TypeInfoPropertyName = "NullableAnyOfStringBoolean2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3Type?), TypeInfoPropertyName = "NullablePromptBlockDataNullishDecisionsQuestionVariant3Type2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<object, string>?), TypeInfoPropertyName = "NullableAnyOfObjectString2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ResponseFormatNullish?), TypeInfoPropertyName = "NullableResponseFormatNullish2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ResponseFormatNullishJsonObjectType?), TypeInfoPropertyName = "NullableResponseFormatNullishJsonObjectType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ResponseFormatNullishJsonSchemaType?), TypeInfoPropertyName = "NullableResponseFormatNullishJsonSchemaType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ResponseFormatNullishTextType?), TypeInfoPropertyName = "NullableResponseFormatNullishTextType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParams?), TypeInfoPropertyName = "NullableModelParams2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsReasoningMode?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsReasoningMode2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceAuto?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsToolChoiceAuto2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceNone?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsToolChoiceNone2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceRequired?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsToolChoiceRequired2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceFunctionType?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsToolChoiceFunctionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallAuto?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsFunctionCallAuto2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallNone?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsFunctionCallNone2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsReasoningEffort?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsReasoningEffort2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsVerbosity?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsVerbosity2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsAnthropicModelParamsReasoningMode?), TypeInfoPropertyName = "NullableModelParamsAnthropicModelParamsReasoningMode2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsGoogleModelParamsReasoningMode?), TypeInfoPropertyName = "NullableModelParamsGoogleModelParamsReasoningMode2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsWindowAIModelParamsReasoningMode?), TypeInfoPropertyName = "NullableModelParamsWindowAIModelParamsReasoningMode2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsJsCompletionParamsReasoningMode?), TypeInfoPropertyName = "NullableModelParamsJsCompletionParamsReasoningMode2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptParserNullishType?), TypeInfoPropertyName = "NullablePromptParserNullishType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PreprocessorId?), TypeInfoPropertyName = "NullablePreprocessorId2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PreprocessorIdFunctionType?), TypeInfoPropertyName = "NullablePreprocessorIdFunctionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PreprocessorIdPreprocessorGlobalType?), TypeInfoPropertyName = "NullablePreprocessorIdPreprocessorGlobalType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PreprocessorIdPreprocessorGlobalFunctionType?), TypeInfoPropertyName = "NullablePreprocessorIdPreprocessorGlobalFunctionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PreprocessorIdPreprocessorInlineType?), TypeInfoPropertyName = "NullablePreprocessorIdPreprocessorInlineType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.PromptDataNullishToolFunctionVariant2Function, global::Braintrust.PromptDataNullishToolFunctionVariant2Global>?), TypeInfoPropertyName = "NullableAnyOfPromptDataNullishToolFunctionVariant2FunctionPromptDataNullishToolFunctionVariant2Global2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptDataNullishToolFunctionVariant2FunctionType?), TypeInfoPropertyName = "NullablePromptDataNullishToolFunctionVariant2FunctionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptDataNullishToolFunctionVariant2GlobalType?), TypeInfoPropertyName = "NullablePromptDataNullishToolFunctionVariant2GlobalType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptDataNullishTemplateFormat?), TypeInfoPropertyName = "NullablePromptDataNullishTemplateFormat2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptDataNullishMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitionsType?), TypeInfoPropertyName = "NullablePromptDataNullishMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitionsType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptDataNullishMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServersType?), TypeInfoPropertyName = "NullablePromptDataNullishMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServersType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionTypeEnumNullish?), TypeInfoPropertyName = "NullableFunctionTypeEnumNullish2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptLogId?), TypeInfoPropertyName = "NullablePromptLogId2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.Permission?), TypeInfoPropertyName = "NullablePermission2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AutomationStatus?), TypeInfoPropertyName = "NullableAutomationStatus2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SpanScopeType?), TypeInfoPropertyName = "NullableSpanScopeType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.TraceScopeType?), TypeInfoPropertyName = "NullableTraceScopeType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GroupScopeType?), TypeInfoPropertyName = "NullableGroupScopeType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GroupScopePlacement?), TypeInfoPropertyName = "NullableGroupScopePlacement2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.RetentionObjectType?), TypeInfoPropertyName = "NullableRetentionObjectType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorId?), TypeInfoPropertyName = "NullableSavedPreprocessorId2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorIdFunctionType?), TypeInfoPropertyName = "NullableSavedPreprocessorIdFunctionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorIdPreprocessorGlobalType?), TypeInfoPropertyName = "NullableSavedPreprocessorIdPreprocessorGlobalType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorIdPreprocessorGlobalFunctionType?), TypeInfoPropertyName = "NullableSavedPreprocessorIdPreprocessorGlobalFunctionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigEventType?), TypeInfoPropertyName = "NullableWindowedAutomationConfigEventType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigProductOrigin?), TypeInfoPropertyName = "NullableWindowedAutomationConfigProductOrigin2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdCalculationType?), TypeInfoPropertyName = "NullableWindowedAutomationConfigThresholdCalculationType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdCalculationOutputType?), TypeInfoPropertyName = "NullableWindowedAutomationConfigThresholdCalculationOutputType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicyConditionType?), TypeInfoPropertyName = "NullableWindowedAutomationConfigThresholdPolicyConditionType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicyConditionOperator?), TypeInfoPropertyName = "NullableWindowedAutomationConfigThresholdPolicyConditionOperator2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicyNoDataBehavior?), TypeInfoPropertyName = "NullableWindowedAutomationConfigThresholdPolicyNoDataBehavior2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1, global::Braintrust.WindowedAutomationConfigWindowScheduleVariant2>?), TypeInfoPropertyName = "NullableOneOfWindowedAutomationConfigWindowScheduleVariant1WindowedAutomationConfigWindowScheduleVariant22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1Type?), TypeInfoPropertyName = "NullableWindowedAutomationConfigWindowScheduleVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyResponsePolicy))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyResponsePolicyRequestRate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyResponsePolicyRequestRateUnit), TypeInfoPropertyName = "UpdateIngestKeyResponsePolicyRequestRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyResponsePolicyByteRate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyResponsePolicyByteRateUnit), TypeInfoPropertyName = "UpdateIngestKeyResponsePolicyByteRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyResponsePolicyRowRate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyResponsePolicyRowRateUnit), TypeInfoPropertyName = "UpdateIngestKeyResponsePolicyRowRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteIngestKeyResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteIngestKeyResponsePolicy))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteIngestKeyResponsePolicyRequestRate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteIngestKeyResponsePolicyRequestRateUnit), TypeInfoPropertyName = "DeleteIngestKeyResponsePolicyRequestRateUnit2")]
     internal sealed partial class SourceGenerationContextChunk2 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -1593,6 +1593,14 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant4>), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant1AgentVariant4_6a97ac72637679a6")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2>), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant2AgentVariant2_cc0fc477fb66b5d1")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptDataMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions, global::Braintrust.PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers>), TypeInfoPropertyName = "PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers_5dbc7250a4b23b86")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2_b490c40812517d84")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2_753202c837e12c25")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_b858a2e1e22e4f52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_e52b16a70d7def94")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1, global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2>), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2_bc5e2aaaf60d15ef")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_c0b5b6a933612ac2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_65fd3274e7f0a4d0")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_35d2a35b563c99ab")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>?), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3_fe2bfdeb88cc176b")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>?), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_fc3a1edb37a03976")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>?), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_07f3334294c929e4")]
@@ -1638,6 +1646,14 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant4>?), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant1AgentVariant4_0444a538a43ea203")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2>?), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant2AgentVariant2_2989eaa60862c9af")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptDataMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions, global::Braintrust.PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers>?), TypeInfoPropertyName = "PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers_2c2424cd8ae0cdf5")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2_6b481da62fcfe1c5")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2_b77af77ac6374ee7")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_52310b33d70f412a")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_0a98634486b4f850")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1, global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2>?), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2_328ea740e6b7b5d7")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_e67630f572666b65")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_7015ce2aa40039ca")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_94a08376ac6cd7fd")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3_2a47e77ff3f8c39d")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_a2fac7b3998ea98c")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_cb4ddf2745e425fc")]
@@ -1652,6 +1668,243 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant1, global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2_8e00737fe77c26c0")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant1, global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2_68b5dac1604caccb")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.PromptBlockDataDecisionsQuestion, global::Braintrust.OneOf<global::Braintrust.PromptBlockDataDecisionsQuestionVariant1, global::Braintrust.PromptBlockDataDecisionsQuestionVariant2, global::Braintrust.PromptBlockDataDecisionsQuestionVariant3>?>>), TypeInfoPropertyName = "PromptBlockDataDecisionsQuestionVariant3_9ea3f82706abd655")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteIngestKeyResponsePolicyByteRate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteIngestKeyResponsePolicyByteRateUnit), TypeInfoPropertyName = "DeleteIngestKeyResponsePolicyByteRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteIngestKeyResponsePolicyRowRate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteIngestKeyResponsePolicyRowRateUnit), TypeInfoPropertyName = "DeleteIngestKeyResponsePolicyRowRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetCustomColumnResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.CustomColumn>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseScopeObjectType), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.AclObjectType?, string>), TypeInfoPropertyName = "AllOfAclObjectTypeString2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.OneOf<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2>), TypeInfoPropertyName = "OneOfGetProtectedFieldPolicyResponseRuleVariant1GetProtectedFieldPolicyResponseRuleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1Stage), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant1Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1Action), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant1Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2Stage), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant2Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2Action), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant2Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseScopeObjectType), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2>), TypeInfoPropertyName = "OneOfPutProtectedFieldPolicyResponseRuleVariant1PutProtectedFieldPolicyResponseRuleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1Stage), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant1Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1Action), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant1Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2Stage), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant2Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2Action), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant2Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRule>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRule))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleScopeObjectType), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyResponseRuleScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleAction), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyResponseRuleAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1Type), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2Type), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseScopeObjectType), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2>), TypeInfoPropertyName = "OneOfCreateProtectedFieldRuleResponseRuleVariant1CreateProtectedFieldRuleResponseRuleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1Stage), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant1Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1Action), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant1Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2Stage), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant2Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2Action), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant2Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseScopeObjectType), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2>), TypeInfoPropertyName = "OneOfPatchProtectedFieldRuleResponseRuleVariant1PatchProtectedFieldRuleResponseRuleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1Stage), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant1Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1Action), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant1Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2Stage), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant2Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2Action), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant2Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseScopeObjectType), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.OneOf<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2>), TypeInfoPropertyName = "OneOfDeleteProtectedFieldRuleResponseRuleVariant1DeleteProtectedFieldRuleResponseRuleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1Stage), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant1Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1Action), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant1Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2Stage), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant2Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2Action), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant2Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ListEnvironmentsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.Environment>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProxycredentialsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<double?, bool?>?), TypeInfoPropertyName = "NullableAnyOfDoubleBoolean2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ScoreResult?), TypeInfoPropertyName = "NullableScoreResult2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.Ids?), TypeInfoPropertyName = "NullableIds2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ViewType?), TypeInfoPropertyName = "NullableViewType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UserGivenName?), TypeInfoPropertyName = "NullableUserGivenName2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UserFamilyName?), TypeInfoPropertyName = "NullableUserFamilyName2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UserEmail?), TypeInfoPropertyName = "NullableUserEmail2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AclObjectType?), TypeInfoPropertyName = "NullableAclObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AclListOrgObjectType?), TypeInfoPropertyName = "NullableAclListOrgObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AclListPermission?), TypeInfoPropertyName = "NullableAclListPermission2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AclListRestrictObjectType?), TypeInfoPropertyName = "NullableAclListRestrictObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectScoreType?), TypeInfoPropertyName = "NullableProjectScoreType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AISecretType?), TypeInfoPropertyName = "NullableAISecretType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.EnvVarObjectType?), TypeInfoPropertyName = "NullableEnvVarObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.EnvVarSecretCategory?), TypeInfoPropertyName = "NullableEnvVarSecretCategory2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionTypeEnum?), TypeInfoPropertyName = "NullableFunctionTypeEnum2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.NullableSavedFunctionId?), TypeInfoPropertyName = "NullableNullableSavedFunctionId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.NullableSavedFunctionIdFunctionType?), TypeInfoPropertyName = "NullableNullableSavedFunctionIdFunctionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.NullableSavedFunctionIdGlobalType?), TypeInfoPropertyName = "NullableNullableSavedFunctionIdGlobalType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant1?, global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant2?>?), TypeInfoPropertyName = "NullableAnyOfProjectSettingsSpanFieldOrderItemLayoutVariant1ProjectSettingsSpanFieldOrderItemLayoutVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant1?), TypeInfoPropertyName = "NullableProjectSettingsSpanFieldOrderItemLayoutVariant12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsSpanFieldOrderItemLayoutVariant2?), TypeInfoPropertyName = "NullableProjectSettingsSpanFieldOrderItemLayoutVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1Type?), TypeInfoPropertyName = "NullableProjectSettingsPatternAlertDestinationVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2Type?), TypeInfoPropertyName = "NullableProjectSettingsPatternAlertDestinationVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3Type?), TypeInfoPropertyName = "NullableProjectSettingsPatternAlertDestinationVariant3Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3Severity?), TypeInfoPropertyName = "NullableProjectSettingsPatternAlertDestinationVariant3Severity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAlertMinSeverity?), TypeInfoPropertyName = "NullableProjectSettingsPatternAlertMinSeverity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectSettingsPatternAutoInvestigateMinSeverity?), TypeInfoPropertyName = "NullableProjectSettingsPatternAutoInvestigateMinSeverity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant1?, global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant2?>?), TypeInfoPropertyName = "NullableAnyOfPatchProjectSettingsSpanFieldOrderItemLayoutVariant1PatchProjectSettingsSpanFieldOrderItemLayoutVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant1?), TypeInfoPropertyName = "NullablePatchProjectSettingsSpanFieldOrderItemLayoutVariant12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsSpanFieldOrderItemLayoutVariant2?), TypeInfoPropertyName = "NullablePatchProjectSettingsSpanFieldOrderItemLayoutVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<string>>?), TypeInfoPropertyName = "NullableAnyOfStringIListString2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1Type?), TypeInfoPropertyName = "NullablePatchProjectSettingsPatternAlertDestinationVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2Type?), TypeInfoPropertyName = "NullablePatchProjectSettingsPatternAlertDestinationVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Type?), TypeInfoPropertyName = "NullablePatchProjectSettingsPatternAlertDestinationVariant3Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3Severity?), TypeInfoPropertyName = "NullablePatchProjectSettingsPatternAlertDestinationVariant3Severity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectSettingsPatternAlertMinSeverity?), TypeInfoPropertyName = "NullablePatchProjectSettingsPatternAlertMinSeverity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProjectPatternAutoInvestigateMinSeverity?), TypeInfoPropertyName = "NullablePatchProjectPatternAutoInvestigateMinSeverity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SpanType?), TypeInfoPropertyName = "NullableSpanType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SpanAttributesPurpose?), TypeInfoPropertyName = "NullableSpanAttributesPurpose2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SpanAttributesLogLevel?), TypeInfoPropertyName = "NullableSpanAttributesLogLevel2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ObjectReferenceNullishObjectType?), TypeInfoPropertyName = "NullableObjectReferenceNullishObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ProjectLogsEventLogId?), TypeInfoPropertyName = "NullableProjectLogsEventLogId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FeedbackResponseSchemaStatus?), TypeInfoPropertyName = "NullableFeedbackResponseSchemaStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FeedbackProjectLogsItemSource?), TypeInfoPropertyName = "NullableFeedbackProjectLogsItemSource2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FeedbackExperimentItemSource?), TypeInfoPropertyName = "NullableFeedbackExperimentItemSource2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.ConfidenceInterval, object>?), TypeInfoPropertyName = "NullableAllOfConfidenceIntervalObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FeedbackDatasetItemSource?), TypeInfoPropertyName = "NullableFeedbackDatasetItemSource2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartTextType?), TypeInfoPropertyName = "NullableChatCompletionContentPartTextType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartTextCacheControlType?), TypeInfoPropertyName = "NullableChatCompletionContentPartTextCacheControlType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartTextCacheControlTtl?), TypeInfoPropertyName = "NullableChatCompletionContentPartTextCacheControlTtl2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartTextWithTitleType?), TypeInfoPropertyName = "NullableChatCompletionContentPartTextWithTitleType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartTextWithTitleCacheControlType?), TypeInfoPropertyName = "NullableChatCompletionContentPartTextWithTitleCacheControlType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartTextWithTitleCacheControlTtl?), TypeInfoPropertyName = "NullableChatCompletionContentPartTextWithTitleCacheControlTtl2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailAuto?), TypeInfoPropertyName = "NullableChatCompletionContentPartImageWithTitleImageUrlDetailAuto2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailLow?), TypeInfoPropertyName = "NullableChatCompletionContentPartImageWithTitleImageUrlDetailLow2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailHigh?), TypeInfoPropertyName = "NullableChatCompletionContentPartImageWithTitleImageUrlDetailHigh2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartImageWithTitleType?), TypeInfoPropertyName = "NullableChatCompletionContentPartImageWithTitleType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartImageWithTitleCacheControlType?), TypeInfoPropertyName = "NullableChatCompletionContentPartImageWithTitleCacheControlType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartImageWithTitleCacheControlTtl?), TypeInfoPropertyName = "NullableChatCompletionContentPartImageWithTitleCacheControlTtl2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartInputAudioWithTitleInputAudioFormat?), TypeInfoPropertyName = "NullableChatCompletionContentPartInputAudioWithTitleInputAudioFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartInputAudioWithTitleType?), TypeInfoPropertyName = "NullableChatCompletionContentPartInputAudioWithTitleType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartInputAudioWithTitleCacheControlType?), TypeInfoPropertyName = "NullableChatCompletionContentPartInputAudioWithTitleCacheControlType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartInputAudioWithTitleCacheControlTtl?), TypeInfoPropertyName = "NullableChatCompletionContentPartInputAudioWithTitleCacheControlTtl2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartFileWithTitleType?), TypeInfoPropertyName = "NullableChatCompletionContentPartFileWithTitleType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartFileWithTitleCacheControlType?), TypeInfoPropertyName = "NullableChatCompletionContentPartFileWithTitleCacheControlType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPartFileWithTitleCacheControlTtl?), TypeInfoPropertyName = "NullableChatCompletionContentPartFileWithTitleCacheControlTtl2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionContentPart?), TypeInfoPropertyName = "NullableChatCompletionContentPart2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageToolCallType?), TypeInfoPropertyName = "NullableChatCompletionMessageToolCallType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParam?), TypeInfoPropertyName = "NullableChatCompletionMessageParam2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionContentPartText>>?), TypeInfoPropertyName = "NullableAnyOfStringIListChatCompletionContentPartText2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParamSystemRole?), TypeInfoPropertyName = "NullableChatCompletionMessageParamSystemRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionContentPart>>?), TypeInfoPropertyName = "NullableAnyOfStringIListChatCompletionContentPart2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParamUserRole?), TypeInfoPropertyName = "NullableChatCompletionMessageParamUserRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParamAssistantRole?), TypeInfoPropertyName = "NullableChatCompletionMessageParamAssistantRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParamToolRole?), TypeInfoPropertyName = "NullableChatCompletionMessageParamToolRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParamFunctionRole?), TypeInfoPropertyName = "NullableChatCompletionMessageParamFunctionRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParamDeveloperRole?), TypeInfoPropertyName = "NullableChatCompletionMessageParamDeveloperRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ChatCompletionMessageParamFallbackRole?), TypeInfoPropertyName = "NullableChatCompletionMessageParamFallbackRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullish?), TypeInfoPropertyName = "NullablePromptBlockDataNullish2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishChatType?), TypeInfoPropertyName = "NullablePromptBlockDataNullishChatType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishCompletionType?), TypeInfoPropertyName = "NullablePromptBlockDataNullishCompletionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishModelRequestType?), TypeInfoPropertyName = "NullablePromptBlockDataNullishModelRequestType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishDecisionsType?), TypeInfoPropertyName = "NullablePromptBlockDataNullishDecisionsType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataNullishDecisionsInputVariant2Item>>?), TypeInfoPropertyName = "NullableAnyOfStringIListPromptBlockDataNullishDecisionsInputVariant2Item2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishDecisionsInputVariant2ItemRole?), TypeInfoPropertyName = "NullablePromptBlockDataNullishDecisionsInputVariant2ItemRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant1Type?), TypeInfoPropertyName = "NullablePromptBlockDataNullishDecisionsQuestionVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2Type?), TypeInfoPropertyName = "NullablePromptBlockDataNullishDecisionsQuestionVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, bool?>?), TypeInfoPropertyName = "NullableAnyOfStringBoolean2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3Type?), TypeInfoPropertyName = "NullablePromptBlockDataNullishDecisionsQuestionVariant3Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<object, string>?), TypeInfoPropertyName = "NullableAnyOfObjectString2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ResponseFormatNullish?), TypeInfoPropertyName = "NullableResponseFormatNullish2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ResponseFormatNullishJsonObjectType?), TypeInfoPropertyName = "NullableResponseFormatNullishJsonObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ResponseFormatNullishJsonSchemaType?), TypeInfoPropertyName = "NullableResponseFormatNullishJsonSchemaType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ResponseFormatNullishTextType?), TypeInfoPropertyName = "NullableResponseFormatNullishTextType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParams?), TypeInfoPropertyName = "NullableModelParams2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsReasoningMode?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsReasoningMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceAuto?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsToolChoiceAuto2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceNone?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsToolChoiceNone2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceRequired?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsToolChoiceRequired2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceFunctionType?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsToolChoiceFunctionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallAuto?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsFunctionCallAuto2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallNone?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsFunctionCallNone2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsReasoningEffort?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsReasoningEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsOpenAIModelParamsVerbosity?), TypeInfoPropertyName = "NullableModelParamsOpenAIModelParamsVerbosity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsAnthropicModelParamsReasoningMode?), TypeInfoPropertyName = "NullableModelParamsAnthropicModelParamsReasoningMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsGoogleModelParamsReasoningMode?), TypeInfoPropertyName = "NullableModelParamsGoogleModelParamsReasoningMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsWindowAIModelParamsReasoningMode?), TypeInfoPropertyName = "NullableModelParamsWindowAIModelParamsReasoningMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ModelParamsJsCompletionParamsReasoningMode?), TypeInfoPropertyName = "NullableModelParamsJsCompletionParamsReasoningMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptParserNullishType?), TypeInfoPropertyName = "NullablePromptParserNullishType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PreprocessorId?), TypeInfoPropertyName = "NullablePreprocessorId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PreprocessorIdFunctionType?), TypeInfoPropertyName = "NullablePreprocessorIdFunctionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PreprocessorIdPreprocessorGlobalType?), TypeInfoPropertyName = "NullablePreprocessorIdPreprocessorGlobalType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PreprocessorIdPreprocessorGlobalFunctionType?), TypeInfoPropertyName = "NullablePreprocessorIdPreprocessorGlobalFunctionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PreprocessorIdPreprocessorInlineType?), TypeInfoPropertyName = "NullablePreprocessorIdPreprocessorInlineType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.PromptDataNullishToolFunctionVariant2Function, global::Braintrust.PromptDataNullishToolFunctionVariant2Global>?), TypeInfoPropertyName = "NullableAnyOfPromptDataNullishToolFunctionVariant2FunctionPromptDataNullishToolFunctionVariant2Global2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptDataNullishToolFunctionVariant2FunctionType?), TypeInfoPropertyName = "NullablePromptDataNullishToolFunctionVariant2FunctionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptDataNullishToolFunctionVariant2GlobalType?), TypeInfoPropertyName = "NullablePromptDataNullishToolFunctionVariant2GlobalType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptDataNullishTemplateFormat?), TypeInfoPropertyName = "NullablePromptDataNullishTemplateFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptDataNullishMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitionsType?), TypeInfoPropertyName = "NullablePromptDataNullishMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitionsType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptDataNullishMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServersType?), TypeInfoPropertyName = "NullablePromptDataNullishMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServersType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FunctionTypeEnumNullish?), TypeInfoPropertyName = "NullableFunctionTypeEnumNullish2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptLogId?), TypeInfoPropertyName = "NullablePromptLogId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.Permission?), TypeInfoPropertyName = "NullablePermission2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AutomationStatus?), TypeInfoPropertyName = "NullableAutomationStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SpanScopeType?), TypeInfoPropertyName = "NullableSpanScopeType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.TraceScopeType?), TypeInfoPropertyName = "NullableTraceScopeType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GroupScopeType?), TypeInfoPropertyName = "NullableGroupScopeType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GroupScopePlacement?), TypeInfoPropertyName = "NullableGroupScopePlacement2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.RetentionObjectType?), TypeInfoPropertyName = "NullableRetentionObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorId?), TypeInfoPropertyName = "NullableSavedPreprocessorId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorIdFunctionType?), TypeInfoPropertyName = "NullableSavedPreprocessorIdFunctionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorIdPreprocessorGlobalType?), TypeInfoPropertyName = "NullableSavedPreprocessorIdPreprocessorGlobalType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedPreprocessorIdPreprocessorGlobalFunctionType?), TypeInfoPropertyName = "NullableSavedPreprocessorIdPreprocessorGlobalFunctionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigEventType?), TypeInfoPropertyName = "NullableWindowedAutomationConfigEventType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigProductOrigin?), TypeInfoPropertyName = "NullableWindowedAutomationConfigProductOrigin2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdCalculationType?), TypeInfoPropertyName = "NullableWindowedAutomationConfigThresholdCalculationType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdCalculationOutputType?), TypeInfoPropertyName = "NullableWindowedAutomationConfigThresholdCalculationOutputType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicyConditionType?), TypeInfoPropertyName = "NullableWindowedAutomationConfigThresholdPolicyConditionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicyConditionOperator?), TypeInfoPropertyName = "NullableWindowedAutomationConfigThresholdPolicyConditionOperator2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigThresholdPolicyNoDataBehavior?), TypeInfoPropertyName = "NullableWindowedAutomationConfigThresholdPolicyNoDataBehavior2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1, global::Braintrust.WindowedAutomationConfigWindowScheduleVariant2>?), TypeInfoPropertyName = "NullableOneOfWindowedAutomationConfigWindowScheduleVariant1WindowedAutomationConfigWindowScheduleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigWindowScheduleVariant1Type?), TypeInfoPropertyName = "NullableWindowedAutomationConfigWindowScheduleVariant1Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigWindowScheduleVariant2Type?), TypeInfoPropertyName = "NullableWindowedAutomationConfigWindowScheduleVariant2Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigLoopDigestWritingStyle?), TypeInfoPropertyName = "NullableWindowedAutomationConfigLoopDigestWritingStyle2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.WindowedAutomationConfigLoopHarness?), TypeInfoPropertyName = "NullableWindowedAutomationConfigLoopHarness2")]
@@ -1765,6 +2018,7 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockData?), TypeInfoPropertyName = "NullablePromptBlockData2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataChatType?), TypeInfoPropertyName = "NullablePromptBlockDataChatType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataCompletionType?), TypeInfoPropertyName = "NullablePromptBlockDataCompletionType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataModelRequestType?), TypeInfoPropertyName = "NullablePromptBlockDataModelRequestType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataDecisionsType?), TypeInfoPropertyName = "NullablePromptBlockDataDecisionsType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, global::System.Collections.Generic.IList<global::Braintrust.PromptBlockDataDecisionsInputVariant2Item>>?), TypeInfoPropertyName = "NullableAnyOfStringIListPromptBlockDataDecisionsInputVariant2Item2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptBlockDataDecisionsInputVariant2ItemRole?), TypeInfoPropertyName = "NullablePromptBlockDataDecisionsInputVariant2ItemRole2")]
@@ -1785,6 +2039,145 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FacetPreprocessorId?), TypeInfoPropertyName = "NullableFacetPreprocessorId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FacetPreprocessorIdFunctionType?), TypeInfoPropertyName = "NullableFacetPreprocessorIdFunctionType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FacetPreprocessorIdGlobalType?), TypeInfoPropertyName = "NullableFacetPreprocessorIdGlobalType2")]
+    internal sealed partial class SourceGenerationContextChunk3 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.NullableSavedFunctionId), TypeInfoPropertyName = "NullableSavedFunctionId_Braintrust_NullableSavedFunctionId")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.NullableSavedFunctionIdFunctionType), TypeInfoPropertyName = "NullableSavedFunctionIdFunctionType_Braintrust_NullableSavedFunctionIdFunctionType")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.NullableSavedFunctionIdGlobalType), TypeInfoPropertyName = "NullableSavedFunctionIdGlobalType_Braintrust_NullableSavedFunctionIdGlobalType")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3_1e3bbb1c00bd139c")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3_d73a5f8b4611dee9")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_6ba7a0621b213128")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_f26143b8dce531a2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_1a69b1541dd8d07c")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_d440e3085e2e689f")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AnyOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_6cb16280fd6b4e2f")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_007728fc155d7488")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailAuto?, global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailLow?, global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailHigh?>), TypeInfoPropertyName = "ChatCompletionContentPartImageWithTitleImageUrlDetailHigh_e8d70c92af1da1bc")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.PromptBlockDataNullishDecisionsQuestion, global::Braintrust.OneOf<global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant1, global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2, global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3>?>>), TypeInfoPropertyName = "PromptBlockDataNullishDecisionsQuestionVariant3_92063f4a99fb659f")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.PromptBlockDataNullishDecisionsQuestion, global::Braintrust.OneOf<global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant1, global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2, global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3>?>), TypeInfoPropertyName = "PromptBlockDataNullishDecisionsQuestionVariant3_fe2b9232a4fdf8bb")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant1, global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2, global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3>), TypeInfoPropertyName = "PromptBlockDataNullishDecisionsQuestionVariant3_e023135a30ebfa9f")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceAuto?, global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceNone?, global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceRequired?, global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceFunction>), TypeInfoPropertyName = "ModelParamsOpenAIModelParamsToolChoiceFunction_10f78e443eec5956")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallAuto?, global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallNone?, global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallFunction>), TypeInfoPropertyName = "ModelParamsOpenAIModelParamsFunctionCallFunction_fae5e4272e975e60")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptDataNullishMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions, global::Braintrust.PromptDataNullishMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers>), TypeInfoPropertyName = "PromptDataNullishMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers_011c031415cbd2fb")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.OneOf<global::Braintrust.WindowedAutomationConfigActionVariant1, global::Braintrust.WindowedAutomationConfigActionVariant2, global::Braintrust.WindowedAutomationConfigActionVariant3>>), TypeInfoPropertyName = "WindowedAutomationConfigActionVariant3_0136c063c3ad68c0")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.TopicMapFunctionAutomationFunctionVariant2Function, global::Braintrust.TopicMapFunctionAutomationFunctionVariant2Global>?>), TypeInfoPropertyName = "TopicMapFunctionAutomationFunctionVariant2Global_31dc6848fbb9ed5d")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Function, global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Global>?>>), TypeInfoPropertyName = "TopicAutomationConfigFacetFunctionVariant2Global_385eb3dc65d85bbf")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Function, global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Global>?>), TypeInfoPropertyName = "TopicAutomationConfigFacetFunctionVariant2Global_35e623b86265f845")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectAutomationConfigVariant1, global::Braintrust.ProjectAutomationConfigVariant2, global::Braintrust.ProjectAutomationConfigVariant3, global::Braintrust.ProjectAutomationConfigVariant4, global::Braintrust.ProjectAutomationConfigVariant5, global::Braintrust.WindowedAutomationConfig, global::Braintrust.TopicAutomationConfig, global::Braintrust.TopicDigestAutomationConfig>), TypeInfoPropertyName = "TopicDigestAutomationConfig_a53a8472277d3cbb")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1, global::Braintrust.ProjectAutomationConfigVariant1ActionVariant2, global::Braintrust.ProjectAutomationConfigVariant1ActionVariant3>), TypeInfoPropertyName = "ProjectAutomationConfigVariant1ActionVariant3_3c8372f4a66a537a")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AnyOf<global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1HeaderVariant1, global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "ProjectAutomationConfigVariant1ActionVariant1HeaderVariant2_0eb4ec1974cb1c1f")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1HeaderVariant1, global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1HeaderVariant2>), TypeInfoPropertyName = "ProjectAutomationConfigVariant1ActionVariant1HeaderVariant2_3e7fda8dc35b0452")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant1, global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant2, global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant3>), TypeInfoPropertyName = "ProjectAutomationConfigVariant2ExportDefinitionVariant3_2a6132df942795d9")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1, global::Braintrust.ProjectAutomationConfigVariant5ActionVariant2, global::Braintrust.ProjectAutomationConfigVariant5ActionVariant3>), TypeInfoPropertyName = "ProjectAutomationConfigVariant5ActionVariant3_36e5ccbca486e996")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AnyOf<global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1HeaderVariant1, global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "ProjectAutomationConfigVariant5ActionVariant1HeaderVariant2_78cf8bc4b5599aad")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1HeaderVariant1, global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1HeaderVariant2>), TypeInfoPropertyName = "ProjectAutomationConfigVariant5ActionVariant1HeaderVariant2_73c5547e41016728")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProjectAutomationConfigVariant1, global::Braintrust.CreateProjectAutomationConfigVariant2, global::Braintrust.CreateProjectAutomationConfigVariant3, global::Braintrust.CreateProjectAutomationConfigVariant4, global::Braintrust.CreateProjectAutomationConfigVariant5, global::Braintrust.WindowedAutomationConfig, global::Braintrust.TopicAutomationConfig, global::Braintrust.TopicDigestAutomationConfig>), TypeInfoPropertyName = "TopicDigestAutomationConfig_881b44345301a863")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1, global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant2, global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant3>), TypeInfoPropertyName = "CreateProjectAutomationConfigVariant1ActionVariant3_f12ab9b5ba335115")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AnyOf<global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant1, global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant2_1f6163352665604e")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant1, global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant2>), TypeInfoPropertyName = "CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant2_841656f9e3d7ad23")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant1, global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant2, global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant3>), TypeInfoPropertyName = "CreateProjectAutomationConfigVariant2ExportDefinitionVariant3_378e18d0da0115e9")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1, global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant2, global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant3>), TypeInfoPropertyName = "CreateProjectAutomationConfigVariant5ActionVariant3_d4da693fa1a39faf")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AnyOf<global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant1, global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant2_b241db67e823e775")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant1, global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant2>), TypeInfoPropertyName = "CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant2_8d460dc6391f3604")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectAutomationConfigVariant1, global::Braintrust.PatchProjectAutomationConfigVariant2, global::Braintrust.PatchProjectAutomationConfigVariant3, global::Braintrust.PatchProjectAutomationConfigVariant4, global::Braintrust.PatchProjectAutomationConfigVariant5, global::Braintrust.WindowedAutomationConfig, global::Braintrust.TopicAutomationConfig, global::Braintrust.TopicDigestAutomationConfig>), TypeInfoPropertyName = "TopicDigestAutomationConfig_b3f7099433ee472c")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1, global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant2, global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant3>), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant1ActionVariant3_6dcd7bcf646b3ad4")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AnyOf<global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant1, global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2_1b8158cf342dd347")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant1, global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2>), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2_6fd78bbe6a900994")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant1, global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant2, global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant3>), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant2ExportDefinitionVariant3_a18e2b09c026c85e")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1, global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant2, global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant3>), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant5ActionVariant3_4cad81bd6a72befc")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AnyOf<global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant1, global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2_a09e3c4b534799dd")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant1, global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2>), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2_aab25f736270727d")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.CodeBundleLocationExperimentPositionVariant1, global::Braintrust.CodeBundleLocationExperimentPositionScorer, global::Braintrust.CodeBundleLocationExperimentPositionClassifier>), TypeInfoPropertyName = "CodeBundleLocationExperimentPositionClassifier_b29c562fd5b3ee2b")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.PromptBlockDataDecisionsQuestion, global::Braintrust.OneOf<global::Braintrust.PromptBlockDataDecisionsQuestionVariant1, global::Braintrust.PromptBlockDataDecisionsQuestionVariant2, global::Braintrust.PromptBlockDataDecisionsQuestionVariant3>?>>), TypeInfoPropertyName = "PromptBlockDataDecisionsQuestionVariant3_ab59a7b2d156fd8e")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.PromptBlockDataDecisionsQuestion, global::Braintrust.OneOf<global::Braintrust.PromptBlockDataDecisionsQuestionVariant1, global::Braintrust.PromptBlockDataDecisionsQuestionVariant2, global::Braintrust.PromptBlockDataDecisionsQuestionVariant3>?>), TypeInfoPropertyName = "PromptBlockDataDecisionsQuestionVariant3_f9ca13fd8a6199cb")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptBlockDataDecisionsQuestionVariant1, global::Braintrust.PromptBlockDataDecisionsQuestionVariant2, global::Braintrust.PromptBlockDataDecisionsQuestionVariant3>), TypeInfoPropertyName = "PromptBlockDataDecisionsQuestionVariant3_9e54431aeb8e630a")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant3, global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant4>), TypeInfoPropertyName = "FunctionDataConversationConfigVariant1AgentVariant4_d0c6f827df431ec0")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant4>), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant1AgentVariant4_6a97ac72637679a6")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2>), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant2AgentVariant2_cc0fc477fb66b5d1")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptDataMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions, global::Braintrust.PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers>), TypeInfoPropertyName = "PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers_5dbc7250a4b23b86")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2_b490c40812517d84")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2_753202c837e12c25")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_b858a2e1e22e4f52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_e52b16a70d7def94")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1, global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2>), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2_bc5e2aaaf60d15ef")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_c0b5b6a933612ac2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_65fd3274e7f0a4d0")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_35d2a35b563c99ab")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>?), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3_fe2bfdeb88cc176b")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>?), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_fc3a1edb37a03976")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>?), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_07f3334294c929e4")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>?), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_f016bc5d8ea0aab6")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedFunctionId?), TypeInfoPropertyName = "NullableSavedFunctionId_Braintrust_SavedFunctionId")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedFunctionIdFunctionType?), TypeInfoPropertyName = "NullableSavedFunctionIdFunctionType_Braintrust_SavedFunctionIdFunctionType")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.SavedFunctionIdGlobalType?), TypeInfoPropertyName = "NullableSavedFunctionIdGlobalType_Braintrust_SavedFunctionIdGlobalType")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailAuto?, global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailLow?, global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailHigh?>?), TypeInfoPropertyName = "ChatCompletionContentPartImageWithTitleImageUrlDetailHigh_3533da88d7ecf2d5")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.PromptBlockDataNullishDecisionsQuestion, global::Braintrust.OneOf<global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant1, global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2, global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3>?>?), TypeInfoPropertyName = "PromptBlockDataNullishDecisionsQuestionVariant3_b9409f5d7d42a932")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant1, global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2, global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3>?), TypeInfoPropertyName = "PromptBlockDataNullishDecisionsQuestionVariant3_73ad707b25e88821")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceAuto?, global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceNone?, global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceRequired?, global::Braintrust.ModelParamsOpenAIModelParamsToolChoiceFunction>?), TypeInfoPropertyName = "ModelParamsOpenAIModelParamsToolChoiceFunction_185a87e2aac60e39")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallAuto?, global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallNone?, global::Braintrust.ModelParamsOpenAIModelParamsFunctionCallFunction>?), TypeInfoPropertyName = "ModelParamsOpenAIModelParamsFunctionCallFunction_b998c4cffab2d96d")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.PromptDataNullishToolFunctionVariant2Function, global::Braintrust.PromptDataNullishToolFunctionVariant2Global>?>?), TypeInfoPropertyName = "PromptDataNullishToolFunctionVariant2Global_9bd0fd9ab612ae14")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptDataNullishMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions, global::Braintrust.PromptDataNullishMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers>?), TypeInfoPropertyName = "PromptDataNullishMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers_d50854d224e89aa6")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.WindowedAutomationConfigActionVariant1, global::Braintrust.WindowedAutomationConfigActionVariant2, global::Braintrust.WindowedAutomationConfigActionVariant3>?), TypeInfoPropertyName = "WindowedAutomationConfigActionVariant3_6fe28febf50e47a8")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.TopicMapFunctionAutomationFunctionVariant2Function, global::Braintrust.TopicMapFunctionAutomationFunctionVariant2Global>?>?), TypeInfoPropertyName = "TopicMapFunctionAutomationFunctionVariant2Global_dd10e9b65bc14212")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Function, global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Global>?>?), TypeInfoPropertyName = "TopicAutomationConfigFacetFunctionVariant2Global_e7c55b45c643ace1")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectAutomationConfigVariant1, global::Braintrust.ProjectAutomationConfigVariant2, global::Braintrust.ProjectAutomationConfigVariant3, global::Braintrust.ProjectAutomationConfigVariant4, global::Braintrust.ProjectAutomationConfigVariant5, global::Braintrust.WindowedAutomationConfig, global::Braintrust.TopicAutomationConfig, global::Braintrust.TopicDigestAutomationConfig>?), TypeInfoPropertyName = "TopicDigestAutomationConfig_58d61efe1875894e")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1, global::Braintrust.ProjectAutomationConfigVariant1ActionVariant2, global::Braintrust.ProjectAutomationConfigVariant1ActionVariant3>?), TypeInfoPropertyName = "ProjectAutomationConfigVariant1ActionVariant3_8a7e07293bc253a1")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1HeaderVariant1, global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1HeaderVariant2>?), TypeInfoPropertyName = "ProjectAutomationConfigVariant1ActionVariant1HeaderVariant2_b400890ead089df7")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant1, global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant2, global::Braintrust.ProjectAutomationConfigVariant2ExportDefinitionVariant3>?), TypeInfoPropertyName = "ProjectAutomationConfigVariant2ExportDefinitionVariant3_ec6424933b017d35")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1, global::Braintrust.ProjectAutomationConfigVariant5ActionVariant2, global::Braintrust.ProjectAutomationConfigVariant5ActionVariant3>?), TypeInfoPropertyName = "ProjectAutomationConfigVariant5ActionVariant3_100cb6ce0d588881")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1HeaderVariant1, global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1HeaderVariant2>?), TypeInfoPropertyName = "ProjectAutomationConfigVariant5ActionVariant1HeaderVariant2_fea906c3668a64b6")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProjectAutomationConfigVariant1, global::Braintrust.CreateProjectAutomationConfigVariant2, global::Braintrust.CreateProjectAutomationConfigVariant3, global::Braintrust.CreateProjectAutomationConfigVariant4, global::Braintrust.CreateProjectAutomationConfigVariant5, global::Braintrust.WindowedAutomationConfig, global::Braintrust.TopicAutomationConfig, global::Braintrust.TopicDigestAutomationConfig>?), TypeInfoPropertyName = "TopicDigestAutomationConfig_055fe4ec45a86863")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1, global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant2, global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant3>?), TypeInfoPropertyName = "CreateProjectAutomationConfigVariant1ActionVariant3_82bdb4a31992834e")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant1, global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant2>?), TypeInfoPropertyName = "CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant2_082e292cccc71416")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant1, global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant2, global::Braintrust.CreateProjectAutomationConfigVariant2ExportDefinitionVariant3>?), TypeInfoPropertyName = "CreateProjectAutomationConfigVariant2ExportDefinitionVariant3_c447fd26e3994f56")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProjectAutomationConfigVariant2CredentialsVariant1, global::Braintrust.CreateProjectAutomationConfigVariant2CredentialsVariant2>?), TypeInfoPropertyName = "CreateProjectAutomationConfigVariant2CredentialsVariant2_4d1ae1fb74e40163")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1, global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant2, global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant3>?), TypeInfoPropertyName = "CreateProjectAutomationConfigVariant5ActionVariant3_296eaf33a1897318")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant1, global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant2>?), TypeInfoPropertyName = "CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant2_3c3b634c97653d95")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectAutomationConfigVariant1, global::Braintrust.PatchProjectAutomationConfigVariant2, global::Braintrust.PatchProjectAutomationConfigVariant3, global::Braintrust.PatchProjectAutomationConfigVariant4, global::Braintrust.PatchProjectAutomationConfigVariant5, global::Braintrust.WindowedAutomationConfig, global::Braintrust.TopicAutomationConfig, global::Braintrust.TopicDigestAutomationConfig>?), TypeInfoPropertyName = "TopicDigestAutomationConfig_1ae2a3b12f1c7a30")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1, global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant2, global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant3>?), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant1ActionVariant3_c615269a4a1ad2fb")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant1, global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2>?), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2_65e0505fd9c04bdf")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant1, global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant2, global::Braintrust.PatchProjectAutomationConfigVariant2ExportDefinitionVariant3>?), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant2ExportDefinitionVariant3_406398cc1ac2a868")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectAutomationConfigVariant2CredentialsVariant1, global::Braintrust.PatchProjectAutomationConfigVariant2CredentialsVariant2>?), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant2CredentialsVariant2_8e5c5ea50cba239d")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1, global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant2, global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant3>?), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant5ActionVariant3_b9be46bec0979fd4")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant1, global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2>?), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2_d3dd04a7f0ffad6b")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.CodeBundleLocationExperimentPositionVariant1, global::Braintrust.CodeBundleLocationExperimentPositionScorer, global::Braintrust.CodeBundleLocationExperimentPositionClassifier>?), TypeInfoPropertyName = "CodeBundleLocationExperimentPositionClassifier_c4d9fe7d3ca7c609")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.PromptBlockDataDecisionsQuestion, global::Braintrust.OneOf<global::Braintrust.PromptBlockDataDecisionsQuestionVariant1, global::Braintrust.PromptBlockDataDecisionsQuestionVariant2, global::Braintrust.PromptBlockDataDecisionsQuestionVariant3>?>?), TypeInfoPropertyName = "PromptBlockDataDecisionsQuestionVariant3_e761b6c8e6b0d722")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptBlockDataDecisionsQuestionVariant1, global::Braintrust.PromptBlockDataDecisionsQuestionVariant2, global::Braintrust.PromptBlockDataDecisionsQuestionVariant3>?), TypeInfoPropertyName = "PromptBlockDataDecisionsQuestionVariant3_db0df4982e176852")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.TopicMapDataSourceFacetFunctionVariant2Function, global::Braintrust.TopicMapDataSourceFacetFunctionVariant2Global>?>?), TypeInfoPropertyName = "TopicMapDataSourceFacetFunctionVariant2Global_601624aac81dbccb")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant3, global::Braintrust.FunctionDataConversationConfigVariant1AgentVariant4>?), TypeInfoPropertyName = "FunctionDataConversationConfigVariant1AgentVariant4_4abb688330e4a1b4")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant2, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant3, global::Braintrust.FunctionDataNullishConversationConfigVariant1AgentVariant4>?), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant1AgentVariant4_0444a538a43ea203")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant1, global::Braintrust.FunctionDataNullishConversationConfigVariant2AgentVariant2>?), TypeInfoPropertyName = "FunctionDataNullishConversationConfigVariant2AgentVariant2_2989eaa60862c9af")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PromptDataMcpMcpServerIdThisIsUsedForProjectLevelMcpServerDefinitions, global::Braintrust.PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers>?), TypeInfoPropertyName = "PromptDataMcpMcpServerUrlThisIsUsedForInlineDefinitionsOfMcpServers_2c2424cd8ae0cdf5")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2_6b481da62fcfe1c5")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2_b77af77ac6374ee7")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_52310b33d70f412a")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2_0a98634486b4f850")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1, global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2>?), TypeInfoPropertyName = "GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2_328ea740e6b7b5d7")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_e67630f572666b65")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_7015ce2aa40039ca")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>?), TypeInfoPropertyName = "DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2_94a08376ac6cd7fd")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant3>>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant3_2a47e77ff3f8c39d")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>>), TypeInfoPropertyName = "ProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_a2fac7b3998ea98c")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant3_cb4ddf2745e425fc")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>>), TypeInfoPropertyName = "PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2_a54706067e9637c6")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.PromptBlockDataNullishDecisionsQuestion, global::Braintrust.OneOf<global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant1, global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant2, global::Braintrust.PromptBlockDataNullishDecisionsQuestionVariant3>?>>), TypeInfoPropertyName = "PromptBlockDataNullishDecisionsQuestionVariant3_70080181d1f517ce")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.WindowedAutomationConfigActionVariant1, global::Braintrust.WindowedAutomationConfigActionVariant2, global::Braintrust.WindowedAutomationConfigActionVariant3>>), TypeInfoPropertyName = "WindowedAutomationConfigActionVariant3_72525ed3ff81bad3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Function, global::Braintrust.TopicAutomationConfigFacetFunctionVariant2Global>?>>), TypeInfoPropertyName = "TopicAutomationConfigFacetFunctionVariant2Global_0de25e7b7f3aebf4")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1HeaderVariant1, global::Braintrust.ProjectAutomationConfigVariant1ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "ProjectAutomationConfigVariant1ActionVariant1HeaderVariant2_d30a93e2f83e2f9f")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1HeaderVariant1, global::Braintrust.ProjectAutomationConfigVariant5ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "ProjectAutomationConfigVariant5ActionVariant1HeaderVariant2_7608caa57fa72539")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant1, global::Braintrust.CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "CreateProjectAutomationConfigVariant1ActionVariant1HeaderVariant2_fb764b11c2b50d9b")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant1, global::Braintrust.CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "CreateProjectAutomationConfigVariant5ActionVariant1HeaderVariant2_72d4a9ce167ac0b3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant1, global::Braintrust.PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant1ActionVariant1HeaderVariant2_8e00737fe77c26c0")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant1, global::Braintrust.PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2>>), TypeInfoPropertyName = "PatchProjectAutomationConfigVariant5ActionVariant1HeaderVariant2_68b5dac1604caccb")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.PromptBlockDataDecisionsQuestion, global::Braintrust.OneOf<global::Braintrust.PromptBlockDataDecisionsQuestionVariant1, global::Braintrust.PromptBlockDataDecisionsQuestionVariant2, global::Braintrust.PromptBlockDataDecisionsQuestionVariant3>?>>), TypeInfoPropertyName = "PromptBlockDataDecisionsQuestionVariant3_9ea3f82706abd655")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FacetPreprocessorIdPreprocessorInlineType?), TypeInfoPropertyName = "NullableFacetPreprocessorIdPreprocessorInlineType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.FacetDataType?), TypeInfoPropertyName = "NullableFacetDataType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.TopicMapGenerationSettingsAlgorithm?), TypeInfoPropertyName = "NullableTopicMapGenerationSettingsAlgorithm2")]
@@ -1875,6 +2268,10 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchViewViewType?), TypeInfoPropertyName = "NullablePatchViewViewType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.ImageRenderingMode?), TypeInfoPropertyName = "NullableImageRenderingMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchOrganizationMembersOutputStatus?), TypeInfoPropertyName = "NullablePatchOrganizationMembersOutputStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(long?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.IngestKeyPolicyRequestRateUnit?), TypeInfoPropertyName = "NullableIngestKeyPolicyRequestRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.IngestKeyPolicyByteRateUnit?), TypeInfoPropertyName = "NullableIngestKeyPolicyByteRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.IngestKeyPolicyRowRateUnit?), TypeInfoPropertyName = "NullableIngestKeyPolicyRowRateUnit2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CustomColumnVariant?), TypeInfoPropertyName = "NullableCustomColumnVariant2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.CustomColumnSubtype?>?), TypeInfoPropertyName = "NullableAnyOfAclObjectTypeCustomColumnSubtype2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CustomColumnSubtype?), TypeInfoPropertyName = "NullableCustomColumnSubtype2")]
@@ -1882,6 +2279,7 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.CreateCustomColumnSubtype?>?), TypeInfoPropertyName = "NullableAnyOfAclObjectTypeCreateCustomColumnSubtype2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateCustomColumnSubtype?), TypeInfoPropertyName = "NullableCreateCustomColumnSubtype2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.CustomColumnVariant?, object>?), TypeInfoPropertyName = "NullableAllOfCustomColumnVariantObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.Model?), TypeInfoPropertyName = "NullableModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.PromptDataToolFunctionVariant2Function, global::Braintrust.PromptDataToolFunctionVariant2Global>?>?), TypeInfoPropertyName = "NullableAllOfSavedFunctionIdAnyOfPromptDataToolFunctionVariant2FunctionPromptDataToolFunctionVariant2Global2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.PromptDataToolFunctionVariant2Function, global::Braintrust.PromptDataToolFunctionVariant2Global>?), TypeInfoPropertyName = "NullableAnyOfPromptDataToolFunctionVariant2FunctionPromptDataToolFunctionVariant2Global2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PromptDataToolFunctionVariant2FunctionType?), TypeInfoPropertyName = "NullablePromptDataToolFunctionVariant2FunctionType2")]
@@ -1902,14 +2300,103 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PostEnvVarRequestSecretCategory?), TypeInfoPropertyName = "NullablePostEnvVarRequestSecretCategory2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutEnvVarRequestObjectType?), TypeInfoPropertyName = "NullablePutEnvVarRequestObjectType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutEnvVarRequestSecretCategory?), TypeInfoPropertyName = "NullablePutEnvVarRequestSecretCategory2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateIngestKeyRequestPolicyRequestRateUnit?), TypeInfoPropertyName = "NullableCreateIngestKeyRequestPolicyRequestRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateIngestKeyRequestPolicyByteRateUnit?), TypeInfoPropertyName = "NullableCreateIngestKeyRequestPolicyByteRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateIngestKeyRequestPolicyRowRateUnit?), TypeInfoPropertyName = "NullableCreateIngestKeyRequestPolicyRowRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyRequestPolicyRequestRateUnit?), TypeInfoPropertyName = "NullableUpdateIngestKeyRequestPolicyRequestRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyRequestPolicyByteRateUnit?), TypeInfoPropertyName = "NullableUpdateIngestKeyRequestPolicyByteRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyRequestPolicyRowRateUnit?), TypeInfoPropertyName = "NullableUpdateIngestKeyRequestPolicyRowRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestScopeObjectType?), TypeInfoPropertyName = "NullablePutProtectedFieldPolicyRequestScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRestrictObjectType?), TypeInfoPropertyName = "NullablePutProtectedFieldPolicyRequestRestrictObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2>?), TypeInfoPropertyName = "NullableOneOfPutProtectedFieldPolicyRequestRuleVariant1PutProtectedFieldPolicyRequestRuleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<string, int?>?), TypeInfoPropertyName = "NullableAnyOfStringInt322")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1Stage?), TypeInfoPropertyName = "NullablePutProtectedFieldPolicyRequestRuleVariant1Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1Action?), TypeInfoPropertyName = "NullablePutProtectedFieldPolicyRequestRuleVariant1Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1Type?), TypeInfoPropertyName = "NullablePutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2Type?), TypeInfoPropertyName = "NullablePutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2Stage?), TypeInfoPropertyName = "NullablePutProtectedFieldPolicyRequestRuleVariant2Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2Action?), TypeInfoPropertyName = "NullablePutProtectedFieldPolicyRequestRuleVariant2Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestScopeObjectType?), TypeInfoPropertyName = "NullableCreateProtectedFieldRuleRequestScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRestrictObjectType?), TypeInfoPropertyName = "NullableCreateProtectedFieldRuleRequestRestrictObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1, global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2>?), TypeInfoPropertyName = "NullableOneOfCreateProtectedFieldRuleRequestRuleVariant1CreateProtectedFieldRuleRequestRuleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1Stage?), TypeInfoPropertyName = "NullableCreateProtectedFieldRuleRequestRuleVariant1Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1Action?), TypeInfoPropertyName = "NullableCreateProtectedFieldRuleRequestRuleVariant1Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1Type?), TypeInfoPropertyName = "NullableCreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2Type?), TypeInfoPropertyName = "NullableCreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2Stage?), TypeInfoPropertyName = "NullableCreateProtectedFieldRuleRequestRuleVariant2Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2Action?), TypeInfoPropertyName = "NullableCreateProtectedFieldRuleRequestRuleVariant2Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleRequestScopeObjectType?), TypeInfoPropertyName = "NullablePatchProtectedFieldRuleRequestScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleRequestRestrictObjectType?), TypeInfoPropertyName = "NullablePatchProtectedFieldRuleRequestRestrictObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleRequestStage?), TypeInfoPropertyName = "NullablePatchProtectedFieldRuleRequestStage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleRequestAction?), TypeInfoPropertyName = "NullablePatchProtectedFieldRuleRequestAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant1, global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant2>?), TypeInfoPropertyName = "NullableOneOfPatchProtectedFieldRuleRequestEntityOperatorsVariant1PatchProtectedFieldRuleRequestEntityOperatorsVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant1Type?), TypeInfoPropertyName = "NullablePatchProtectedFieldRuleRequestEntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant2Type?), TypeInfoPropertyName = "NullablePatchProtectedFieldRuleRequestEntityOperatorsVariant2Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectScoreType?, global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>>>?), TypeInfoPropertyName = "NullableAnyOfProjectScoreTypeIListAllOfProjectScoreTypeObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>?), TypeInfoPropertyName = "NullableAllOfProjectScoreTypeObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetCustomColumnObjectType?), TypeInfoPropertyName = "NullableGetCustomColumnObjectType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.AclObjectType?, global::Braintrust.GetCustomColumnSubtype2?>?), TypeInfoPropertyName = "NullableAnyOfAclObjectTypeGetCustomColumnSubtype22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetCustomColumnSubtype2?), TypeInfoPropertyName = "NullableGetCustomColumnSubtype22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyScopeObjectType?), TypeInfoPropertyName = "NullableGetProtectedFieldPolicyScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyRestrictObjectType?), TypeInfoPropertyName = "NullableGetProtectedFieldPolicyRestrictObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyRestrictObjectType?), TypeInfoPropertyName = "NullableGetEffectiveProtectedFieldPolicyRestrictObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyStage?), TypeInfoPropertyName = "NullableGetEffectiveProtectedFieldPolicyStage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleScopeObjectType?), TypeInfoPropertyName = "NullableDeleteProtectedFieldRuleScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleRestrictObjectType?), TypeInfoPropertyName = "NullableDeleteProtectedFieldRuleRestrictObjectType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::System.Guid?, global::System.Collections.Generic.IList<global::System.Guid>>?), TypeInfoPropertyName = "NullableAnyOfGuidIListGuid2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.IngestKey, global::Braintrust.CreateIngestKeyResponse2>?), TypeInfoPropertyName = "NullableAllOfIngestKeyCreateIngestKeyResponse22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.IngestKey, global::Braintrust.ListIngestKeysResponseObject>?), TypeInfoPropertyName = "NullableAllOfIngestKeyListIngestKeysResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyResponsePolicyRequestRateUnit?), TypeInfoPropertyName = "NullableUpdateIngestKeyResponsePolicyRequestRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyResponsePolicyByteRateUnit?), TypeInfoPropertyName = "NullableUpdateIngestKeyResponsePolicyByteRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.UpdateIngestKeyResponsePolicyRowRateUnit?), TypeInfoPropertyName = "NullableUpdateIngestKeyResponsePolicyRowRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteIngestKeyResponsePolicyRequestRateUnit?), TypeInfoPropertyName = "NullableDeleteIngestKeyResponsePolicyRequestRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteIngestKeyResponsePolicyByteRateUnit?), TypeInfoPropertyName = "NullableDeleteIngestKeyResponsePolicyByteRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteIngestKeyResponsePolicyRowRateUnit?), TypeInfoPropertyName = "NullableDeleteIngestKeyResponsePolicyRowRateUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseScopeObjectType?), TypeInfoPropertyName = "NullableGetProtectedFieldPolicyResponseScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AllOf<global::Braintrust.AclObjectType?, string>?), TypeInfoPropertyName = "NullableAllOfAclObjectTypeString2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2>?), TypeInfoPropertyName = "NullableOneOfGetProtectedFieldPolicyResponseRuleVariant1GetProtectedFieldPolicyResponseRuleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1Stage?), TypeInfoPropertyName = "NullableGetProtectedFieldPolicyResponseRuleVariant1Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1Action?), TypeInfoPropertyName = "NullableGetProtectedFieldPolicyResponseRuleVariant1Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type?), TypeInfoPropertyName = "NullableGetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type?), TypeInfoPropertyName = "NullableGetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2Stage?), TypeInfoPropertyName = "NullableGetProtectedFieldPolicyResponseRuleVariant2Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2Action?), TypeInfoPropertyName = "NullableGetProtectedFieldPolicyResponseRuleVariant2Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseScopeObjectType?), TypeInfoPropertyName = "NullablePutProtectedFieldPolicyResponseScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2>?), TypeInfoPropertyName = "NullableOneOfPutProtectedFieldPolicyResponseRuleVariant1PutProtectedFieldPolicyResponseRuleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1Stage?), TypeInfoPropertyName = "NullablePutProtectedFieldPolicyResponseRuleVariant1Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1Action?), TypeInfoPropertyName = "NullablePutProtectedFieldPolicyResponseRuleVariant1Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type?), TypeInfoPropertyName = "NullablePutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type?), TypeInfoPropertyName = "NullablePutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2Stage?), TypeInfoPropertyName = "NullablePutProtectedFieldPolicyResponseRuleVariant2Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2Action?), TypeInfoPropertyName = "NullablePutProtectedFieldPolicyResponseRuleVariant2Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleScopeObjectType?), TypeInfoPropertyName = "NullableGetEffectiveProtectedFieldPolicyResponseRuleScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleAction?), TypeInfoPropertyName = "NullableGetEffectiveProtectedFieldPolicyResponseRuleAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1Type?), TypeInfoPropertyName = "NullableGetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2Type?), TypeInfoPropertyName = "NullableGetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseScopeObjectType?), TypeInfoPropertyName = "NullableCreateProtectedFieldRuleResponseScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2>?), TypeInfoPropertyName = "NullableOneOfCreateProtectedFieldRuleResponseRuleVariant1CreateProtectedFieldRuleResponseRuleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1Stage?), TypeInfoPropertyName = "NullableCreateProtectedFieldRuleResponseRuleVariant1Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1Action?), TypeInfoPropertyName = "NullableCreateProtectedFieldRuleResponseRuleVariant1Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type?), TypeInfoPropertyName = "NullableCreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type?), TypeInfoPropertyName = "NullableCreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2Stage?), TypeInfoPropertyName = "NullableCreateProtectedFieldRuleResponseRuleVariant2Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2Action?), TypeInfoPropertyName = "NullableCreateProtectedFieldRuleResponseRuleVariant2Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseScopeObjectType?), TypeInfoPropertyName = "NullablePatchProtectedFieldRuleResponseScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2>?), TypeInfoPropertyName = "NullableOneOfPatchProtectedFieldRuleResponseRuleVariant1PatchProtectedFieldRuleResponseRuleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1Stage?), TypeInfoPropertyName = "NullablePatchProtectedFieldRuleResponseRuleVariant1Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1Action?), TypeInfoPropertyName = "NullablePatchProtectedFieldRuleResponseRuleVariant1Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type?), TypeInfoPropertyName = "NullablePatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type?), TypeInfoPropertyName = "NullablePatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2Stage?), TypeInfoPropertyName = "NullablePatchProtectedFieldRuleResponseRuleVariant2Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2Action?), TypeInfoPropertyName = "NullablePatchProtectedFieldRuleResponseRuleVariant2Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseScopeObjectType?), TypeInfoPropertyName = "NullableDeleteProtectedFieldRuleResponseScopeObjectType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.OneOf<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2>?), TypeInfoPropertyName = "NullableOneOfDeleteProtectedFieldRuleResponseRuleVariant1DeleteProtectedFieldRuleResponseRuleVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1Stage?), TypeInfoPropertyName = "NullableDeleteProtectedFieldRuleResponseRuleVariant1Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1Action?), TypeInfoPropertyName = "NullableDeleteProtectedFieldRuleResponseRuleVariant1Action2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type?), TypeInfoPropertyName = "NullableDeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type?), TypeInfoPropertyName = "NullableDeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2Stage?), TypeInfoPropertyName = "NullableDeleteProtectedFieldRuleResponseRuleVariant2Stage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2Action?), TypeInfoPropertyName = "NullableDeleteProtectedFieldRuleResponseRuleVariant2Action2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.NamedScore>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::System.Guid>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
@@ -1917,6 +2404,7 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.ProjectSettingsRemoteEvalSource>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::System.Collections.Generic.List<string>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.ProjectSettingsPatternSource>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.ProjectSettingsPatternCustomContextItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.PatchProjectSettingsSpanFieldOrderItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.PatchProjectSettingsRemoteEvalSource>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<string, global::System.Collections.Generic.List<string>>>))]
@@ -1975,9 +2463,15 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.ViewOptionsTableViewOptionsChartAnnotation>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.PatchOrganizationMembersOutputAddedUser>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.PatchOrganizationMembersInviteUsersServiceAccount>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.ModelSummary>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.ModelVariant2UiInputItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.ModelVariant2UiParam>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.SavedFunctionId?, global::Braintrust.AnyOf<global::Braintrust.PromptDataToolFunctionVariant2Function, global::Braintrust.PromptDataToolFunctionVariant2Global>?>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.GitMetadataSettingsField>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.FunctionId?, object>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::System.Collections.Generic.List<global::Braintrust.AnyOf<string, int?>>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AnyOf<string, int?>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::Braintrust.ProjectScoreType?, global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Braintrust.AnyOf<global::System.Guid?, global::System.Collections.Generic.List<global::System.Guid>>))]
@@ -2004,8 +2498,14 @@ namespace Braintrust
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.DatasetSnapshot>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.AllOf<global::Braintrust.IngestKey, global::Braintrust.ListIngestKeysResponseObject>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.CustomColumn>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRule>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.OneOf<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Braintrust.Environment>))]
-    internal sealed partial class SourceGenerationContextChunk3 : global::System.Text.Json.Serialization.JsonSerializerContext
+    internal sealed partial class SourceGenerationContextChunk4 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
     /// <summary>
@@ -2067,6 +2567,7 @@ namespace Braintrust
             options.Converters.Add(new global::Braintrust.JsonConverters.InvokeParentJsonConverter());
             options.Converters.Add(new global::Braintrust.JsonConverters.ViewControlJsonConverter());
             options.Converters.Add(new global::Braintrust.JsonConverters.ViewOptionsJsonConverter());
+            options.Converters.Add(new global::Braintrust.JsonConverters.ModelJsonConverter());
             options.Converters.Add(new global::Braintrust.JsonConverters.FunctionIdJsonConverter());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<double?, bool?>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<double?, bool?>());
@@ -2079,6 +2580,7 @@ namespace Braintrust
             options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant2, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant3>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant1, global::Braintrust.PatchProjectSettingsPatternAlertDestinationVariant1HeaderVariant2>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.ConfidenceInterval, object>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailAuto?, global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailLow?, global::Braintrust.ChatCompletionContentPartImageWithTitleImageUrlDetailHigh?>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionContentPartText>>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, global::System.Collections.Generic.IList<global::Braintrust.ChatCompletionContentPart>>());
@@ -2168,6 +2670,21 @@ namespace Braintrust
             options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.FunctionId?, object>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.InvokeParent?, object>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.RepoInfo, object>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1, global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant1, global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant2>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<global::Braintrust.ProjectScoreType?, global::System.Collections.Generic.IList<global::Braintrust.AllOf<global::Braintrust.ProjectScoreType?, object>>>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.ProjectScoreType?, object>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<global::Braintrust.AclObjectType?, global::Braintrust.GetCustomColumnSubtype2?>());
@@ -2175,6 +2692,44 @@ namespace Braintrust
             options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<global::System.Guid?, global::System.Collections.Generic.IList<global::System.Guid>>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.IngestKey, global::Braintrust.CreateIngestKeyResponse2>());
             options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.IngestKey, global::Braintrust.ListIngestKeysResponseObject>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.AclObjectType?, string>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.AclObjectType?, string>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1, global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.AclObjectType?, string>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.AclObjectType?, string>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AllOfJsonConverter<global::Braintrust.AclObjectType?, string>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.OneOfJsonConverter<global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1, global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Braintrust.JsonConverters.AnyOfJsonConverter<string, int?>());
             options.Converters.Add(new global::Braintrust.JsonConverters.UnixTimestampJsonConverter());
             options.Converters.Add(new LazyEnumJsonConverterFactory());
         }
@@ -2464,6 +3019,10 @@ namespace Braintrust
                     || typeToConvert == typeof(global::Braintrust.PromptBlockDataNullishCompletionType)
 
                     || typeToConvert == typeof(global::Braintrust.PromptBlockDataNullishCompletionType?)
+
+                    || typeToConvert == typeof(global::Braintrust.PromptBlockDataNullishModelRequestType)
+
+                    || typeToConvert == typeof(global::Braintrust.PromptBlockDataNullishModelRequestType?)
 
                     || typeToConvert == typeof(global::Braintrust.PromptBlockDataNullishDecisionsType)
 
@@ -3069,6 +3628,10 @@ namespace Braintrust
 
                     || typeToConvert == typeof(global::Braintrust.PromptBlockDataCompletionType?)
 
+                    || typeToConvert == typeof(global::Braintrust.PromptBlockDataModelRequestType)
+
+                    || typeToConvert == typeof(global::Braintrust.PromptBlockDataModelRequestType?)
+
                     || typeToConvert == typeof(global::Braintrust.PromptBlockDataDecisionsType)
 
                     || typeToConvert == typeof(global::Braintrust.PromptBlockDataDecisionsType?)
@@ -3433,6 +3996,18 @@ namespace Braintrust
 
                     || typeToConvert == typeof(global::Braintrust.PatchOrganizationMembersOutputStatus?)
 
+                    || typeToConvert == typeof(global::Braintrust.IngestKeyPolicyRequestRateUnit)
+
+                    || typeToConvert == typeof(global::Braintrust.IngestKeyPolicyRequestRateUnit?)
+
+                    || typeToConvert == typeof(global::Braintrust.IngestKeyPolicyByteRateUnit)
+
+                    || typeToConvert == typeof(global::Braintrust.IngestKeyPolicyByteRateUnit?)
+
+                    || typeToConvert == typeof(global::Braintrust.IngestKeyPolicyRowRateUnit)
+
+                    || typeToConvert == typeof(global::Braintrust.IngestKeyPolicyRowRateUnit?)
+
                     || typeToConvert == typeof(global::Braintrust.CustomColumnVariant)
 
                     || typeToConvert == typeof(global::Braintrust.CustomColumnVariant?)
@@ -3493,13 +4068,329 @@ namespace Braintrust
 
                     || typeToConvert == typeof(global::Braintrust.PutEnvVarRequestSecretCategory?)
 
+                    || typeToConvert == typeof(global::Braintrust.CreateIngestKeyRequestPolicyRequestRateUnit)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateIngestKeyRequestPolicyRequestRateUnit?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateIngestKeyRequestPolicyByteRateUnit)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateIngestKeyRequestPolicyByteRateUnit?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateIngestKeyRequestPolicyRowRateUnit)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateIngestKeyRequestPolicyRowRateUnit?)
+
+                    || typeToConvert == typeof(global::Braintrust.UpdateIngestKeyRequestPolicyRequestRateUnit)
+
+                    || typeToConvert == typeof(global::Braintrust.UpdateIngestKeyRequestPolicyRequestRateUnit?)
+
+                    || typeToConvert == typeof(global::Braintrust.UpdateIngestKeyRequestPolicyByteRateUnit)
+
+                    || typeToConvert == typeof(global::Braintrust.UpdateIngestKeyRequestPolicyByteRateUnit?)
+
+                    || typeToConvert == typeof(global::Braintrust.UpdateIngestKeyRequestPolicyRowRateUnit)
+
+                    || typeToConvert == typeof(global::Braintrust.UpdateIngestKeyRequestPolicyRowRateUnit?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestScopeObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestScopeObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRestrictObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRestrictObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1Stage)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1Stage?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1Action)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1Action?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1Type)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2Type)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2Stage)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2Stage?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2Action)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2Action?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestScopeObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestScopeObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRestrictObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRestrictObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1Stage)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1Stage?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1Action)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1Action?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1Type)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2Type)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2Stage)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2Stage?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2Action)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2Action?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestScopeObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestScopeObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestRestrictObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestRestrictObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestStage)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestStage?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestAction)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestAction?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant1Type)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant1Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant2Type)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant2Type?)
+
                     || typeToConvert == typeof(global::Braintrust.GetCustomColumnObjectType)
 
                     || typeToConvert == typeof(global::Braintrust.GetCustomColumnObjectType?)
 
                     || typeToConvert == typeof(global::Braintrust.GetCustomColumnSubtype2)
 
-                    || typeToConvert == typeof(global::Braintrust.GetCustomColumnSubtype2?);
+                    || typeToConvert == typeof(global::Braintrust.GetCustomColumnSubtype2?)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyScopeObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyScopeObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyRestrictObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyRestrictObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyRestrictObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyRestrictObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyStage)
+
+                    || typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyStage?)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleScopeObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleScopeObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleRestrictObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleRestrictObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.UpdateIngestKeyResponsePolicyRequestRateUnit)
+
+                    || typeToConvert == typeof(global::Braintrust.UpdateIngestKeyResponsePolicyRequestRateUnit?)
+
+                    || typeToConvert == typeof(global::Braintrust.UpdateIngestKeyResponsePolicyByteRateUnit)
+
+                    || typeToConvert == typeof(global::Braintrust.UpdateIngestKeyResponsePolicyByteRateUnit?)
+
+                    || typeToConvert == typeof(global::Braintrust.UpdateIngestKeyResponsePolicyRowRateUnit)
+
+                    || typeToConvert == typeof(global::Braintrust.UpdateIngestKeyResponsePolicyRowRateUnit?)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteIngestKeyResponsePolicyRequestRateUnit)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteIngestKeyResponsePolicyRequestRateUnit?)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteIngestKeyResponsePolicyByteRateUnit)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteIngestKeyResponsePolicyByteRateUnit?)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteIngestKeyResponsePolicyRowRateUnit)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteIngestKeyResponsePolicyRowRateUnit?)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseScopeObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseScopeObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1Stage)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1Stage?)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1Action)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1Action?)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2Stage)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2Stage?)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2Action)
+
+                    || typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2Action?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseScopeObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseScopeObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1Stage)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1Stage?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1Action)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1Action?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2Stage)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2Stage?)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2Action)
+
+                    || typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2Action?)
+
+                    || typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleScopeObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleScopeObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleAction)
+
+                    || typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleAction?)
+
+                    || typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1Type)
+
+                    || typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2Type)
+
+                    || typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseScopeObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseScopeObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1Stage)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1Stage?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1Action)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1Action?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2Stage)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2Stage?)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2Action)
+
+                    || typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2Action?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseScopeObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseScopeObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1Stage)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1Stage?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1Action)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1Action?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2Stage)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2Stage?)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2Action)
+
+                    || typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2Action?)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseScopeObjectType)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseScopeObjectType?)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1Stage)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1Stage?)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1Action)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1Action?)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type?)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2Stage)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2Stage?)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2Action)
+
+                    || typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2Action?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -4174,6 +5065,16 @@ namespace Braintrust
                 if (typeToConvert == typeof(global::Braintrust.PromptBlockDataNullishCompletionType?))
                 {
                     return new global::Braintrust.JsonConverters.PromptBlockDataNullishCompletionTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PromptBlockDataNullishModelRequestType))
+                {
+                    return new global::Braintrust.JsonConverters.PromptBlockDataNullishModelRequestTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PromptBlockDataNullishModelRequestType?))
+                {
+                    return new global::Braintrust.JsonConverters.PromptBlockDataNullishModelRequestTypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Braintrust.PromptBlockDataNullishDecisionsType))
@@ -5686,6 +6587,16 @@ namespace Braintrust
                     return new global::Braintrust.JsonConverters.PromptBlockDataCompletionTypeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Braintrust.PromptBlockDataModelRequestType))
+                {
+                    return new global::Braintrust.JsonConverters.PromptBlockDataModelRequestTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PromptBlockDataModelRequestType?))
+                {
+                    return new global::Braintrust.JsonConverters.PromptBlockDataModelRequestTypeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Braintrust.PromptBlockDataDecisionsType))
                 {
                     return new global::Braintrust.JsonConverters.PromptBlockDataDecisionsTypeJsonConverter();
@@ -6596,6 +7507,36 @@ namespace Braintrust
                     return new global::Braintrust.JsonConverters.PatchOrganizationMembersOutputStatusNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Braintrust.IngestKeyPolicyRequestRateUnit))
+                {
+                    return new global::Braintrust.JsonConverters.IngestKeyPolicyRequestRateUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.IngestKeyPolicyRequestRateUnit?))
+                {
+                    return new global::Braintrust.JsonConverters.IngestKeyPolicyRequestRateUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.IngestKeyPolicyByteRateUnit))
+                {
+                    return new global::Braintrust.JsonConverters.IngestKeyPolicyByteRateUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.IngestKeyPolicyByteRateUnit?))
+                {
+                    return new global::Braintrust.JsonConverters.IngestKeyPolicyByteRateUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.IngestKeyPolicyRowRateUnit))
+                {
+                    return new global::Braintrust.JsonConverters.IngestKeyPolicyRowRateUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.IngestKeyPolicyRowRateUnit?))
+                {
+                    return new global::Braintrust.JsonConverters.IngestKeyPolicyRowRateUnitNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Braintrust.CustomColumnVariant))
                 {
                     return new global::Braintrust.JsonConverters.CustomColumnVariantJsonConverter();
@@ -6746,6 +7687,286 @@ namespace Braintrust
                     return new global::Braintrust.JsonConverters.PutEnvVarRequestSecretCategoryNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Braintrust.CreateIngestKeyRequestPolicyRequestRateUnit))
+                {
+                    return new global::Braintrust.JsonConverters.CreateIngestKeyRequestPolicyRequestRateUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateIngestKeyRequestPolicyRequestRateUnit?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateIngestKeyRequestPolicyRequestRateUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateIngestKeyRequestPolicyByteRateUnit))
+                {
+                    return new global::Braintrust.JsonConverters.CreateIngestKeyRequestPolicyByteRateUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateIngestKeyRequestPolicyByteRateUnit?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateIngestKeyRequestPolicyByteRateUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateIngestKeyRequestPolicyRowRateUnit))
+                {
+                    return new global::Braintrust.JsonConverters.CreateIngestKeyRequestPolicyRowRateUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateIngestKeyRequestPolicyRowRateUnit?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateIngestKeyRequestPolicyRowRateUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.UpdateIngestKeyRequestPolicyRequestRateUnit))
+                {
+                    return new global::Braintrust.JsonConverters.UpdateIngestKeyRequestPolicyRequestRateUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.UpdateIngestKeyRequestPolicyRequestRateUnit?))
+                {
+                    return new global::Braintrust.JsonConverters.UpdateIngestKeyRequestPolicyRequestRateUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.UpdateIngestKeyRequestPolicyByteRateUnit))
+                {
+                    return new global::Braintrust.JsonConverters.UpdateIngestKeyRequestPolicyByteRateUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.UpdateIngestKeyRequestPolicyByteRateUnit?))
+                {
+                    return new global::Braintrust.JsonConverters.UpdateIngestKeyRequestPolicyByteRateUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.UpdateIngestKeyRequestPolicyRowRateUnit))
+                {
+                    return new global::Braintrust.JsonConverters.UpdateIngestKeyRequestPolicyRowRateUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.UpdateIngestKeyRequestPolicyRowRateUnit?))
+                {
+                    return new global::Braintrust.JsonConverters.UpdateIngestKeyRequestPolicyRowRateUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestScopeObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestScopeObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestScopeObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestScopeObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRestrictObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestRestrictObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRestrictObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestRestrictObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1Stage))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestRuleVariant1StageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1Stage?))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestRuleVariant1StageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1Action))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestRuleVariant1ActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1Action?))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestRuleVariant1ActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1Type))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1Type?))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2Type))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2Type?))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestRuleVariant1EntityOperatorsVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2Stage))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestRuleVariant2StageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2Stage?))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestRuleVariant2StageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2Action))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestRuleVariant2ActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyRequestRuleVariant2Action?))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyRequestRuleVariant2ActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestScopeObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestScopeObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestScopeObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestScopeObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRestrictObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestRestrictObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRestrictObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestRestrictObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1Stage))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestRuleVariant1StageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1Stage?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestRuleVariant1StageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1Action))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestRuleVariant1ActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1Action?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestRuleVariant1ActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1Type))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1Type?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2Type))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2Type?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestRuleVariant1EntityOperatorsVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2Stage))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestRuleVariant2StageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2Stage?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestRuleVariant2StageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2Action))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestRuleVariant2ActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleRequestRuleVariant2Action?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleRequestRuleVariant2ActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestScopeObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleRequestScopeObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestScopeObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleRequestScopeObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestRestrictObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleRequestRestrictObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestRestrictObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleRequestRestrictObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestStage))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleRequestStageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestStage?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleRequestStageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestAction))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleRequestActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestAction?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleRequestActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant1Type))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleRequestEntityOperatorsVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant1Type?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleRequestEntityOperatorsVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant2Type))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleRequestEntityOperatorsVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleRequestEntityOperatorsVariant2Type?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleRequestEntityOperatorsVariant2TypeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Braintrust.GetCustomColumnObjectType))
                 {
                     return new global::Braintrust.JsonConverters.GetCustomColumnObjectTypeJsonConverter();
@@ -6765,6 +7986,516 @@ namespace Braintrust
                 {
                     return new global::Braintrust.JsonConverters.GetCustomColumnSubtype2NullableJsonConverter();
                 }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyScopeObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyScopeObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyScopeObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyScopeObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyRestrictObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyRestrictObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyRestrictObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyRestrictObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyRestrictObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.GetEffectiveProtectedFieldPolicyRestrictObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyRestrictObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.GetEffectiveProtectedFieldPolicyRestrictObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyStage))
+                {
+                    return new global::Braintrust.JsonConverters.GetEffectiveProtectedFieldPolicyStageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyStage?))
+                {
+                    return new global::Braintrust.JsonConverters.GetEffectiveProtectedFieldPolicyStageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleScopeObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleScopeObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleScopeObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleScopeObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleRestrictObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleRestrictObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleRestrictObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleRestrictObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.UpdateIngestKeyResponsePolicyRequestRateUnit))
+                {
+                    return new global::Braintrust.JsonConverters.UpdateIngestKeyResponsePolicyRequestRateUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.UpdateIngestKeyResponsePolicyRequestRateUnit?))
+                {
+                    return new global::Braintrust.JsonConverters.UpdateIngestKeyResponsePolicyRequestRateUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.UpdateIngestKeyResponsePolicyByteRateUnit))
+                {
+                    return new global::Braintrust.JsonConverters.UpdateIngestKeyResponsePolicyByteRateUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.UpdateIngestKeyResponsePolicyByteRateUnit?))
+                {
+                    return new global::Braintrust.JsonConverters.UpdateIngestKeyResponsePolicyByteRateUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.UpdateIngestKeyResponsePolicyRowRateUnit))
+                {
+                    return new global::Braintrust.JsonConverters.UpdateIngestKeyResponsePolicyRowRateUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.UpdateIngestKeyResponsePolicyRowRateUnit?))
+                {
+                    return new global::Braintrust.JsonConverters.UpdateIngestKeyResponsePolicyRowRateUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteIngestKeyResponsePolicyRequestRateUnit))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteIngestKeyResponsePolicyRequestRateUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteIngestKeyResponsePolicyRequestRateUnit?))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteIngestKeyResponsePolicyRequestRateUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteIngestKeyResponsePolicyByteRateUnit))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteIngestKeyResponsePolicyByteRateUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteIngestKeyResponsePolicyByteRateUnit?))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteIngestKeyResponsePolicyByteRateUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteIngestKeyResponsePolicyRowRateUnit))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteIngestKeyResponsePolicyRowRateUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteIngestKeyResponsePolicyRowRateUnit?))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteIngestKeyResponsePolicyRowRateUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseScopeObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyResponseScopeObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseScopeObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyResponseScopeObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1Stage))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyResponseRuleVariant1StageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1Stage?))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyResponseRuleVariant1StageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1Action))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyResponseRuleVariant1ActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1Action?))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyResponseRuleVariant1ActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type?))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type?))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2Stage))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyResponseRuleVariant2StageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2Stage?))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyResponseRuleVariant2StageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2Action))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyResponseRuleVariant2ActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetProtectedFieldPolicyResponseRuleVariant2Action?))
+                {
+                    return new global::Braintrust.JsonConverters.GetProtectedFieldPolicyResponseRuleVariant2ActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseScopeObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyResponseScopeObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseScopeObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyResponseScopeObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1Stage))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyResponseRuleVariant1StageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1Stage?))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyResponseRuleVariant1StageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1Action))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyResponseRuleVariant1ActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1Action?))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyResponseRuleVariant1ActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1Type?))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2Type?))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyResponseRuleVariant1EntityOperatorsVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2Stage))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyResponseRuleVariant2StageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2Stage?))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyResponseRuleVariant2StageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2Action))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyResponseRuleVariant2ActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PutProtectedFieldPolicyResponseRuleVariant2Action?))
+                {
+                    return new global::Braintrust.JsonConverters.PutProtectedFieldPolicyResponseRuleVariant2ActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleScopeObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.GetEffectiveProtectedFieldPolicyResponseRuleScopeObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleScopeObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.GetEffectiveProtectedFieldPolicyResponseRuleScopeObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleAction))
+                {
+                    return new global::Braintrust.JsonConverters.GetEffectiveProtectedFieldPolicyResponseRuleActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleAction?))
+                {
+                    return new global::Braintrust.JsonConverters.GetEffectiveProtectedFieldPolicyResponseRuleActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1Type))
+                {
+                    return new global::Braintrust.JsonConverters.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1Type?))
+                {
+                    return new global::Braintrust.JsonConverters.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2Type))
+                {
+                    return new global::Braintrust.JsonConverters.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2Type?))
+                {
+                    return new global::Braintrust.JsonConverters.GetEffectiveProtectedFieldPolicyResponseRuleEntityOperatorsVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseScopeObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleResponseScopeObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseScopeObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleResponseScopeObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1Stage))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleResponseRuleVariant1StageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1Stage?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleResponseRuleVariant1StageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1Action))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleResponseRuleVariant1ActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1Action?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleResponseRuleVariant1ActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2Stage))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleResponseRuleVariant2StageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2Stage?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleResponseRuleVariant2StageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2Action))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleResponseRuleVariant2ActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.CreateProtectedFieldRuleResponseRuleVariant2Action?))
+                {
+                    return new global::Braintrust.JsonConverters.CreateProtectedFieldRuleResponseRuleVariant2ActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseScopeObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleResponseScopeObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseScopeObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleResponseScopeObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1Stage))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleResponseRuleVariant1StageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1Stage?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleResponseRuleVariant1StageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1Action))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleResponseRuleVariant1ActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1Action?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleResponseRuleVariant1ActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2Stage))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleResponseRuleVariant2StageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2Stage?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleResponseRuleVariant2StageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2Action))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleResponseRuleVariant2ActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.PatchProtectedFieldRuleResponseRuleVariant2Action?))
+                {
+                    return new global::Braintrust.JsonConverters.PatchProtectedFieldRuleResponseRuleVariant2ActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseScopeObjectType))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleResponseScopeObjectTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseScopeObjectType?))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleResponseScopeObjectTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1Stage))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleResponseRuleVariant1StageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1Stage?))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleResponseRuleVariant1StageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1Action))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleResponseRuleVariant1ActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1Action?))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleResponseRuleVariant1ActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1Type?))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant1TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2TypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2Type?))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleResponseRuleVariant1EntityOperatorsVariant2TypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2Stage))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleResponseRuleVariant2StageJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2Stage?))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleResponseRuleVariant2StageNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2Action))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleResponseRuleVariant2ActionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Braintrust.DeleteProtectedFieldRuleResponseRuleVariant2Action?))
+                {
+                    return new global::Braintrust.JsonConverters.DeleteProtectedFieldRuleResponseRuleVariant2ActionNullableJsonConverter();
+                }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }
         }
@@ -6772,7 +8503,7 @@ namespace Braintrust
         private sealed class LazyChunkResolver : global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver
         {
             private readonly object _gate = new();
-            private readonly global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[] _resolvers = new global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[4];
+            private readonly global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[] _resolvers = new global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[5];
 
             public global::System.Text.Json.Serialization.Metadata.JsonTypeInfo? GetTypeInfo(
                 global::System.Type type,
@@ -6815,6 +8546,8 @@ namespace Braintrust
                     2 => new SourceGenerationContextChunk2(new global::System.Text.Json.JsonSerializerOptions()),
 
                     3 => new SourceGenerationContextChunk3(new global::System.Text.Json.JsonSerializerOptions()),
+
+                    4 => new SourceGenerationContextChunk4(new global::System.Text.Json.JsonSerializerOptions()),
                     _ => throw new global::System.ArgumentOutOfRangeException(nameof(index)),
                 };
             }

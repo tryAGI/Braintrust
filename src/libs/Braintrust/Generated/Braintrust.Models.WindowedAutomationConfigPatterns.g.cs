@@ -16,6 +16,12 @@ namespace Braintrust
         public global::Braintrust.SavedPreprocessorId? Preprocessor { get; set; }
 
         /// <summary>
+        /// Log a child span for each background classifier run. Off by default. Answers are always saved on the automation span.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("log_classifier_spans")]
+        public bool? LogClassifierSpans { get; set; }
+
+        /// <summary>
         /// Answer pattern questions on new traces as they are logged. Off when unset.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("classification")]
@@ -33,6 +39,9 @@ namespace Braintrust
         /// <param name="preprocessor">
         /// Saved preprocessor that renders traces for the project's pattern questions. The project default when unset.
         /// </param>
+        /// <param name="logClassifierSpans">
+        /// Log a child span for each background classifier run. Off by default. Answers are always saved on the automation span.
+        /// </param>
         /// <param name="classification">
         /// Answer pattern questions on new traces as they are logged. Off when unset.
         /// </param>
@@ -41,9 +50,11 @@ namespace Braintrust
 #endif
         public WindowedAutomationConfigPatterns(
             global::Braintrust.SavedPreprocessorId? preprocessor,
+            bool? logClassifierSpans,
             global::Braintrust.WindowedAutomationConfigPatternsClassification? classification)
         {
             this.Preprocessor = preprocessor;
+            this.LogClassifierSpans = logClassifierSpans;
             this.Classification = classification;
         }
 

@@ -84,6 +84,43 @@ namespace Braintrust
             : throw new global::System.InvalidOperationException($"Expected union variant 'Completion' but the value was {ToString()}.");
 
         /// <summary>
+        /// Provider-native request for a model from the model catalog
+        /// </summary>
+#if NET6_0_OR_GREATER
+        public global::Braintrust.PromptBlockDataModelRequest? ModelRequest { get; init; }
+#else
+        public global::Braintrust.PromptBlockDataModelRequest? ModelRequest { get; }
+#endif
+
+        /// <summary>
+        ///
+        /// </summary>
+#if NET6_0_OR_GREATER
+        [global::System.Diagnostics.CodeAnalysis.MemberNotNullWhen(true, nameof(ModelRequest))]
+#endif
+        public bool IsModelRequest => ModelRequest != null;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public bool TryPickModelRequest(
+#if NET6_0_OR_GREATER
+            [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
+#endif
+            out global::Braintrust.PromptBlockDataModelRequest? value)
+        {
+            value = ModelRequest;
+            return IsModelRequest;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Braintrust.PromptBlockDataModelRequest PickModelRequest() => ModelRequest is { } value
+            ? value
+            : throw new global::System.InvalidOperationException($"Expected union variant 'ModelRequest' but the value was {ToString()}.");
+
+        /// <summary>
         ///
         /// </summary>
 #if NET6_0_OR_GREATER
@@ -168,6 +205,29 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
+        public static implicit operator PromptBlockData(global::Braintrust.PromptBlockDataModelRequest value) => new PromptBlockData((global::Braintrust.PromptBlockDataModelRequest?)value);
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static implicit operator global::Braintrust.PromptBlockDataModelRequest?(PromptBlockData @this) => @this.ModelRequest;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public PromptBlockData(global::Braintrust.PromptBlockDataModelRequest? value)
+        {
+            ModelRequest = value;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static PromptBlockData FromModelRequest(global::Braintrust.PromptBlockDataModelRequest? value) => new PromptBlockData(value);
+
+        /// <summary>
+        ///
+        /// </summary>
         public static implicit operator PromptBlockData(global::Braintrust.PromptBlockDataDecisions value) => new PromptBlockData((global::Braintrust.PromptBlockDataDecisions?)value);
 
         /// <summary>
@@ -194,11 +254,13 @@ namespace Braintrust
         public PromptBlockData(
             global::Braintrust.PromptBlockDataChat? chat,
             global::Braintrust.PromptBlockDataCompletion? completion,
+            global::Braintrust.PromptBlockDataModelRequest? modelRequest,
             global::Braintrust.PromptBlockDataDecisions? decisions
             )
         {
             Chat = chat;
             Completion = completion;
+            ModelRequest = modelRequest;
             Decisions = decisions;
         }
 
@@ -207,6 +269,7 @@ namespace Braintrust
         /// </summary>
         public object? Object =>
             Decisions as object ??
+            ModelRequest as object ??
             Completion as object ??
             Chat as object
             ;
@@ -217,6 +280,7 @@ namespace Braintrust
         public override string? ToString() =>
             Chat?.ToString() ??
             Completion?.ToString() ??
+            ModelRequest?.ToString() ??
             Decisions?.ToString()
             ;
 
@@ -225,7 +289,7 @@ namespace Braintrust
         /// </summary>
         public bool Validate()
         {
-            return IsChat || IsCompletion || IsDecisions;
+            return IsChat || IsCompletion || IsModelRequest || IsDecisions;
         }
 
         /// <summary>
@@ -234,6 +298,7 @@ namespace Braintrust
         public TResult? Match<TResult>(
             global::System.Func<global::Braintrust.PromptBlockDataChat, TResult>? chat = null,
             global::System.Func<global::Braintrust.PromptBlockDataCompletion, TResult>? completion = null,
+            global::System.Func<global::Braintrust.PromptBlockDataModelRequest, TResult>? modelRequest = null,
             global::System.Func<global::Braintrust.PromptBlockDataDecisions, TResult>? decisions = null,
             bool validate = true)
         {
@@ -250,9 +315,13 @@ namespace Braintrust
             {
                 return completion(__value1);
             }
-            else if (Decisions is { } __value2 && decisions != null)
+            else if (ModelRequest is { } __value2 && modelRequest != null)
             {
-                return decisions(__value2);
+                return modelRequest(__value2);
+            }
+            else if (Decisions is { } __value3 && decisions != null)
+            {
+                return decisions(__value3);
             }
 
             return default(TResult);
@@ -266,6 +335,8 @@ namespace Braintrust
 
             global::System.Action<global::Braintrust.PromptBlockDataCompletion>? completion = null,
 
+            global::System.Action<global::Braintrust.PromptBlockDataModelRequest>? modelRequest = null,
+
             global::System.Action<global::Braintrust.PromptBlockDataDecisions>? decisions = null,
             bool validate = true)
         {
@@ -282,9 +353,13 @@ namespace Braintrust
             {
                 completion?.Invoke(__value1);
             }
-            else if (Decisions is { } __value2)
+            else if (ModelRequest is { } __value2)
             {
-                decisions?.Invoke(__value2);
+                modelRequest?.Invoke(__value2);
+            }
+            else if (Decisions is { } __value3)
+            {
+                decisions?.Invoke(__value3);
             }
         }
 
@@ -294,6 +369,7 @@ namespace Braintrust
         public void Switch(
             global::System.Action<global::Braintrust.PromptBlockDataChat>? chat = null,
             global::System.Action<global::Braintrust.PromptBlockDataCompletion>? completion = null,
+            global::System.Action<global::Braintrust.PromptBlockDataModelRequest>? modelRequest = null,
             global::System.Action<global::Braintrust.PromptBlockDataDecisions>? decisions = null,
             bool validate = true)
         {
@@ -310,9 +386,13 @@ namespace Braintrust
             {
                 completion?.Invoke(__value1);
             }
-            else if (Decisions is { } __value2)
+            else if (ModelRequest is { } __value2)
             {
-                decisions?.Invoke(__value2);
+                modelRequest?.Invoke(__value2);
+            }
+            else if (Decisions is { } __value3)
+            {
+                decisions?.Invoke(__value3);
             }
         }
 
@@ -327,6 +407,8 @@ namespace Braintrust
                 typeof(global::Braintrust.PromptBlockDataChat),
                 Completion,
                 typeof(global::Braintrust.PromptBlockDataCompletion),
+                ModelRequest,
+                typeof(global::Braintrust.PromptBlockDataModelRequest),
                 Decisions,
                 typeof(global::Braintrust.PromptBlockDataDecisions),
             };
@@ -347,6 +429,7 @@ namespace Braintrust
             return
                 global::System.Collections.Generic.EqualityComparer<global::Braintrust.PromptBlockDataChat?>.Default.Equals(Chat, other.Chat) &&
                 global::System.Collections.Generic.EqualityComparer<global::Braintrust.PromptBlockDataCompletion?>.Default.Equals(Completion, other.Completion) &&
+                global::System.Collections.Generic.EqualityComparer<global::Braintrust.PromptBlockDataModelRequest?>.Default.Equals(ModelRequest, other.ModelRequest) &&
                 global::System.Collections.Generic.EqualityComparer<global::Braintrust.PromptBlockDataDecisions?>.Default.Equals(Decisions, other.Decisions)
                 ;
         }

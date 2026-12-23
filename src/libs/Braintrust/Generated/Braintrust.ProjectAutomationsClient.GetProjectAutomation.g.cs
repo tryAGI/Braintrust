@@ -41,6 +41,8 @@ namespace Braintrust
             ref global::System.Guid? endingBefore,
             ref global::Braintrust.Ids? ids,
             ref string? projectAutomationName,
+            ref string? projectName,
+            ref global::System.Guid? projectId,
             ref string? orgName);
         partial void PrepareGetProjectAutomationRequest(
             global::System.Net.Http.HttpClient httpClient,
@@ -50,6 +52,8 @@ namespace Braintrust
             global::System.Guid? endingBefore,
             global::Braintrust.Ids? ids,
             string? projectAutomationName,
+            string? projectName,
+            global::System.Guid? projectId,
             string? orgName);
         partial void ProcessGetProjectAutomationResponse(
             global::System.Net.Http.HttpClient httpClient,
@@ -81,6 +85,12 @@ namespace Braintrust
         /// <param name="projectAutomationName">
         /// Name of the project_automation to search for
         /// </param>
+        /// <param name="projectName">
+        /// Name of the project to search for
+        /// </param>
+        /// <param name="projectId">
+        /// Project id
+        /// </param>
         /// <param name="orgName">
         /// Filter search results to within a particular organization
         /// </param>
@@ -93,6 +103,8 @@ namespace Braintrust
             global::System.Guid? endingBefore = default,
             global::Braintrust.Ids? ids = default,
             string? projectAutomationName = default,
+            string? projectName = default,
+            global::System.Guid? projectId = default,
             string? orgName = default,
             global::Braintrust.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -103,6 +115,8 @@ namespace Braintrust
                 endingBefore: endingBefore,
                 ids: ids,
                 projectAutomationName: projectAutomationName,
+                projectName: projectName,
+                projectId: projectId,
                 orgName: orgName,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
@@ -131,6 +145,12 @@ namespace Braintrust
         /// <param name="projectAutomationName">
         /// Name of the project_automation to search for
         /// </param>
+        /// <param name="projectName">
+        /// Name of the project to search for
+        /// </param>
+        /// <param name="projectId">
+        /// Project id
+        /// </param>
         /// <param name="orgName">
         /// Filter search results to within a particular organization
         /// </param>
@@ -143,6 +163,8 @@ namespace Braintrust
             global::System.Guid? endingBefore = default,
             global::Braintrust.Ids? ids = default,
             string? projectAutomationName = default,
+            string? projectName = default,
+            global::System.Guid? projectId = default,
             string? orgName = default,
             global::Braintrust.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -156,6 +178,8 @@ namespace Braintrust
                 endingBefore: ref endingBefore,
                 ids: ref ids,
                 projectAutomationName: ref projectAutomationName,
+                projectName: ref projectName,
+                projectId: ref projectId,
                 orgName: ref orgName);
 
 
@@ -193,6 +217,8 @@ namespace Braintrust
                 static x => (global::System.Collections.Generic.IEnumerable<string?>)global::System.Linq.Enumerable.Select(x, static item => item.ToString() ?? throw new global::System.InvalidOperationException("A required query parameter returned null from ToString().")),
                 validate: false), delimiter: ",", explode: true)
                                 .AddOptionalParameter("project_automation_name", projectAutomationName)
+                                .AddOptionalParameter("project_name", projectName)
+                                .AddOptionalParameter("project_id", projectId?.ToString())
                                 .AddOptionalParameter("org_name", orgName)
                                 ;
                             var __path = __pathBuilder.ToString();
@@ -240,6 +266,8 @@ namespace Braintrust
                     endingBefore: endingBefore,
                     ids: ids,
                     projectAutomationName: projectAutomationName,
+                    projectName: projectName,
+                    projectId: projectId,
                     orgName: orgName);
 
                 return __httpRequest;

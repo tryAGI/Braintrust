@@ -19,6 +19,10 @@ namespace Braintrust
         /// <summary>
         ///
         /// </summary>
+        BrainFacet3,
+        /// <summary>
+        ///
+        /// </summary>
         BrainFacetLatest,
     }
 
@@ -36,6 +40,7 @@ namespace Braintrust
             {
                 TopicAutomationFacetModel.BrainFacet1 => "brain-facet-1",
                 TopicAutomationFacetModel.BrainFacet2 => "brain-facet-2",
+                TopicAutomationFacetModel.BrainFacet3 => "brain-facet-3",
                 TopicAutomationFacetModel.BrainFacetLatest => "brain-facet-latest",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -49,6 +54,7 @@ namespace Braintrust
             {
                 "brain-facet-1" => TopicAutomationFacetModel.BrainFacet1,
                 "brain-facet-2" => TopicAutomationFacetModel.BrainFacet2,
+                "brain-facet-3" => TopicAutomationFacetModel.BrainFacet3,
                 "brain-facet-latest" => TopicAutomationFacetModel.BrainFacetLatest,
                 _ => null,
             };

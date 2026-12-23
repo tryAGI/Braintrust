@@ -4,26 +4,30 @@
 namespace Braintrust
 {
     /// <summary>
-    /// The category of the secret: env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials
+    /// The category of the secret
     /// </summary>
     public enum EnvVarSecretCategory
     {
         /// <summary>
-        /// env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials
+        ///
         /// </summary>
         AiProvider,
         /// <summary>
-        /// env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials
+        ///
         /// </summary>
         AutomationIntegration,
         /// <summary>
-        /// env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials
+        ///
         /// </summary>
         EnvVar,
         /// <summary>
-        /// env_var for regular environment variables, ai_provider for AI provider API keys, sandbox_provider for sandbox provider credentials, automation_integration for automation delivery credentials
+        ///
         /// </summary>
         SandboxProvider,
+        /// <summary>
+        ///
+        /// </summary>
+        WorldService,
     }
 
     /// <summary>
@@ -42,6 +46,7 @@ namespace Braintrust
                 EnvVarSecretCategory.AutomationIntegration => "automation_integration",
                 EnvVarSecretCategory.EnvVar => "env_var",
                 EnvVarSecretCategory.SandboxProvider => "sandbox_provider",
+                EnvVarSecretCategory.WorldService => "world_service",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -56,6 +61,7 @@ namespace Braintrust
                 "automation_integration" => EnvVarSecretCategory.AutomationIntegration,
                 "env_var" => EnvVarSecretCategory.EnvVar,
                 "sandbox_provider" => EnvVarSecretCategory.SandboxProvider,
+                "world_service" => EnvVarSecretCategory.WorldService,
                 _ => null,
             };
         }

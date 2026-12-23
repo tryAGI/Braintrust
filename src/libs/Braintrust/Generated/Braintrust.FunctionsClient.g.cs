@@ -41,7 +41,7 @@ namespace Braintrust
         /// </summary>
         public global::System.Text.Json.Serialization.JsonSerializerContext JsonSerializerContext
         {
-            get => JsonSerializerContextProvider?.Value ?? global::Braintrust.SourceGenerationContext.Default;
+            get => JsonSerializerContextProvider?.Value ?? global::Braintrust.FunctionsSourceGenerationContext.Default;
             set => JsonSerializerContextProvider = new(() => value);
         }
 

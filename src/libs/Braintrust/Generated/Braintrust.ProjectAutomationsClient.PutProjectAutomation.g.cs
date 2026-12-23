@@ -52,7 +52,7 @@ namespace Braintrust
 
         /// <summary>
         /// Create or replace project automation<br/>
-        /// Create or replace project automation. If there is an existing project automation with the same name as the one specified in the request, will replace the existing project automation with the provided fields
+        /// Create or replace project automation. If there is an existing project automation in the project with the same name as the one specified in the request, will replace the existing project automation with the provided fields
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -75,7 +75,7 @@ namespace Braintrust
         }
         /// <summary>
         /// Create or replace project automation<br/>
-        /// Create or replace project automation. If there is an existing project automation with the same name as the one specified in the request, will replace the existing project automation with the provided fields
+        /// Create or replace project automation. If there is an existing project automation in the project with the same name as the one specified in the request, will replace the existing project automation with the provided fields
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -629,7 +629,7 @@ namespace Braintrust
         }
         /// <summary>
         /// Create or replace project automation<br/>
-        /// Create or replace project automation. If there is an existing project automation with the same name as the one specified in the request, will replace the existing project automation with the provided fields
+        /// Create or replace project automation. If there is an existing project automation in the project with the same name as the one specified in the request, will replace the existing project automation with the provided fields
         /// </summary>
         /// <param name="projectId">
         /// Unique identifier for the project that the project automation belongs under
